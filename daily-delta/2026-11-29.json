@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-29",
+  "candidates": [
+    {
+      "title": "Las tropas salvadoreñas seguirán en Haití hasta octubre de 2027, con combates en la capital, debate en EE.UU. y la frontera dominicana en alerta",
+      "originator": "Acento (Dominican outlet) synthesis reporting, citing EFE, Prensa Latina, Le Nouvelliste/N Digital, The Haitian Times, Bloomberg Línea, El País, Diario Libre, CSIS and PNH statements",
+      "publisher": "Acento.com.do",
+      "date": "27.11.2026",
+      "url": "https://acento.com.do/actualidad/las-tropas-salvadorenas-seguiran-en-haiti-hasta-octubre-de-2027-con-combates-en-la-capital-debate-en-ee-uu-y-la-frontera-dominicana-en-alerta-9797458.html",
+      "lang": "es",
+      "desk_hint": ["cadre7", "cadre509", "cadre22"],
+      "cell_hint": ["command", "casualty", "pnh"],
+      "why_new": "URL not in the known-URL corpus. This 27.11 synthesis piece reports a specific dated incident not yet staged: a PNH-attributed attack in Bongard (Kenscoff area) on 25.11.2026, said to have killed at least 10 and injured 7, which the PNH attributes to an actor named 'Renold Vertus' (unverified, PNH claim only -- no independent corroboration found in this sweep). It also states Haitian and Salvadoran forces have retaken Port-au-Prince's General Hospital (bears on cadre22's PNH/foreign-force operational-role cell), reiterates that the Salvadoran deployment is authorized through October 2027 (per El Salvador's Sept 2026 transitional law) with the Haitian government weighing keeping it through the 18 July 2027 elections (bears on cadre7's command/end-state and election-movement cells), and references US Congress debate and a Dominican border alert posture not previously staged. Casualty and attribution figures in this piece are unverified secondary claims and should be checked against a primary PNH or wire source before use."
+    }
+  ]
+}
