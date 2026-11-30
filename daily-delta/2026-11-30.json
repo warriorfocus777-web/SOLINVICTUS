@@ -1,0 +1,181 @@
+{
+  "date": "2026-11-30",
+  "candidates": [
+    {
+      "title": "11 dead and several injured in Kenscoff, Jean Max Duvivier calls for vigilance among the population",
+      "originator": "Jean Max Duvivier (local/departmental official) statement, via Le Nouvelliste reporting",
+      "publisher": "Le Nouvelliste",
+      "date": "26.11.2026 (est.; undated on page, estimated from article-ID position relative to dated homepage items)",
+      "url": "https://www.lenouvelliste.com/en/article/274301/11-dead-and-several-injured-in-kenscoff-jean-max-duvivier-calls-for-vigilance-among-the-population",
+      "lang": "en",
+      "desk_hint": ["cadre509", "cadre22"],
+      "cell_hint": ["casualty", "pnh"],
+      "why_new": "URL not in known-URL corpus. Primary Haitian-press figure (11 dead) for the Kenscoff/Bongard-area attack the 2026-11-29 staged Acento synthesis already flagged at 'at least 10 dead, 7 injured' (PNH claim against 'Renold Vertus', unverified) -- looks like an updated/follow-up casualty count from a Haitian outlet; should be reconciled against the already-staged figure before either is used."
+    },
+    {
+      "title": "10 dead and 7 injured in Kenscoff, police announce the hunt for the 'terrorists' behind this attack",
+      "originator": "PNH statement, via Le Nouvelliste reporting",
+      "publisher": "Le Nouvelliste",
+      "date": "25.11.2026 (est.; undated on page)",
+      "url": "https://www.lenouvelliste.com/en/article/274288/10-dead-and-7-injured-in-kenscoff-police-announce-the-hunt-for-the-terrorists-behind-this-attack",
+      "lang": "en",
+      "desk_hint": ["cadre509", "cadre22"],
+      "cell_hint": ["casualty", "pnh"],
+      "why_new": "URL not in known-URL corpus. Appears to be the primary Haitian-press dispatch for the same Kenscoff/Bongard attack that the already-staged 2026-11-29 Acento piece synthesized secondhand ('10 dead, 7 injured', PNH claim against 'Renold Vertus'); staging this alongside the '11 dead' follow-up above should let the desk reconcile count and attribution closer to source."
+    },
+    {
+      "title": "The Gangs Suppression Force (FRG) Awaits New Staff and Equipment Reinforcements",
+      "originator": "FRG/GSF command statement, via Le Nouvelliste reporting",
+      "publisher": "Le Nouvelliste",
+      "date": "25.11.2026 (est.; undated on page)",
+      "url": "https://www.lenouvelliste.com/en/article/274263/the-gangs-suppression-force-frg-awaits-new-staff-and-equipment-reinforcements",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre22"],
+      "cell_hint": ["command", null],
+      "why_new": "URL not in known-URL corpus. Reports pending GSF/FRG personnel and equipment reinforcements -- bears on cadre7's command/capacity tracking and cadre22's foreign-force role allocation; not previously staged."
+    },
+    {
+      "title": "The spokesperson for the FRG provides an update on operations in the West and in Artibonite",
+      "originator": "FRG spokesperson, via Le Nouvelliste reporting",
+      "publisher": "Le Nouvelliste",
+      "date": "25.11.2026 (est.; undated on page)",
+      "url": "https://www.lenouvelliste.com/en/article/274261/the-spokesperson-for-the-frg-provides-an-update-on-operations-in-the-west-and-in-artibonite",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre22"],
+      "cell_hint": ["command", null],
+      "why_new": "URL not in known-URL corpus. Official FRG account of its own operational tempo/results in the West and Artibonite departments -- bears on cadre7's command-clarity and end-state tracking; not previously staged."
+    },
+    {
+      "title": "After Gros-Morne, the FRG Called to Strike the Savien Gang",
+      "originator": "Local/official statement calling for FRG action, via Le Nouvelliste reporting",
+      "publisher": "Le Nouvelliste",
+      "date": "24.11.2026 (est.; undated on page)",
+      "url": "https://www.lenouvelliste.com/en/article/274240/after-gros-morne-the-frg-called-to-strike-the-savien-gang",
+      "lang": "en",
+      "desk_hint": ["cadre7"],
+      "cell_hint": [null],
+      "why_new": "URL not in known-URL corpus. Reports local/official pressure on the FRG to take on a specific named gang (Savien) following an earlier Gros-Morne operation -- bears on cadre7's end-state/operational-tempo tracking; not previously staged."
+    },
+    {
+      "title": "Salvadoran President Bukele Issues New Warning to Haitian Gangs",
+      "originator": "Nayib Bukele (President of El Salvador), via Le Nouvelliste reporting",
+      "publisher": "Le Nouvelliste",
+      "date": "29.11.2026 (est.; undated on page but positioned beside dated 29 Nov items)",
+      "url": "https://www.lenouvelliste.com/en/article/274384/salvadoran-president-bukele-issues-new-warning-to-haitian-gangs",
+      "lang": "en",
+      "desk_hint": ["cadre7"],
+      "cell_hint": ["command", null],
+      "why_new": "URL not in known-URL corpus. A fresh Bukele statement threatening Haitian gangs, carried by a Haitian outlet rather than the wire pieces already staged on this general theme -- bears on cadre7's Salvadoran-force command/posture tracking."
+    },
+    {
+      "title": "Saint-Marc: ten people arrested during a police operation in Pont-Pivert",
+      "originator": "PNH, via Le Nouvelliste reporting",
+      "publisher": "Le Nouvelliste",
+      "date": "27.11.2026",
+      "url": "https://www.lenouvelliste.com/en/article/274361/saint-marc-ten-people-arrested-during-a-police-operation-in-pont-pivert",
+      "lang": "en",
+      "desk_hint": ["cadre22"],
+      "cell_hint": ["pnh", null],
+      "why_new": "URL not in known-URL corpus. Dated (27 Nov) PNH-led arrest operation in Saint-Marc -- bears on cadre22's PNH operational-role tracking; not previously staged."
+    },
+    {
+      "title": "More than 2,000 people displaced following armed violence in Port-au-Prince",
+      "originator": "Likely citing displacement-tracking (IOM/local authorities); exact attribution not confirmed from headline alone",
+      "publisher": "Le Nouvelliste",
+      "date": "27.11.2026",
+      "url": "https://www.lenouvelliste.com/en/article/274351/more-than-2000-people-displaced-following-armed-violence-in-port-au-prince",
+      "lang": "en",
+      "desk_hint": ["cadre509"],
+      "cell_hint": ["casualty", null],
+      "why_new": "URL not in known-URL corpus. Dated (27 Nov) displacement figure tied to recent Port-au-Prince armed violence -- bears on cadre509's casualty/impact tracking; not previously staged."
+    },
+    {
+      "title": "Martine Moise submits her documents for the 2027 presidential election",
+      "originator": "Martine Moise (presidential candidate), via Le Nouvelliste reporting",
+      "publisher": "Le Nouvelliste",
+      "date": "28.11.2026 (est.; undated on page)",
+      "url": "https://www.lenouvelliste.com/en/article/274371/martine-moise-submits-her-documents-for-the-2027-presidential-election",
+      "lang": "en",
+      "desk_hint": ["cadre509", "cadre7"],
+      "cell_hint": ["election", null],
+      "why_new": "URL not in known-URL corpus. May be a procedural follow-up to the already-known 16 Nov story of Martine Moise registering her candidacy (aljazeera.com/news/2026/11/16/widow-of-haitis-slain-leader-moise-to-contest-presidential-vote) rather than a wholly separate development -- flagging so the desk can confirm whether this is a duplicate event or a distinct filing step; bears on election-movement tracking either way."
+    },
+    {
+      "title": "Claude Joseph presents himself as the candidate for change and wants to rebalance relations between Haiti and the Dominican Republic",
+      "originator": "Claude Joseph (presidential candidate, former PM), via Le Nouvelliste reporting",
+      "publisher": "Le Nouvelliste",
+      "date": "28.11.2026 (est.; undated on page)",
+      "url": "https://www.lenouvelliste.com/en/article/274373/claude-joseph-presents-himself-as-the-candidate-for-change-and-wants-to-rebalance-relations-between-haiti-and-the-dominican-republic",
+      "lang": "en",
+      "desk_hint": ["cadre509", "cadre7"],
+      "cell_hint": ["election", null],
+      "why_new": "URL not in known-URL corpus. New presidential-candidate platform item, including a stated Haiti-DR relations position touching cadre7's cross-border/foreign-force context -- not previously staged."
+    },
+    {
+      "title": "Late documents, anxious candidates, registrations end Elections",
+      "originator": "CEP (Provisional Electoral Council) process reporting, via Le Nouvelliste",
+      "publisher": "Le Nouvelliste",
+      "date": "28.11.2026 (est.; undated on page)",
+      "url": "https://www.lenouvelliste.com/en/article/274364/late-documents-anxious-candidates-registrations-end",
+      "lang": "en",
+      "desk_hint": ["cadre509", "cadre7"],
+      "cell_hint": ["election", null],
+      "why_new": "URL not in known-URL corpus. Covers the close of candidate registration -- directly bears on cadre509/cadre7 election-condition-movement tracking; complements the already-staged 26 Nov CEP registration-closure story carried on the same homepage."
+    },
+    {
+      "title": "Business associations call on sanctioned candidates to withdraw from the electoral race",
+      "originator": "Haitian business-association statement, via Le Nouvelliste reporting",
+      "publisher": "Le Nouvelliste",
+      "date": "26.11.2026 (est.; undated on page)",
+      "url": "https://www.lenouvelliste.com/en/article/274291/business-associations-call-on-sanctioned-candidates-to-withdraw-from-the-electoral-race",
+      "lang": "en",
+      "desk_hint": ["cadre509"],
+      "cell_hint": ["election", "political-authority"],
+      "why_new": "URL not in known-URL corpus. Private-sector pressure on sanctioned candidates (echoing the Martelly/Treasury sanctions thread) to leave the race -- bears on cadre509's political-authority-instruments and election-movement cells."
+    },
+    {
+      "title": "Sanction: Michel Martelly asks Secretary of State Marco Rubio for a 'direct exchange' to present his version",
+      "originator": "Michel Martelly (former President), via Le Nouvelliste reporting",
+      "publisher": "Le Nouvelliste",
+      "date": "25.11.2026 (est.; undated on page)",
+      "url": "https://www.lenouvelliste.com/en/article/274276/sanction-michel-martelly-asks-secretary-of-state-marco-rubio-for-a-direct-exchange-to-present-his-version",
+      "lang": "en",
+      "desk_hint": ["cadre509"],
+      "cell_hint": ["political-authority", null],
+      "why_new": "URL not in known-URL corpus. Martelly's own response to his US sanctions designation, requesting direct contact with the Secretary of State -- bears on cadre509's political-authority-instruments cell."
+    },
+    {
+      "title": "Criminal Collusion in Haiti: Democrats Urge Trump Administration, Martelly Mentioned",
+      "originator": "Congressional Democrats' statement/letter, via Le Nouvelliste reporting",
+      "publisher": "Le Nouvelliste",
+      "date": "24.11.2026 (est.; undated on page)",
+      "url": "https://www.lenouvelliste.com/en/article/274223/criminal-collusion-in-haiti-democrats-urge-trump-administration-martelly-mentioned",
+      "lang": "en",
+      "desk_hint": ["cadre509"],
+      "cell_hint": ["political-authority", null],
+      "why_new": "URL not in known-URL corpus. US congressional Democrats reportedly pressing the Trump administration on Haiti gang-collusion accountability, naming Martelly -- bears on cadre509's political-authority-instruments cell."
+    },
+    {
+      "title": "Prime Minister Alix Didier Fils-Aime responds to Amnesty International",
+      "originator": "PM Alix Didier Fils-Aime statement, via Le Nouvelliste reporting",
+      "publisher": "Le Nouvelliste",
+      "date": "24.11.2026 (est.; undated on page)",
+      "url": "https://www.lenouvelliste.com/en/article/274225/prime-minister-alix-didier-fils-aime-responds-to-amnesty-international",
+      "lang": "en",
+      "desk_hint": ["cadre509"],
+      "cell_hint": ["pnh-accountability", null],
+      "why_new": "URL not in known-URL corpus. The PM's official response to Amnesty International's Kenscoff report (that Amnesty report is already in the known-URL corpus) -- the government reply itself is new and bears on cadre509's PNH-accountability cell. Content of the reply beyond the headline is not confirmed: the individual article page could not be fetched this run (the fetch tool returned a permission/provenance error on this unattended, no-approver run), so this rests on the headline and homepage placement only."
+    },
+    {
+      "title": "Dominican Republic sends more than 650 troops to the Haiti border, doubles armored-vehicle patrols, and prepares 38km of wall while keeping 11,000 soldiers mobilized",
+      "originator": "Dominican Armed Forces/MIDE statement, via Brazilian military-affairs aggregator reporting",
+      "publisher": "Sociedade Militar (sociedademilitar.com.br)",
+      "date": "November 2026 (exact day not confirmed; URL path dated 2026/11)",
+      "url": "https://www.sociedademilitar.com.br/2026/11/republica-dominicana-envia-mais-de-650-militares-a-fronteira-com-o-haiti-duplica-blindados-nas-patrulhas-e-prepara-38-km-de-muro-enquanto-mantem-11-mil-soldados-mobilizados-nbd.html",
+      "lang": "pt",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["command", null],
+      "why_new": "URL not in known-URL corpus. Gives specific figures (650 additional troops, doubled armored patrols, 38km of planned border wall, 11,000 total mobilized) for the Dominican border reinforcement that the already-staged 2026-11-29 Acento piece only referenced in passing ('Dominican border alert posture'). Secondary aggregator source (Brazilian military-affairs blog reposting a Dominican original) -- figures should be checked against a Dominican or wire primary source before use."
+    }
+  ]
+}
