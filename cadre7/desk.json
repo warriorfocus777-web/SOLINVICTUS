@@ -478,6 +478,97 @@
       "url": "https://www.thestar.com.my/news/world/2026/11/07/haiti-pm-says-gang-leader-mathias-saintil-dead",
       "c": "19.11.2026",
       "lang": "en"
+    },
+    {
+      "id": "S40",
+      "t": "Salvadoran President Bukele Issues New Warning to Haitian Gangs",
+      "pub": "Le Nouvelliste",
+      "o": "Nayib Bukele (President of El Salvador)",
+      "ty": "press",
+      "d": "11.2026",
+      "r": "C",
+      "url": "https://www.lenouvelliste.com/en/article/274384/salvadoran-president-bukele-issues-new-warning-to-haitian-gangs",
+      "c": "30.11.2026",
+      "lang": "en",
+      "n": "Headline-level only: found on Le Nouvelliste's homepage (fetched 30.11), undated on the page; article body could not be independently fetched this pass (fetch-access limit). Listed, not counted."
+    },
+    {
+      "id": "S41",
+      "t": "The Gangs Suppression Force (FRG) Awaits New Staff and Equipment Reinforcements",
+      "pub": "Le Nouvelliste",
+      "o": "Le Nouvelliste (FRG/GSF command statement, unconfirmed)",
+      "ty": "press",
+      "d": "11.2026",
+      "r": "C",
+      "url": "https://www.lenouvelliste.com/en/article/274263/the-gangs-suppression-force-frg-awaits-new-staff-and-equipment-reinforcements",
+      "c": "30.11.2026",
+      "lang": "en",
+      "n": "Headline-level only; same fetch-access limit as S40. Listed, not counted."
+    },
+    {
+      "id": "S42",
+      "t": "The spokesperson for the FRG provides an update on operations in the West and in Artibonite",
+      "pub": "Le Nouvelliste",
+      "o": "FRG spokesperson",
+      "ty": "press",
+      "d": "11.2026",
+      "r": "C",
+      "url": "https://www.lenouvelliste.com/en/article/274261/the-spokesperson-for-the-frg-provides-an-update-on-operations-in-the-west-and-in-artibonite",
+      "c": "30.11.2026",
+      "lang": "en",
+      "n": "Headline-level only; same fetch-access limit as S40. Listed, not counted."
+    },
+    {
+      "id": "S43",
+      "t": "After Gros-Morne, the FRG Called to Strike the Savien Gang",
+      "pub": "Le Nouvelliste",
+      "o": "Le Nouvelliste (local/official call, unconfirmed)",
+      "ty": "press",
+      "d": "11.2026",
+      "r": "C",
+      "url": "https://www.lenouvelliste.com/en/article/274240/after-gros-morne-the-frg-called-to-strike-the-savien-gang",
+      "c": "30.11.2026",
+      "lang": "en",
+      "n": "Headline-level only; same fetch-access limit as S40. Listed, not counted."
+    },
+    {
+      "id": "S44",
+      "t": "Martine Moïse submits her documents for the 2027 presidential election",
+      "pub": "Le Nouvelliste",
+      "o": "Martine Moïse (presidential candidate)",
+      "ty": "press",
+      "d": "11.2026",
+      "r": "C",
+      "url": "https://www.lenouvelliste.com/en/article/274371/martine-moise-submits-her-documents-for-the-2027-presidential-election",
+      "c": "30.11.2026",
+      "lang": "en",
+      "n": "Headline-level only; may be a procedural follow-up to her 16.11 registration already covered by this desk (S38 context), not a separate event. Listed, not counted."
+    },
+    {
+      "id": "S45",
+      "t": "Claude Joseph presents himself as the candidate for change and wants to rebalance relations between Haiti and the Dominican Republic",
+      "pub": "Le Nouvelliste",
+      "o": "Claude Joseph (presidential candidate, former PM)",
+      "ty": "press",
+      "d": "11.2026",
+      "r": "C",
+      "url": "https://www.lenouvelliste.com/en/article/274373/claude-joseph-presents-himself-as-the-candidate-for-change-and-wants-to-rebalance-relations-between-haiti-and-the-dominican-republic",
+      "c": "30.11.2026",
+      "lang": "en",
+      "n": "Headline-level only; same fetch-access limit as S40. Listed, not counted."
+    },
+    {
+      "id": "S46",
+      "t": "Late documents, anxious candidates, registrations end Elections",
+      "pub": "Le Nouvelliste",
+      "o": "CEP — Provisional Electoral Council (process reporting)",
+      "ty": "press",
+      "d": "11.2026",
+      "r": "C",
+      "url": "https://www.lenouvelliste.com/en/article/274364/late-documents-anxious-candidates-registrations-end",
+      "c": "30.11.2026",
+      "lang": "en",
+      "n": "Headline-level only; appears to cover the 30.11 candidate-file deadline already noted in this desk's 15.11 chronology entry (S38). Listed, not counted."
     }
   ],
   "boards": [
@@ -486,8 +577,8 @@
       "status": "draft",
       "signed": null,
       "context": {
-        "en": "18.10: four Salvadoran Air Force aviation technicians serving with the GSF went missing after an ambush in Santo, Croix-des-Bouquets; as of 02.11 their fate is unconfirmed. El Salvador says it has deployed more than 2,000 troops; on 02.11 they launched their first ground operation (Santo, Croix-des-Missions) with Haitian police armour in support. El Salvador’s only published legal text covers participation in the GSF (12 months from 02.10; no troop number). Strike allegations (UNA-Haiti, 30.10) and their denial (31.10) are unverified. Elections: first round 18.07.2027, second round 04.10.2027; voter register closes 20.05.2027 (CEP, 28.10). 02.11: a joint operation found the technicians’ burned vehicle in Santo; the four were not found. 03.11: the Prime Minister said Haiti directs the foreign forces; the UN spokesperson has since put the Salvadoran soldiers under the GSF at about 200 (reported 05.11). 10.11 (restricted World Bank note, not independently confirmed): the GSF — formally launched 08.10 at Vertières with Chadian, Salvadoran, Guatemalan, Jamaican, Mongolian and Sri Lankan contingents — reached about 3,500 of its 5,500 ceiling by 28.10, with U.S. airlift reported for part of the Salvadoran movement. 19.11: El Salvador’s representative says the troops serve under a signed bilateral agreement whose text is unpublished; about 2,500 are reported in Haiti, most outside GSF command. On 12.11 police and the government’s Task Force retook the national stadium and handed it to Salvadoran guard. Candidate registration closed 15.11 with 33 preliminary presidential candidates. See the chronology for sources.",
-        "fr": "18.10 : quatre techniciens d’aviation salvadoriens servant au sein de la GSF ont disparu après une embuscade à Santo, Croix-des-Bouquets ; au 02.11, leur sort n’est pas confirmé. Le Salvador dit avoir déployé plus de 2 000 soldats ; le 02.11, ils ont lancé leur première opération terrestre (Santo, Croix-des-Missions) avec l’appui de blindés de la police haïtienne. Le seul texte juridique publié par le Salvador porte sur la participation à la GSF (12 mois à compter du 02.10 ; aucun effectif fixé). Les allégations de frappes (UNA-Haïti, 30.10) et leur démenti (31.10) ne sont pas vérifiés. Élections : premier tour le 18.07.2027, second tour le 04.10.2027 ; clôture du registre électoral le 20.05.2027 (CEP, 28.10). 02.11 : une opération conjointe a retrouvé le véhicule incendié des techniciens à Santo ; les quatre n’ont pas été retrouvés. 03.11 : le Premier ministre a affirmé qu’Haïti dirige les forces étrangères ; le porte-parole de l’ONU a depuis évalué à environ 200 les soldats salvadoriens relevant de la GSF (rapporté le 05.11). 10.11 (note restreinte de la Banque mondiale, non confirmée de façon indépendante) : la GSF — lancée officiellement le 08.10 à Vertières avec des contingents tchadien, salvadorien, guatémaltèque, jamaïcain, mongol et sri-lankais — atteint environ 3 500 personnes sur son plafond de 5 500 au 28.10, avec un appui aérien américain signalé pour une partie du mouvement salvadorien. 19.11 : le représentant du Salvador affirme que les troupes relèvent d’un accord bilatéral signé dont le texte n’est pas publié ; environ 2 500 soldats seraient en Haïti, pour la plupart hors du commandement de la FRG. Le 12.11, la police et la Task Force du gouvernement ont repris le stade national et en ont confié la garde à des soldats salvadoriens. L’inscription des candidats a fermé le 15.11 avec 33 candidats provisoires à la présidence. Voir la chronologie pour les sources."
+        "en": "18.10: four Salvadoran Air Force aviation technicians serving with the GSF went missing after an ambush in Santo, Croix-des-Bouquets; as of 02.11 their fate is unconfirmed. El Salvador says it has deployed more than 2,000 troops; on 02.11 they launched their first ground operation (Santo, Croix-des-Missions) with Haitian police armour in support. El Salvador’s only published legal text covers participation in the GSF (12 months from 02.10; no troop number). Strike allegations (UNA-Haiti, 30.10) and their denial (31.10) are unverified. Elections: first round 18.07.2027, second round 04.10.2027; voter register closes 20.05.2027 (CEP, 28.10). 02.11: a joint operation found the technicians’ burned vehicle in Santo; the four were not found. 03.11: the Prime Minister said Haiti directs the foreign forces; the UN spokesperson has since put the Salvadoran soldiers under the GSF at about 200 (reported 05.11). 10.11 (restricted World Bank note, not independently confirmed): the GSF — formally launched 08.10 at Vertières with Chadian, Salvadoran, Guatemalan, Jamaican, Mongolian and Sri Lankan contingents — reached about 3,500 of its 5,500 ceiling by 28.10, with U.S. airlift reported for part of the Salvadoran movement. 19.11: El Salvador’s representative says the troops serve under a signed bilateral agreement whose text is unpublished; about 2,500 are reported in Haiti, most outside GSF command. On 12.11 police and the government’s Task Force retook the national stadium and handed it to Salvadoran guard. Candidate registration closed 15.11 with 33 preliminary presidential candidates. Late-November reporting (Le Nouvelliste; headline-level, not independently verified this pass — see chronology, 11.2026) adds: an FRG update on West/Artibonite operations and a stated wait for staff/equipment reinforcements, a call to strike the Savien gang after Gros-Morne, a fresh Bukele warning to gangs, and registration-document filings from candidates Martine Moïse and Claude Joseph ahead of the 30.11 file deadline. See the chronology for sources.",
+        "fr": "18.10 : quatre techniciens d’aviation salvadoriens servant au sein de la GSF ont disparu après une embuscade à Santo, Croix-des-Bouquets ; au 02.11, leur sort n’est pas confirmé. Le Salvador dit avoir déployé plus de 2 000 soldats ; le 02.11, ils ont lancé leur première opération terrestre (Santo, Croix-des-Missions) avec l’appui de blindés de la police haïtienne. Le seul texte juridique publié par le Salvador porte sur la participation à la GSF (12 mois à compter du 02.10 ; aucun effectif fixé). Les allégations de frappes (UNA-Haïti, 30.10) et leur démenti (31.10) ne sont pas vérifiés. Élections : premier tour le 18.07.2027, second tour le 04.10.2027 ; clôture du registre électoral le 20.05.2027 (CEP, 28.10). 02.11 : une opération conjointe a retrouvé le véhicule incendié des techniciens à Santo ; les quatre n’ont pas été retrouvés. 03.11 : le Premier ministre a affirmé qu’Haïti dirige les forces étrangères ; le porte-parole de l’ONU a depuis évalué à environ 200 les soldats salvadoriens relevant de la GSF (rapporté le 05.11). 10.11 (note restreinte de la Banque mondiale, non confirmée de façon indépendante) : la GSF — lancée officiellement le 08.10 à Vertières avec des contingents tchadien, salvadorien, guatémaltèque, jamaïcain, mongol et sri-lankais — atteint environ 3 500 personnes sur son plafond de 5 500 au 28.10, avec un appui aérien américain signalé pour une partie du mouvement salvadorien. 19.11 : le représentant du Salvador affirme que les troupes relèvent d’un accord bilatéral signé dont le texte n’est pas publié ; environ 2 500 soldats seraient en Haïti, pour la plupart hors du commandement de la FRG. Le 12.11, la police et la Task Force du gouvernement ont repris le stade national et en ont confié la garde à des soldats salvadoriens. L’inscription des candidats a fermé le 15.11 avec 33 candidats provisoires à la présidence. Les informations de fin novembre (Le Nouvelliste ; niveau titre seulement, non vérifiées indépendamment à ce stade — voir la chronologie, 11.2026) ajoutent : un point de la FRG sur les opérations dans l’Ouest et l’Artibonite et une attente annoncée de renforts en personnel et en équipement, un appel à frapper le gang de Savien après Gros-Morne, un nouvel avertissement de Bukele aux gangs, et le dépôt de dossiers d’inscription par les candidats Martine Moïse et Claude Joseph avant l’échéance du 30.11. Voir la chronologie pour les sources."
       },
       "cells": {
         "command": {
@@ -505,7 +596,11 @@
             "S32",
             "S33",
             "S36",
-            "S37"
+            "S37",
+            "S40",
+            "S41",
+            "S42",
+            "S43"
           ],
           "fals": {
             "en": "A published command arrangement placing the Salvadoran contingent under GSF command, or a UN or GSF statement that it operates inside the GSF chain of command.",
@@ -529,7 +624,11 @@
         "election": {
           "state": null,
           "conf": null,
-          "src": [],
+          "src": [
+            "S44",
+            "S45",
+            "S46"
+          ],
           "fals": null
         }
       },
@@ -862,6 +961,27 @@
       "fr": "AFP : quelque 2 500 soldats salvadoriens combattent les gangs en grande partie seuls, aux côtés de la police et de l’armée, de la FRG, de groupes d’autodéfense et de Vectus Global.",
       "src": [
         "S37"
+      ]
+    },
+    {
+      "d": "11.2026",
+      "en": "Reported by Le Nouvelliste (headline-level, not independently verified this pass — exact days not confirmed due to a fetch-access limit): the FRG is said to be awaiting new staff and equipment reinforcements; its spokesperson gives an update on operations in the West and Artibonite departments; and, after an earlier Gros-Morne operation, local/official calls ask the FRG to strike the Savien gang. President Bukele is separately reported issuing a new warning to Haitian gangs.",
+      "fr": "Rapporté par Le Nouvelliste (niveau titre seulement, non vérifié indépendamment à ce stade — jours exacts non confirmés en raison d'une limite d'accès à la récupération des pages) : la FRG serait en attente de nouveaux renforts en personnel et en équipement ; son porte-parole fait un point sur les opérations dans l'Ouest et l'Artibonite ; et, après une opération antérieure à Gros-Morne, des appels locaux/officiels demandent à la FRG de frapper le gang de Savien. Le président Bukele est par ailleurs rapporté comme adressant un nouvel avertissement aux gangs haïtiens.",
+      "src": [
+        "S40",
+        "S41",
+        "S42",
+        "S43"
+      ]
+    },
+    {
+      "d": "11.2026",
+      "en": "Reported by Le Nouvelliste (headline-level, not independently verified this pass): presidential candidates Martine Moïse and Claude Joseph are said to be filing registration documents ahead of the 30.11 candidate-file deadline (see S38 above); Joseph's platform reportedly includes rebalancing Haiti–Dominican Republic relations. A separate piece covers the registration process closing out more broadly.",
+      "fr": "Rapporté par Le Nouvelliste (niveau titre seulement, non vérifié indépendamment à ce stade) : les candidats à la présidence Martine Moïse et Claude Joseph déposeraient leurs dossiers d'inscription avant l'échéance du 30.11 pour les dossiers des candidats (voir S38 ci-dessus) ; la plateforme de Joseph inclurait un rééquilibrage des relations Haïti–République dominicaine. Un autre article couvre plus largement la clôture du processus d'inscription.",
+      "src": [
+        "S44",
+        "S45",
+        "S46"
       ]
     }
   ],
