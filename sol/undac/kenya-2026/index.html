@@ -163,10 +163,10 @@ img,video{display:block;max-width:100%}button{font:inherit;cursor:pointer;color:
 /* lightbox */
 dialog{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100dvh;margin:0}
 dialog::backdrop{background:rgba(6,14,24,.95)}
-.lb{height:100%;display:grid;grid-template-rows:1fr auto;color:#fff}
+.lb{height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto auto;color:#fff}
 .lb .stage{display:flex;align-items:center;justify-content:center;padding:60px 72px 10px;min-height:0}
 .lb .stage img,.lb .stage video{max-width:100%;max-height:100%;object-fit:contain}
-.lb .cap{padding:10px max(4vw,16px) 22px;text-align:center;font-size:16px}
+.lb .cap{padding:10px max(4vw,16px) 10px;text-align:center;font-size:16px}
 .lb .cap span{display:block;font-size:13px;opacity:.75;margin-top:4px}
 .lbb{position:absolute;border:0;background:rgba(255,255,255,.12);color:#fff;width:48px;height:48px;font-size:22px;border-radius:3px}
 .lbb:hover{background:rgba(255,255,255,.26)}
@@ -184,7 +184,7 @@ dialog::backdrop{background:rgba(6,14,24,.95)}
 .mgmt{grid-column:1/-1}
 .cells{list-style:none;margin:0;padding:8px 0 0;display:grid;gap:2px}
 .cells li{background:var(--card);border:1px solid var(--line);padding:7px 10px;font-size:14px;color:var(--ink)}
-.col.dim .cells li{opacity:.55}
+.col.dim .cells li{color:var(--muted)}
 .col.on .cells li{border-color:var(--blue);color:var(--head)}
 .ext{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-top:8px}
 .ext div{border:1px dashed var(--blue);padding:10px 12px;font:700 15px var(--fc);color:var(--head);text-align:center}
@@ -273,16 +273,16 @@ footer h3{color:#144372;font-size:17px;margin-bottom:8px}footer a{color:#1f69b3}
 .rail button span{display:block;font:700 19px/1.15 var(--fc);margin-top:6px}
 .rail button small{display:block;color:var(--muted);font-size:13px;margin-top:4px}
 .rail button.done{border-top-color:#c4621d80}.rail button[aria-selected=true]{border-top-color:#c4621d;background:var(--card);box-shadow:0 1px 0 var(--line)}
-.rail button[aria-selected=true] b{color:#c4621d}
+.rail button[aria-selected=true] b{color:#a3501a}
 .rail button:focus-visible{outline:3px solid var(--blue);outline-offset:-3px}
-.prog{height:3px;background:var(--line);margin-top:2px}.prog i{display:block;height:100%;width:20%;background:#c4621d;transition:width .35s}
+.sprog{height:3px;background:var(--line);margin-top:2px}.sprog i{display:block;height:100%;width:20%;background:#c4621d;transition:width .35s}
 .step{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:2px;margin-top:22px;background:var(--line)}
 .step>div{background:var(--card);padding:clamp(20px,3vw,32px)}
-.step h3{font-size:28px;margin:4px 0 6px}.step .when{color:#c4621d;font-weight:500;font-size:15px}
+.step h3{font-size:28px;margin:4px 0 6px}.step .when{color:#a3501a;font-weight:500;font-size:15px}
 .step .did{margin:14px 0 0}.step .hb{margin-top:18px;padding:14px 16px;background:var(--pale);border-left:4px solid var(--blue)}
 .step .hb b{display:block;font:700 13px/1.2 var(--f);text-transform:uppercase;letter-spacing:.06em;color:var(--blue);margin-bottom:6px}
 .step .hb p{margin:0;font-size:15px}.step .hb cite{display:block;font-style:normal;font-size:13px;color:var(--muted);margin-top:6px}
-.step .ask{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}.step .ask b{display:block;font:700 13px/1.2 var(--f);text-transform:uppercase;letter-spacing:.06em;color:#c4621d;margin-bottom:6px}
+.step .ask{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}.step .ask b{display:block;font:700 13px/1.2 var(--f);text-transform:uppercase;letter-spacing:.06em;color:#a3501a;margin-bottom:6px}
 .step .ask p{margin:0;font:700 20px/1.3 var(--fc);color:var(--head)}
 .step .go{display:inline-block;margin-top:14px;font-weight:500}
 .reel2{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:92px;gap:4px;align-content:start}
@@ -305,7 +305,7 @@ footer h3{color:#144372;font-size:17px;margin-bottom:8px}footer a{color:#1f69b3}
 .gl{columns:3 280px;column-gap:28px;margin:0}
 .gl div{break-inside:avoid;padding:8px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:96px 1fr;gap:10px}
 .gl dt{font:700 16px/1.3 var(--fc);color:var(--head)}.gl dd{margin:0;font-size:14px;line-height:1.4}
-.gl dd em{display:block;font-style:normal;font-size:12px;color:#c4621d;margin-top:2px}
+.gl dd em{display:block;font-style:normal;font-size:12px;color:#a3501a;margin-top:2px}
 .gl mark{background:#ffe08a;color:inherit;padding:0 1px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 /* refresher pathway */
@@ -321,14 +321,96 @@ footer h3{color:#144372;font-size:17px;margin-bottom:8px}footer a{color:#1f69b3}
 .np .sm{font-size:13px;margin:12px 0 0}
 .nextp .obj{margin-top:14px;padding:14px 16px;background:var(--pale);font-size:15px;max-width:none}.nextp .obj b{display:block;font:700 13px/1.3 var(--f);text-transform:uppercase;letter-spacing:.06em;color:var(--blue);margin-bottom:4px}
 @media(max-width:860px){.np{grid-template-columns:1fr}.np>li:not(:last-child)::after{right:50%;top:auto;bottom:-9px;transform:translateX(50%) rotate(135deg)}}
+
+/* v6: header tools */
+.tools{display:flex;align-items:center;gap:6px;flex:none}
+.tool{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 10px;border:1px solid #d9dee3;border-radius:3px;background:#fff;color:#144372;font:500 14px var(--f);cursor:pointer;transition:border-color .2s,background .2s}
+.tool:hover,.tool:focus-visible{border-color:#1f69b3;background:#f4f8fc}
+.tool svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.tool kbd{font:500 11px var(--f);color:#5f6873;border:1px solid #d9dee3;border-radius:3px;padding:1px 5px;background:#f2f4f6}
+.dialb{padding:0 8px 0 5px;gap:5px}.dialb svg{width:28px;height:28px}
+.dialb .d0{stroke:#d9dee3;stroke-width:3.4}.dialb .d1{stroke:#1f69b3;stroke-width:3.4;stroke-dasharray:0 100;transition:stroke-dasharray .6s}
+.dialb b{font:700 14px var(--fc);min-width:32px;text-align:left}
+.readbar{position:absolute;left:0;bottom:-4px;height:4px;width:100%;background:#144372;transform-origin:left;transform:scaleX(0);pointer-events:none}
+.top{position:sticky}.top .wrap{position:static}
+@media(max-width:900px){.tools{position:absolute;right:max(16px,4vw);top:10px}.tool span,.tool kbd,.dialb b{display:none}.tool{height:38px;width:38px;justify-content:center;padding:0}.dialb svg{width:26px;height:26px}.brand{max-width:calc(100% - 96px)}.brand span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.brand small{overflow:hidden;text-overflow:ellipsis}}
+/* search palette */
+.pal{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100%;height:100%;margin:0}
+.pal::backdrop{background:rgba(9,22,38,.55);backdrop-filter:blur(3px)}
+.pal-box{width:min(720px,calc(100% - 24px));margin:9vh auto 0;background:var(--card);color:var(--ink);border-radius:6px;box-shadow:0 24px 60px rgba(0,0,0,.35);overflow:hidden;display:flex;flex-direction:column;max-height:78vh;animation:palIn .22s ease-out}
+@keyframes palIn{from{opacity:0;transform:translateY(-8px) scale(.985)}to{opacity:1;transform:none}}
+.pal-in{display:flex;align-items:center;gap:12px;padding:0 14px 0 18px;border-bottom:1px solid var(--line)}
+.pal-in svg{width:20px;height:20px;fill:none;stroke:var(--blue);stroke-width:1.9;stroke-linecap:round;flex:none}
+.pal-in input{flex:1;height:60px;border:0;background:transparent;color:var(--head);font:400 19px var(--f);outline:none}
+.pal-x{flex:none;border:1px solid var(--line);background:var(--sunk);color:var(--muted);font:500 12px var(--f);border-radius:3px;padding:4px 8px;cursor:pointer}
+.pal-f{display:flex;gap:6px;padding:10px 14px;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.pal-f button{flex:none;border:1px solid var(--line);background:var(--bg);color:var(--head);border-radius:16px;padding:5px 12px;font:500 13px var(--f);cursor:pointer}
+.pal-f button[aria-pressed=true]{background:var(--dark);border-color:var(--dark);color:#fff}
+.pal-f button small{opacity:.7;margin-left:4px}
+.pal-l{list-style:none;margin:0;padding:6px;overflow-y:auto;flex:1}
+.pal-l .gh{padding:10px 10px 4px;font:700 11px/1 var(--f);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.pal-l [role=option]{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:center;padding:8px 10px;border-radius:4px;cursor:pointer}
+.pal-l [role=option][aria-selected=true]{background:var(--pale)}
+.pal-l .ic{width:44px;height:34px;border-radius:3px;background:var(--sunk);display:grid;place-items:center;overflow:hidden;color:var(--blue);font:700 12px var(--fc)}
+.pal-l .ic img{width:100%;height:100%;object-fit:cover}
+.pal-l .ic.c-course{background:var(--cb);color:var(--c)}.pal-l .ic.c-dtx{background:var(--cb);color:var(--c)}.pal-l .ic.c-simex{background:var(--cb);color:var(--c)}
+.pal-l [role=option]>span:nth-child(2){min-width:0;overflow:hidden}.pal-l .tt,.pal-l .sb{display:block}
+.pal-l .tt{font-weight:500;color:var(--head);font-size:15px;line-height:1.3;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.pal-l .sb{font-size:13px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pal-l .ty{font:500 11px var(--f);color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.pal-l mark{background:none;color:var(--blue);font-weight:700}
+.pal-l .none{padding:28px 14px;text-align:center;color:var(--muted)}
+.pal-ft{display:flex;gap:16px;padding:9px 16px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+.pal-ft kbd{font:500 11px var(--f);border:1px solid var(--line);border-radius:3px;padding:0 5px;margin-right:3px;background:var(--sunk)}
+.pal-n{margin-left:auto}
+@media(max-width:600px){.pal-box{margin-top:0;width:100%;max-height:100vh;height:100%;border-radius:0}.pal-ft span:not(.pal-n){display:none}.pal-l [role=option]{grid-template-columns:40px 1fr}.pal-l .ty{display:none}}
+/* logbook */
+.logd{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100%;height:100%;margin:0}
+.logd::backdrop{background:rgba(9,22,38,.55)}
+.log-box{position:relative;width:min(560px,calc(100% - 24px));margin:10vh auto 0;background:var(--card);border-radius:6px;padding:28px;box-shadow:0 24px 60px rgba(0,0,0,.35);animation:palIn .22s ease-out}
+.log-x{position:absolute;right:14px;top:14px}
+.lrow{display:grid;grid-template-columns:1fr auto;gap:4px 14px;padding:14px 0;border-top:1px solid var(--line)}
+.lrow b{font:700 17px/1.2 var(--fc);color:var(--head)}.lrow .v{font:700 17px var(--fc);color:var(--blue);text-align:right}
+.lrow .bar{grid-column:1/-1;margin:6px 0 2px;height:6px;background:var(--sunk);border-radius:3px;overflow:hidden}.lrow .bar i{display:block;height:100%;background:var(--blue);border-radius:3px;transition:width .5s}
+.lrow p{grid-column:1/-1;margin:0;font-size:14px;color:var(--muted)}.lrow a{font-weight:500}
+.log-ft{display:flex;justify-content:flex-end;margin-top:16px}
+/* drill */
+.drill{border:1px solid var(--line);background:var(--card);padding:18px 20px;margin-bottom:18px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center}
+.drill h3{font-size:20px;margin:0 0 4px}.drill .bar{height:6px;background:var(--sunk);border-radius:3px;overflow:hidden;margin-top:8px;max-width:340px}.drill .bar i{display:block;height:100%;background:var(--blue)}
+.drill .acts{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.drill .card{grid-column:1/-1;display:grid;place-items:center;text-align:center;min-height:170px;padding:22px;background:var(--pale);border-radius:4px;perspective:800px}
+.drill .card .a{font:700 clamp(40px,8vw,64px)/1 var(--fc);color:var(--head);letter-spacing:.01em}
+.drill .card .f{font-size:18px;color:var(--ink);margin-top:12px;max-width:46ch;animation:palIn .25s ease-out}
+.drill .card .m{font-size:12px;color:var(--muted);margin-top:10px;text-transform:uppercase;letter-spacing:.08em}
+.drill .scope{display:flex;gap:6px}.drill .scope button{border:1px solid var(--line);background:var(--bg);color:var(--head);border-radius:16px;padding:5px 12px;font:500 13px var(--f);cursor:pointer}.drill .scope button[aria-pressed=true]{background:var(--dark);border-color:var(--dark);color:#fff}
+.sbtn.pri{background:var(--blue);color:#fff;border-color:var(--blue)}.sbtn.pri:hover{background:#144372;border-color:#144372}
+@media(max-width:640px){.drill{grid-template-columns:1fr}.drill .acts{justify-content:flex-start}}
+/* lightbox extras */
+.lbx{padding:0 16px 14px;min-width:0;display:flex;flex-direction:column;align-items:center;gap:8px}
+.lbx .acts{display:flex;gap:8px}
+.lbx .acts button{border:1px solid rgba(255,255,255,.35);background:rgba(0,0,0,.35);color:#fff;font:500 13px var(--f);padding:6px 12px;border-radius:3px;cursor:pointer}
+.lbx .acts button:hover{background:rgba(255,255,255,.15)}
+.strip{display:flex;gap:4px;max-width:100%;overflow-x:auto;scrollbar-width:none;padding:2px}
+.strip button{flex:none;width:64px;height:44px;border:0;padding:0;opacity:.5;outline-offset:1px;background:#222;cursor:pointer;position:relative}
+.strip button img{width:100%;height:100%;object-fit:cover;display:block}
+.strip button[aria-current=true]{opacity:1;outline:2px solid #fff}
+.strip button:hover{opacity:.85}
+.flash{animation:flash 1.6s ease-out}
+@keyframes flash{0%,30%{box-shadow:0 0 0 3px #1f69b3}100%{box-shadow:0 0 0 3px transparent}}
+@media(prefers-reduced-motion:reduce){.pal-box,.log-box,.drill .card .f{animation:none}.readbar{display:none}}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="#top"><img src="img/logo-mark.png" width="332" height="368" alt="UNDAC"><span>Induction Course 2026<small>Nairobi, Kenya · 15–27 November</small></span></a>
   <nav class="nav" aria-label="Sections">
-    <a href="#structure">How it worked</a><a href="#programme">Programme</a><a href="#days">Albums</a><a href="#simex">SIMEX replay</a><a href="#osocc">Inside the OSOCC</a><a href="#refresh">Refresh</a><a href="#partners">Partners</a>
+    <a href="#structure">How it worked</a><a href="#programme">Programme</a><a href="#days">Albums</a><a href="#simex">SIMEX replay</a><a href="#osocc">OSOCC</a><a href="#refresh">Refresh</a><a href="#partners">Partners</a>
   </nav>
+  <div class="tools">
+    <button class="tool" id="findBtn" type="button" aria-label="Search the course" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K /"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>Search</span><kbd id="kbdHint">Ctrl K</kbd></button>
+    <button class="tool dialb" id="logBtn" type="button" aria-haspopup="dialog" aria-label="Your review progress"><svg viewBox="0 0 36 36" aria-hidden="true"><circle class="d0" cx="18" cy="18" r="15"/><circle class="d1" id="dialArc" cx="18" cy="18" r="15" pathLength="100" transform="rotate(-90 18 18)"/></svg><b id="dialPct">0%</b></button>
+  </div>
+  <i class="readbar" id="readbar" aria-hidden="true"></i>
 </div></header>
 
 <main id="top">
@@ -397,7 +479,7 @@ footer h3{color:#144372;font-size:17px;margin-bottom:8px}footer a{color:#1f69b3}
 <section class="band sunk" id="simex" aria-labelledby="s-h"><div class="wrap">
   <div class="sechead"><div><p class="eyebrow">SIMEX replay</p><h2 id="s-h">Five steps through the simulated deployment</h2></div><p class="muted small" style="margin:0">From the briefing on 22 November to the last debrief: what happened, what the handbook says about it and one question to ask yourself. Use the arrow keys to step through.</p></div>
   <div class="rail" role="tablist" aria-label="SIMEX steps" id="rail"></div>
-  <div class="prog" aria-hidden="true"><i id="railBar"></i></div>
+  <div class="sprog" aria-hidden="true"><i id="railBar"></i></div>
   <div class="step" id="step" role="tabpanel" aria-live="polite"></div>
   <div class="stepnav"><button type="button" class="sbtn" id="sPrev">Previous step</button><span class="small muted" id="sPos"></span><button type="button" class="sbtn" id="sNext">Next step</button></div>
   <p class="src">Sources: times from the UNDAC Induction Course 2026 programme spreadsheet; handbook notes from the UNDAC Handbook, 8th edition (2024), sections named on each step; photos and clips from the course folder, matched by capture time. The handbook notes are paraphrased.</p>
@@ -463,6 +545,7 @@ footer h3{color:#144372;font-size:17px;margin-bottom:8px}footer a{color:#1f69b3}
     </section>
   </div>
   <div class="panel" role="tabpanel" id="p-gl" aria-labelledby="tb-gl" hidden>
+    <div class="drill" id="drill" aria-live="polite"></div>
     <div class="gl-bar"><label class="sr" for="glq">Search acronyms</label><input id="glq" type="search" placeholder="Search an acronym or a word, for example RDC or assessment" autocomplete="off">
       <button type="button" id="glCourse" aria-pressed="false">Used on this course</button><span class="small muted" id="glCount" aria-live="polite"></span></div>
     <dl class="gl" id="gl"></dl>
@@ -514,9 +597,30 @@ footer h3{color:#144372;font-size:17px;margin-bottom:8px}footer a{color:#1f69b3}
 </div></footer>
 <button class="totop" id="totop" aria-label="Back to top">↑</button>
 
+
+<dialog id="pal" class="pal" aria-label="Search the course">
+  <div class="pal-box">
+    <div class="pal-in"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <input id="palQ" type="text" autocomplete="off" spellcheck="false" placeholder="Search sessions, days, photos, acronyms, partners…" role="combobox" aria-autocomplete="list" aria-expanded="true" aria-controls="palL" aria-label="Search the course">
+      <button type="button" class="pal-x" id="palX" aria-label="Close search">Esc</button></div>
+    <div class="pal-f" id="palF" role="group" aria-label="Filter results"></div>
+    <ul class="pal-l" id="palL" role="listbox" aria-label="Results"></ul>
+    <div class="pal-ft"><span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span><span class="pal-n" id="palN" aria-live="polite"></span></div>
+  </div>
+</dialog>
+<dialog id="logd" class="logd" aria-labelledby="logH">
+  <div class="log-box">
+    <button type="button" class="pal-x log-x" id="logX" aria-label="Close">✕</button>
+    <p class="eyebrow">Your review</p><h2 id="logH">After-course logbook</h2>
+    <p class="small muted" style="margin:6px 0 18px">Four ways to keep the course alive. Progress is kept in this browser only and is not shared.</p>
+    <div id="logRows"></div>
+    <div class="log-ft"><button type="button" class="sbtn" id="logReset">Reset my progress</button></div>
+  </div>
+</dialog>
 <dialog id="lb" aria-label="Photo viewer"><div class="lb">
   <div class="stage" id="lbStage"></div>
   <div class="cap" id="lbCap"></div>
+  <div class="lbx" id="lbX2"></div>
   <button class="lbb lb-x" id="lbX" aria-label="Close">✕</button>
   <button class="lbb lb-p" id="lbP" aria-label="Previous">‹</button>
   <button class="lbb lb-n" id="lbN" aria-label="Next">›</button>
@@ -695,7 +799,7 @@ $('#mosaic').innerHTML=COVER.map((f,k)=>{const it=flat.find(x=>x.src&&x.src.incl
 const lb=$('#lb');let cur=0;
 function open(n){cur=(n+flat.length)%flat.length;const it=flat[cur];
   $('#lbStage').innerHTML=it.t=='vid'?`<video controls autoplay muted playsinline poster="${it.poster}" aria-label="${esc(it.alt)}"><source src="${it.src}" type="video/mp4"></video>`:`<img src="${it.big}" alt="${esc(it.alt)}">`;
-  $('#lbCap').innerHTML=`${esc(it.cap)}<span>${esc(it.lab)}</span><span>${cur+1} of ${flat.length} · UNDAC Induction Course 2026 (photographer to confirm)</span>`;
+  lbExtras(it);$('#lbCap').innerHTML=`${esc(it.cap)}<span>${esc(it.lab)}</span><span>${cur+1} of ${flat.length} · UNDAC Induction Course 2026 (photographer to confirm)</span>`;
   const nx=flat[(cur+1)%flat.length];if(nx.big){const im=new Image();im.src=nx.big}
   if(!lb.open){try{lb.showModal()}catch(e){lb.setAttribute('open','')}}}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-n]');if(b&&!e.target.closest('dialog'))open(+b.dataset.n)});
@@ -735,7 +839,7 @@ function railDraw(){
   $('#rail').innerHTML=ST.map((x,i)=>`<button role="tab" id="st-${i}" aria-controls="step" aria-selected="${i==si}" tabindex="${i==si?0:-1}" class="${i<si?'done':''}"><b>${x.k}</b><span>${x.t}</span><small>${x.w}</small></button>`).join('');
   const x=ST[si],items=x.ph.map(byKey).filter(Boolean);
   $('#step').setAttribute('aria-labelledby','st-'+si);
-  $('#step').innerHTML=`<div><p class="eyebrow" style="color:#c4621d">${x.k} of ${ST.length}</p><h3>${x.t}</h3><div class="when">${x.when}</div>
+  $('#step').innerHTML=`<div><p class="eyebrow" style="color:#a3501a">${x.k} of ${ST.length}</p><h3>${x.t}</h3><div class="when">${x.when}</div>
    <p class="did">${x.did}</p>
    <div class="hb"><b>In the handbook</b><p>${x.hb}</p><cite>${x.cite}</cite></div>
    <div class="ask"><b>Ask yourself</b><p>${x.ask}</p></div>
@@ -745,7 +849,7 @@ function railDraw(){
   $('#railBar').style.width=((si+1)/ST.length*100)+'%';
   $('#sPos').textContent=`${si+1} / ${ST.length}`;$('#sPrev').disabled=si==0;$('#sNext').disabled=si==ST.length-1;
 }
-function stepTo(i,focus){si=Math.max(0,Math.min(ST.length-1,i));railDraw();if(focus)$('#st-'+si).focus();const b=$('#st-'+si);b.scrollIntoView({block:'nearest',inline:'nearest'})}
+function stepTo(i,focus){si=Math.max(0,Math.min(ST.length-1,i));{const v=new Set(store.get('ind26-simex',[]));v.add(si);store.set('ind26-simex',[...v])}railDraw();if(focus)$('#st-'+si).focus();const b=$('#st-'+si);b.scrollIntoView({block:'nearest',inline:'nearest'})}
 railDraw();
 $('#rail').addEventListener('click',e=>{const b=e.target.closest('[role=tab]');if(b)stepTo(+b.id.slice(3),true)});
 $('#rail').addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){stepTo(si+d,true);e.preventDefault()}if(e.key=='Home'){stepTo(0,true);e.preventDefault()}if(e.key=='End'){stepTo(ST.length-1,true);e.preventDefault()}});
@@ -900,6 +1004,170 @@ let canAdd=false;
     catch(err){st.textContent=err?.code==='quota_exceeded'?'The wall is full.':'Could not add this entry. Your access may be view-only.'}
     f.querySelector('button').disabled=false});
 })();
+
+/* ================= v6: deep links, lightbox filmstrip, search palette, drill, logbook ================= */
+const keyOf=it=>(it.src||'').split('/').pop().replace(/-800\.webp$/,'').replace(/\.mp4$/,'');
+const flashEl=el=>{if(!el)return;el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash');el.addEventListener('animationend',()=>el.classList.remove('flash'),{once:true})};
+const setHash=h=>{try{history.replaceState(null,'',h?('#'+h):location.pathname+location.search)}catch(e){}};
+const go=(sel,el)=>{const t=el||document.querySelector(sel);if(t)t.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
+
+/* lightbox: same-day filmstrip, session link, copy link */
+function lbExtras(it){
+  const grp=it.d?flat.filter(x=>x.d===it.d):flat.filter(x=>!x.d);
+  const box=$('#lbX2');
+  box.innerHTML=`<div class="acts">${it.sess?`<button type="button" data-sess="${it.sess.i}">Open this session in the programme</button>`:''}<button type="button" id="lbCopy">Copy link to this ${it.t=='vid'?'clip':'photo'}</button></div>
+   <div class="strip" role="list" aria-label="${it.d?'More from '+wd(it.d)+' '+it.d+' November':'More undated items'}">${grp.map(x=>`<button role="listitem" data-n="${x.i}" aria-label="${esc(x.cap)}" ${x===it?'aria-current="true"':''}><img src="${x.t=='vid'?x.poster:x.src}" alt="" loading="lazy"></button>`).join('')}</div>`;
+  const cur=box.querySelector('[aria-current=true]');cur&&cur.scrollIntoView({block:'nearest',inline:'center'});
+  $('#lbCopy').onclick=async e=>{const b=e.currentTarget;const u=location.href.split('#')[0]+'#photo-'+keyOf(it);try{await navigator.clipboard.writeText(u);b.textContent='Link copied'}catch(err){b.textContent='Copy the address bar'}};
+  setHash('photo-'+keyOf(it));
+}
+$('#lbX2').addEventListener('click',e=>{const s=e.target.closest('[data-sess]');if(s){lb.close();openSession(+s.dataset.sess);e.stopPropagation()}});
+lb.addEventListener('close',()=>{if(/^#photo-/.test(location.hash))setHash('')});
+/* the lightbox's own delegated click handler opens [data-n] only outside the dialog: handle the strip here */
+$('#lbX2').addEventListener('click',e=>{const b=e.target.closest('.strip [data-n]');if(b)open(+b.dataset.n)});
+
+function openSession(i){const p=PROG[i];if(!p)return;const w=p.d<22?1:2;selDay[w]=p.d;selP=i;const t=document.getElementById('ct-'+w);t&&t.click();drawCal();detail(i);go('#programme');
+  setTimeout(()=>{const b=document.querySelector(`.blk[data-p="${i}"]`);b&&b.focus({preventScroll:true})},400)}
+
+/* SIMEX deep link */
+$('#rail').addEventListener('click',()=>setHash('simex-'+(si+1)));$('#sPrev').addEventListener('click',()=>setHash('simex-'+(si+1)));$('#sNext').addEventListener('click',()=>setHash('simex-'+(si+1)));
+
+/* ---------- search palette ---------- */
+const norm=t=>String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const IDX=[];
+const add=(o)=>{o.n=norm(o.title);o.k=norm(o.title+' '+(o.sub||'')+' '+(o.kw||''));IDX.push(o)};
+[['Programme','The interactive two-week calendar','#programme'],['Albums','Photos and clips, day by day','#days'],['SIMEX replay','Five steps through the simulated deployment','#simex'],['Inside the OSOCC','The four functions and their cells','#osocc'],
+ ['Knowledge check','Ten questions from the handbook','#refresh','quiz'],['Key concepts','Six cards to revise','#refresh','cards'],['Learning pathways','Two routes and the pathway into the UNDAC Refresher','#refresh','paths'],['Acronyms','Search and drill the handbook acronyms','#refresh','gl'],['Partners','The UNDAC operational partners','#partners'],['How it worked','Course sessions, DTX and SIMEX','#structure']]
+ .forEach(([t,sub,h,tab])=>add({ty:'Section',title:t,sub,ic:'§',run:()=>{if(tab)$('#tb-'+tab).click();go(h)}}));
+for(let d=15;d<=27;d++){const ss=PROG.filter(p=>p.d==d&&p.ty!='meal'),n=PH.filter(x=>x.d==d).length;
+  add({ty:'Day',title:`${wd(d)} ${d} November`,sub:`Day ${d-14} · Week ${d<22?1:2} · ${n?n+' photos and clips':'no photos'}`,kw:ss.map(p=>p.name).join(' ')+` day ${d-14} ${d} nov`,ic:String(d-14),run:()=>goDay(d)})}
+const seen=new Set();
+PROG.forEach(p=>{if(p.ty=='meal')return;const k=p.d+p.name;if(seen.has(k))return;seen.add(k);
+  add({ty:'Session',title:label(p),sub:`${wd(p.d).slice(0,3)} ${p.d} Nov · ${p.s}–${p.e} · ${TYN[p.ty]}${p.photos&&p.photos.length?' · '+p.photos.length+' photos':''}`,kw:TYN[p.ty],cls:'c-'+p.ty,ic:p.n||({course:'C',dtx:'DTX',simex:'SIM'}[p.ty]||'·'),run:()=>openSession(p.i)})});
+ST.forEach((x,i)=>add({ty:'SIMEX step',title:`${x.k} · ${x.t}`,sub:x.when,kw:x.did+' '+x.hb+' '+x.cite+' '+x.ask,cls:'c-simex',ic:i+1,run:()=>{stepTo(i);setHash('simex-'+(i+1));go('#simex')}}));
+flat.forEach(it=>add({ty:it.t=='vid'?'Clip':'Photo',title:it.cap,sub:it.lab,kw:it.alt,thumb:it.t=='vid'?it.poster:it.src,run:()=>open(it.i)}));
+FN.forEach(f=>add({ty:'OSOCC',title:f.t+' function',sub:f.c.join(' · '),kw:f.d,ic:'◇',run:()=>{osSel=f.k;osocc();go('#osocc')}}));
+C.forEach((c,i)=>add({ty:'Concept',title:c[0],sub:c[1],kw:c[2],ic:'C',run:()=>{$('#tb-cards').click();go('#refresh');setTimeout(()=>flashEl($('#cards').children[i]),350)}}));
+Q.forEach((x,i)=>add({ty:'Question',title:x.q,sub:'Knowledge check · '+x.s,kw:x.o.join(' '),ic:'?',run:()=>{$('#tb-quiz').click();qi=i;score=0;quiz();go('#refresh')}}));
+PT.forEach(p=>add({ty:'Partner',title:p[0],sub:p[1],kw:p[4]+' '+p[5],ic:p[0].slice(0,2),run:()=>{filt=-1;partners();go('#partners');setTimeout(()=>{const h=[...document.querySelectorAll('#pgrid h3')].find(h=>h.textContent===p[0]);flashEl(h&&h.closest('article'))},350)}}));
+GL.forEach(([a,f])=>add({ty:'Acronym',title:a,sub:f,ic:'Aa',ex:GLC.has(a)?6:0,run:()=>{$('#tb-gl').click();$('#glq').value=a;glDraw();go('#refresh')}}));
+const TYW={Section:30,'SIMEX step':14,Day:12,Session:10,OSOCC:9,Concept:8,Partner:8,Acronym:6,Question:3,Photo:2,Clip:2};
+const GROUPS=['All','Session','Day','SIMEX step','Photo','Acronym','Concept','Partner','Question'];
+let palF='All',palSel=0,palRes=[];
+function score1(o,q,toks){
+  let sc=0;
+  if(o.n===q)sc+=120;else if(o.n.startsWith(q))sc+=70;
+  for(const t of toks){
+    if(!o.k.includes(t))return -1;
+    if(new RegExp('(^|[^a-z0-9])'+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).test(o.n))sc+=24;else if(o.n.includes(t))sc+=12;else sc+=3;
+  }
+  return sc+(TYW[o.ty]||0)+(o.ex||0);
+}
+const mk=(t,toks)=>{let h=esc(t);toks.forEach(k=>{if(k.length<2)return;h=h.replace(new RegExp('('+k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<mark>$1</mark>')});return h};
+function palRun(){
+  const q=norm($('#palQ').value.trim()),toks=q.split(/\s+/).filter(Boolean);
+  let pool=IDX.filter(o=>palF==='All'||o.ty===palF||(palF==='Photo'&&o.ty==='Clip'));
+  if(!q){palRes=palF==='All'?IDX.filter(o=>o.ty==='Section'||o.ty==='SIMEX step'):pool.slice(0,60)}
+  else palRes=pool.map(o=>[score1(o,q,toks),o]).filter(x=>x[0]>=0).sort((a,b)=>b[0]-a[0]).slice(0,60).map(x=>x[1]);
+  palSel=0;
+  const counts={};if(q)IDX.forEach(o=>{if(toks.every(t=>o.k.includes(t))){const g=o.ty==='Clip'?'Photo':o.ty;counts[g]=(counts[g]||0)+1}});
+  $('#palF').innerHTML=GROUPS.map(g=>`<button type="button" data-g="${g}" aria-pressed="${palF===g}">${g==='All'?'All':g==='SIMEX step'?'SIMEX':g+'s'}${q&&g!=='All'&&counts[g]?`<small>${counts[g]}</small>`:''}</button>`).join('');
+  let last='',html='';
+  palRes.forEach((o,i)=>{const grp=!q?(o.ty==='Section'?'Jump to':'Replay the SIMEX'):'';
+    if(grp&&grp!==last){html+=`<li class="gh" role="presentation">${grp}</li>`;last=grp}
+    html+=`<li role="option" id="po-${i}" data-i="${i}" aria-selected="${i===palSel}"><span class="ic ${o.cls||''}">${o.thumb?`<img src="${o.thumb}" alt="" loading="lazy">`:esc(o.ic||'')}</span><span><span class="tt">${mk(o.title,toks)}</span><span class="sb">${mk(o.sub||'',toks)}</span></span><span class="ty">${o.ty}</span></li>`});
+  $('#palL').innerHTML=html||`<li class="none" role="presentation">Nothing matches “${esc($('#palQ').value)}”. Try a session name, a day, an acronym or a partner.</li>`;
+  $('#palN').textContent=q?`${palRes.length} result${palRes.length===1?'':'s'}`:'';
+  palMark();
+}
+function palMark(){$('#palL').querySelectorAll('[role=option]').forEach(li=>li.setAttribute('aria-selected',+li.dataset.i===palSel));
+  const cur=document.getElementById('po-'+palSel);$('#palQ').setAttribute('aria-activedescendant',cur?cur.id:'');cur&&cur.scrollIntoView({block:'nearest'})}
+const pal=$('#pal');let palFrom=null;
+function palOpen(q){palFrom=document.activeElement;if(!pal.open){try{pal.showModal()}catch(e){pal.setAttribute('open','')}}$('#palQ').value=q||'';palRun();$('#palQ').focus()}
+function palGo(i){const o=palRes[i];if(!o)return;pal.close();setTimeout(()=>o.run(),30)}
+$('#palQ').addEventListener('input',palRun);
+$('#palQ').addEventListener('keydown',e=>{if(e.key==='ArrowDown'){palSel=Math.min(palRes.length-1,palSel+1);palMark();e.preventDefault()}
+  else if(e.key==='ArrowUp'){palSel=Math.max(0,palSel-1);palMark();e.preventDefault()}
+  else if(e.key==='Enter'){palGo(palSel);e.preventDefault()}});
+$('#palL').addEventListener('click',e=>{const li=e.target.closest('[role=option]');if(li)palGo(+li.dataset.i)});
+$('#palL').addEventListener('mousemove',e=>{const li=e.target.closest('[role=option]');if(li&&+li.dataset.i!==palSel){palSel=+li.dataset.i;palMark()}});
+$('#palF').addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(!b)return;palF=b.dataset.g;palRun();$('#palQ').focus()});
+$('#palX').onclick=()=>pal.close();
+pal.addEventListener('click',e=>{if(e.target===pal)pal.close()});
+pal.addEventListener('close',()=>{palFrom&&palFrom.focus&&palFrom.focus({preventScroll:true})});
+$('#findBtn').onclick=()=>palOpen('');
+if(/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent))$('#kbdHint').textContent='⌘K';
+document.addEventListener('keydown',e=>{
+  const typing=/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName)||document.activeElement?.isContentEditable;
+  if((e.key==='k'||e.key==='K')&&(e.metaKey||e.ctrlKey)){e.preventDefault();pal.open?pal.close():palOpen('')}
+  else if(e.key==='/'&&!typing&&!pal.open&&!lb.open){e.preventDefault();palOpen('')}
+});
+
+/* ---------- acronym drill (Leitner boxes) ---------- */
+let drillScope='course',drillOn=false,drillCur=null,drillShown=false,drillLast=null;
+const drillSet=()=>drillScope==='course'?GL.filter(([a])=>GLC.has(a)):GL;
+const boxes=()=>store.get('ind26-drill',{});
+const mastered=(set)=>{const b=boxes();return set.filter(([a])=>(b[a]||0)>=2).length};
+function drillPick(){const set=drillSet(),b=boxes();const min=Math.min(...set.map(([a])=>b[a]||0));
+  let c=set.filter(([a])=>(b[a]||0)===min&&a!==drillLast);if(!c.length)c=set.filter(([a])=>a!==drillLast);
+  return c[Math.floor(Math.random()*c.length)]}
+function drillDraw(){
+  const set=drillSet(),m=mastered(set),el=$('#drill');
+  const head=`<div><h3>Drill the acronyms</h3><p class="small muted" style="margin:0">${m} of ${set.length} mastered · an acronym is mastered after two correct recalls in a row</p><div class="bar"><i style="width:${m/set.length*100}%"></i></div></div>
+   <div class="acts"><div class="scope" role="group" aria-label="Drill scope"><button type="button" data-s="course" aria-pressed="${drillScope==='course'}">Used on this course</button><button type="button" data-s="all" aria-pressed="${drillScope==='all'}">All ${GL.length}</button></div>${drillOn?'<button type="button" class="sbtn" id="drStop">Stop</button>':'<button type="button" class="sbtn pri" id="drGo">Start drill</button>'}</div>`;
+  if(!drillOn){el.innerHTML=head;return}
+  if(!drillCur)drillCur=drillPick();
+  const [a,f]=drillCur,b=boxes()[a]||0;
+  el.innerHTML=head+`<div class="card"><div><div class="a">${esc(a)}</div>${drillShown?`<div class="f">${esc(f)}</div>`:''}<div class="m">${['New','Seen once','Mastered','Mastered'][Math.min(b,3)]}</div>
+    <div class="acts" style="justify-content:center;margin-top:16px">${drillShown?`<button type="button" class="sbtn" id="drAgain">Again</button><button type="button" class="sbtn pri" id="drKnew">I knew it</button>`:`<button type="button" class="sbtn pri" id="drShow">Show the meaning</button>`}</div></div></div>`;
+  const f1=el.querySelector('#drShow,#drKnew');f1&&f1.focus({preventScroll:true});
+}
+$('#drill').addEventListener('click',e=>{
+  const t=e.target.closest('button');if(!t)return;
+  if(t.dataset.s){drillScope=t.dataset.s;drillCur=null;drillShown=false}
+  else if(t.id==='drGo'){drillOn=true;drillCur=null;drillShown=false}
+  else if(t.id==='drStop'){drillOn=false}
+  else if(t.id==='drShow'){drillShown=true}
+  else if(t.id==='drKnew'||t.id==='drAgain'){const b=boxes(),a=drillCur[0];b[a]=t.id==='drKnew'?Math.min(3,(b[a]||0)+1):0;store.set('ind26-drill',b);drillLast=a;drillCur=null;drillShown=false;logRefresh()}
+  drillDraw();
+});
+$('#drill').addEventListener('keydown',e=>{if(!drillOn||/INPUT/.test(e.target.tagName))return;
+  if(e.key===' '&&!drillShown){e.preventDefault();$('#drShow')?.click()}else if(drillShown&&(e.key==='ArrowRight'||e.key==='k')){$('#drKnew')?.click()}else if(drillShown&&(e.key==='ArrowLeft'||e.key==='a')){$('#drAgain')?.click()}});
+drillDraw();
+
+/* ---------- after-course logbook ---------- */
+const totalSteps=PATHS.reduce((n,p)=>n+p.s.length,0);
+function logData(){
+  const best=store.get('ind26-best',0),sim=store.get('ind26-simex',[]).length,cs=GL.filter(([a])=>GLC.has(a)),m=mastered(cs),pd=store.get('ind26-paths',{}),pn=Object.values(pd).filter(Boolean).length;
+  return [
+    {t:'Knowledge check',v:`${best} / ${Q.length}`,p:best/Q.length,d:'Your best score on the ten handbook questions.',a:'Take the check',run:()=>{$('#tb-quiz').click();go('#refresh')}},
+    {t:'SIMEX replay',v:`${sim} / ${ST.length}`,p:sim/ST.length,d:'Steps of the simulated deployment you have walked through.',a:'Open the replay',run:()=>go('#simex')},
+    {t:'Course acronyms',v:`${m} / ${cs.length}`,p:m/cs.length,d:'Acronyms used on this course that you have mastered in the drill.',a:'Drill them',run:()=>{$('#tb-gl').click();go('#refresh')}},
+    {t:'Learning pathways',v:`${pn} / ${totalSteps}`,p:pn/totalSteps,d:'Official resources you have ticked off on the two pathways.',a:'Open the pathways',run:()=>{$('#tb-paths').click();go('#refresh')}}];
+}
+function logRefresh(){const L=logData(),pct=Math.round(L.reduce((n,x)=>n+Math.min(1,x.p),0)/L.length*100);
+  $('#dialArc').style.strokeDasharray=pct+' 100';$('#dialPct').textContent=pct+'%';$('#logBtn').setAttribute('aria-label',`Your review progress: ${pct}%`);
+  if(logd.open)logRows(L)}
+function logRows(L){$('#logRows').innerHTML=L.map((x,i)=>`<div class="lrow"><b>${x.t}</b><span class="v">${x.v}</span><div class="bar"><i style="width:${Math.min(1,x.p)*100}%"></i></div><p>${x.d} <a href="#" data-l="${i}">${x.a}</a></p></div>`).join('')}
+const logd=$('#logd');
+$('#logBtn').onclick=()=>{logRows(logData());try{logd.showModal()}catch(e){logd.setAttribute('open','')}};
+$('#logX').onclick=()=>logd.close();logd.addEventListener('click',e=>{if(e.target===logd)logd.close()});
+$('#logRows').addEventListener('click',e=>{const a=e.target.closest('[data-l]');if(!a)return;e.preventDefault();const L=logData();logd.close();setTimeout(()=>L[+a.dataset.l].run(),30)});
+$('#logReset').onclick=()=>{if(!confirm('Reset your review progress in this browser?'))return;['ind26-best','ind26-simex','ind26-drill','ind26-paths'].forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});location.reload()};
+document.addEventListener('click',()=>setTimeout(logRefresh,0),true);document.addEventListener('change',()=>setTimeout(logRefresh,0),true);
+logRefresh();
+
+/* ---------- reading bar ---------- */
+{const rb=$('#readbar');let raf=0;const upd=()=>{raf=0;const h=document.documentElement.scrollHeight-innerHeight;rb.style.transform=`scaleX(${h>0?Math.min(1,scrollY/h):0})`};
+ addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(upd)},{passive:true});upd()}
+
+/* ---------- deep links on load ---------- */
+{const h=decodeURIComponent(location.hash||'');let m;
+ if((m=h.match(/^#photo-(.+)$/))){const it=flat.find(x=>keyOf(x)===m[1]);if(it)setTimeout(()=>open(it.i),300)}
+ else if((m=h.match(/^#simex-(\d)$/))){stepTo(+m[1]-1);setTimeout(()=>go('#simex'),200)}
+ else if((m=h.match(/^#find=(.*)$/))){setTimeout(()=>palOpen(m[1]),300)}
+ logRefresh()}
+
 }
 </script>
 </body>
