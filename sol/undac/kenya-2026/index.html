@@ -398,6 +398,29 @@ footer h3{color:#144372;font-size:17px;margin-bottom:8px}footer a{color:#1f69b3}
 .flash{animation:flash 1.6s ease-out}
 @keyframes flash{0%,30%{box-shadow:0 0 0 3px #1f69b3}100%{box-shadow:0 0 0 3px transparent}}
 @media(prefers-reduced-motion:reduce){.pal-box,.log-box,.drill .card .f{animation:none}.readbar{display:none}}
+
+/* v7: emblem mosaic cover */
+.cover{position:relative;overflow:hidden;background:#0a2440;min-height:min(86vh,860px);display:flex;align-items:center}
+.cover canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
+.cover .wrap{position:relative;z-index:1;width:100%;display:block;pointer-events:none}
+.cover .wrap>div:first-child{max-width:560px;pointer-events:auto;text-shadow:0 2px 24px rgba(5,20,38,.65)}
+.cover .wrap>div:first-child::before{content:"";position:absolute;inset:-40px -60px -40px -40vw;z-index:-1;background:radial-gradient(ellipse at 30% 50%,rgba(10,36,64,.82),rgba(10,36,64,.55) 55%,transparent 75%);pointer-events:none}
+.cover .wrap>div:first-child{position:relative}
+.cover .mosaic-hint{margin-top:18px;font-size:13px!important;font-size:12px;letter-spacing:.04em;color:rgba(255,255,255,.6);pointer-events:none}
+.cover.lens canvas{cursor:zoom-in}
+@media(max-width:900px){.cover{align-items:flex-end;min-height:0;padding-top:min(100vw,580px)}.cover .wrap>div:first-child::before{inset:-30px -30px -20px -30px;background:linear-gradient(transparent,rgba(10,36,64,.9) 24%)}}
+/* partner logos */
+.lwall{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;margin:18px 0 8px;background:var(--line);border:1px solid var(--line)}
+.lw{display:grid;place-items:center;height:92px;padding:14px 18px;border:0;background:#fff;cursor:pointer;transition:background .2s}
+.lw img{max-width:100%;max-height:56px;object-fit:contain;filter:grayscale(1) contrast(.95);opacity:.72;transition:filter .3s,opacity .3s,transform .3s}
+.lw:hover img,.lw:focus-visible img{filter:none;opacity:1;transform:scale(1.04)}
+.seen svg{width:14px;height:14px;flex:none}
+@media(max-width:760px){.lwall{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pc .img.logo{align-items:center;justify-content:center;background:#fff;border-bottom:1px solid var(--line)}.pc .img.logo img{width:62%;height:auto;max-height:60%;object-fit:contain}
+.plogo{height:54px;display:flex;align-items:center;margin:2px 0 12px}
+.plogo img{max-height:100%;max-width:70%;object-fit:contain}
+@media (prefers-color-scheme:dark){.plogo{background:#fff;padding:6px 10px;border-radius:3px;align-self:flex-start;height:58px}}
+:root[data-theme=dark] .plogo{background:#fff;padding:6px 10px;border-radius:3px;align-self:flex-start}
 </style>
 </head>
 <body>
@@ -414,14 +437,14 @@ footer h3{color:#144372;font-size:17px;margin-bottom:8px}footer a{color:#1f69b3}
 </div></header>
 
 <main id="top">
-<section class="cover" aria-labelledby="t"><div class="wrap">
+<section class="cover" aria-labelledby="t"><canvas id="emblem" aria-hidden="true"></canvas><div class="wrap">
   <div>
     <p class="eyebrow">Nairobi, Kenya · 15–27 November 2026</p>
     <h1 id="t">UNDAC Induction Course 2026</h1>
     <p>Thirteen days of sessions, exercises and a simulated deployment. This page keeps the course together for the new members, facilitators and partners who made it: the course day by day, a replay of the SIMEX and a refresher on what was covered.</p>
     <div class="btns"><a class="btn" href="#programme">Open the programme</a><a class="btn ghost" href="#days">Albums</a><a class="btn ghost" href="#refresh">Refresh your training</a><button class="btn ghost" id="share" type="button">Copy page link</button></div>
+    <p class="mosaic-hint" aria-hidden="true">The emblem is made of the course photos. Move across it, and select a tile to open the photo.</p>
   </div>
-  <div class="mosaic" id="mosaic" aria-label="Photos from the course"></div>
 </div></section>
 
 <div class="tiles" aria-label="Key figures">
@@ -563,9 +586,10 @@ footer h3{color:#144372;font-size:17px;margin-bottom:8px}footer a{color:#1f69b3}
   </div>
   <h3>UNDAC operational partners</h3>
   <p>Governments, NGOs, private companies and UN entities that deploy with or alongside UNDAC teams, providing what a small team of coordination specialists cannot carry alone. They are listed with the partners most present on the course first: Atlas Logistique, MapAction and the International Humanitarian Partnership, then the others by how closely they deploy with UNDAC teams. Select a service to see who provides it; "Seen on the course" opens the course photo where a partner appears.</p>
+  <div class="lwall" id="lwall" role="list" aria-label="Partner logos"></div>
   <div class="chips" id="chips" role="group" aria-label="Filter by service"></div>
   <div class="pgrid" id="pgrid"></div>
-  <p class="src">Profiles summarise OCHA's brochure UNDAC Operational Partners (January 2019); the current list is kept by OCHA's Emergency Response Section on the <a href="https://undac.un.org/en/undac-network">UNDAC Network page</a>. Partner photos: credits as shown, reuse to confirm.</p>
+  <p class="src">Logos: each organisation's own published logo (vectorised or cleaned for display; use to be confirmed with each partner). Profiles summarise OCHA's brochure UNDAC Operational Partners (January 2019); the current list is kept by OCHA's Emergency Response Section on the <a href="https://undac.un.org/en/undac-network">UNDAC Network page</a>. Partner photos: credits as shown, reuse to confirm.</p>
 </div></section>
 
 <section class="band sunk" id="class" hidden aria-labelledby="k-h"><div class="wrap">
@@ -791,10 +815,7 @@ const showWeek=tabs($('#weekTabs'));tabs($('#refTabs'));
 function goDay(n){showWeek($('#tb-'+(n<22?'w1':'w2')));requestAnimationFrame(()=>document.getElementById('day-'+n)?.scrollIntoView({block:'start'}))}
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#day-"]');if(a){e.preventDefault();goDay(+a.getAttribute('href').slice(5))}});
 
-/* cover mosaic */
-const COVER=['d-202619-141201','d-202624-142824','d-202616-133857','k-160034','d-202619-212808'];
-$('#mosaic').innerHTML=COVER.map((f,k)=>{const it=flat.find(x=>x.src&&x.src.includes(f+'-'));return `<button class="m${k+1}" data-n="${it.i}" aria-label="Open: ${esc(it.cap)}"><img src="${it.src}" alt="${esc(it.alt)}"></button>`}).join('');
-
+/* cover: emblem mosaic is drawn further down */
 /* lightbox */
 const lb=$('#lb');let cur=0;
 function open(n){cur=(n+flat.length)%flat.length;const it=flat[cur];
@@ -956,13 +977,16 @@ const PT=[
  ['Fuel Relief Fund','NGO',[6],'p-frf','The only NGO dedicated to fuel needs in humanitarian response, founded in 2005 after Hurricane Katrina.','Its volunteers identify what fuel is needed, find it locally and deliver it, working with communities, fuel companies and authorities.','fuelrelieffund.org','https://www.fuelrelieffund.org/','Propane distribution, Ecuador, 2016. Photo: Jana Asenbrennerova','']
 ];
 let filt=-1;
+const LOGO={"Atlas Logistique": "atlas-logistique.svg", "MapAction": "mapaction.webp", "International Humanitarian Partnership": "ihp.webp", "Télécoms Sans Frontières": "tsf.svg", "ACAPS": "acaps.svg", "REACH": "reach.svg", "Americas Support Team": "ast-usar.webp", "UNOSAT": "unosat.svg", "DHL Group": "dhl-group.svg", "Fuel Relief Fund": "fuel-relief-fund.webp"};
 function partners(){
   $('#chips').innerHTML=[`<button class="chip" data-f="-1" aria-pressed="${filt<0}">All partners</button>`,`<button class="chip" data-f="-2" aria-pressed="${filt==-2}">Seen on the course</button>`,...SV.map((s,i)=>PT.some(p=>p[2].includes(i))?`<button class="chip" data-f="${i}" aria-pressed="${filt==i}">${s}</button>`:'')].join('');
-  $('#pgrid').innerHTML=PT.filter(p=>filt==-1||(filt==-2?p[9]:p[2].includes(filt))).map(p=>{const seen=p[9]&&flat.find(x=>x.src&&x.src.includes(p[9]+'-'));return `<article class="pc">${p[3]?`<div class="img"><img src="img/${p[3]}.webp" alt="" loading="lazy">${seen?`<button class="seen" data-n="${seen.i}">${PLAY.replace('M7 5l12 7-12 7z','M4 5h16v14H4z')}Seen on the course</button>`:''}</div>`:`<div class="img none">${p[0]}</div>`}
-   <div class="body"><h3>${p[0]}</h3><p class="type">${p[1]}</p><div>${p[2].map(i=>`<span class="tag">${SV[i]}</span>`).join('')}</div><p>${p[4]}</p>
+  $('#pgrid').innerHTML=PT.filter(p=>filt==-1||(filt==-2?p[9]:p[2].includes(filt))).map(p=>{const seen=p[9]&&flat.find(x=>x.src&&x.src.includes(p[9]+'-'));return `<article class="pc" id="pc-${PT.indexOf(p)}">${p[3]?`<div class="img"><img src="img/${p[3]}.webp" alt="" loading="lazy">${seen?`<button class="seen" data-n="${seen.i}">${PLAY.replace('M7 5l12 7-12 7z','M4 5h16v14H4z')}Seen on the course</button>`:''}</div>`:(LOGO[p[0]]?`<div class="img none logo"><img src="img/logos/${LOGO[p[0]]}" alt="${esc(p[0])} logo" loading="lazy"></div>`:`<div class="img none">${p[0]}</div>`)}
+   <div class="body">${LOGO[p[0]]&&p[3]?`<div class="plogo"><img src="img/logos/${LOGO[p[0]]}" alt="${esc(p[0])} logo" loading="lazy"></div>`:''}<h3>${p[0]}</h3><p class="type">${p[1]}</p><div>${p[2].map(i=>`<span class="tag">${SV[i]}</span>`).join('')}</div><p>${p[4]}</p>
    <details><summary>With UNDAC teams</summary><p>${p[5]}</p><p><a href="${p[7]}">${p[6]}</a></p>${p[8]?`<p class="cr">${p[8]} (reuse to confirm)</p>`:''}</details></div></article>`}).join('');
 }
 partners();
+$('#lwall').innerHTML=PT.map((p,i)=>LOGO[p[0]]?`<button role="listitem" class="lw" data-pc="${i}" title="${esc(p[0])}"><img src="img/logos/${LOGO[p[0]]}" alt="${esc(p[0])}" loading="lazy"></button>`:'').join('');
+$('#lwall').addEventListener('click',e=>{const b=e.target.closest('[data-pc]');if(!b)return;filt=-1;partners();const c=document.getElementById('pc-'+b.dataset.pc);if(c){c.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});c.classList.remove('flash');void c.offsetWidth;c.classList.add('flash')}});
 $('#chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;filt=+b.dataset.f;partners();$(`.chip[data-f="${filt}"]`)?.focus()});
 
 /* nav highlight, back to top, share */
@@ -1167,6 +1191,78 @@ logRefresh();
  else if((m=h.match(/^#simex-(\d)$/))){stepTo(+m[1]-1);setTimeout(()=>go('#simex'),200)}
  else if((m=h.match(/^#find=(.*)$/))){setTimeout(()=>palOpen(m[1]),300)}
  logRefresh()}
+
+
+/* ================= v7: emblem mosaic — every course photo, arranged as the UNDAC emblem ================= */
+{
+const cv=$('#emblem'),cover=cv&&cv.closest('.cover');
+if(cv&&cv.getContext){
+  const SPR={"t": 128, "cols": 10, "keys": ["d-202616-133857", "d-202616-143246", "d-202617-171930", "d-202617-183752", "d-202618-120029", "d-202618-163505", "d-202619-082913", "d-202619-091046", "d-202619-091911", "d-202619-115221", "d-202619-115504", "d-202619-141201", "d-202619-165711", "d-202619-174924", "d-202619-191824", "d-202619-212808", "d-202620-080450", "d-202620-081043", "d-202620-094642", "d-202620-170434", "k-142638", "d-202622-140011", "d-202622-182839", "k-091553", "k-094412", "k-101525", "k-131706", "k-132933", "k-150142", "k-155746", "k-160034", "d-202624-141936", "d-202624-142343", "d-202624-142711", "d-202624-142824", "d-202624-143040", "d-202624-143145", "d-202626-083619", "d-202626-084505", "d-202626-122538", "h-6530", "h-6613", "h-6620", "h-6638", "h-6640", "h-6641", "h-6648", "h-6651", "h-6653", "h-6655", "h-6661", "h-6668", "h-6671", "plenary", "session-coordination", "report-back", "report-back", "outdoor-station", "lawn-exercise", "courtyard", "osocc-notice-board", "osocc-syndicate", "exercise-briefing", "group-work", "savanna"]},T=SPR.t,SC=SPR.cols;
+  const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const tiles=[];SPR.keys.forEach((k,j)=>{const it=flat.find(x=>keyOf(x)===k);if(it)tiles.push({j,i:it.i})});
+  const sprite=new Image(),mark=new Image();sprite.src='img/mosaic-sprite.webp';mark.src='img/logo-mark.png';
+  const ctx=cv.getContext('2d');let W=0,H=0,DPR=1,S=16,cells=[],inner=[],bg=null,t0=0,raf=0,vis=true,px=-1e4,py=-1e4,lastSwap=0;
+  const ease=t=>1-Math.pow(1-t,3);
+  function layout(){
+    const r=cover.getBoundingClientRect();W=Math.round(r.width);H=Math.round(r.height);DPR=Math.min(2,devicePixelRatio||1);
+    cv.width=W*DPR;cv.height=H*DPR;
+    const mobile=W<=900;S=Math.max(8,Math.min(17,Math.round((mobile?W:H)/(mobile?50:58))));
+    // emblem box
+    const ar=368/332;let lh=mobile?Math.min(W*.86*ar,H*.6):H*.88,lw=lh/ar;let lx=mobile?(W-lw)/2:Math.max(W*.5,W-lw-W*.06),ly=mobile?Math.max(12,(Math.min(W*.96,560)-lh)/2):(H-lh)/2;
+    // sample the emblem
+    const oc=document.createElement('canvas');oc.width=Math.ceil(lw/S);oc.height=Math.ceil(lh/S);const ox=oc.getContext('2d');ox.drawImage(mark,0,0,oc.width,oc.height);
+    const md=ox.getImageData(0,0,oc.width,oc.height).data;
+    const cols=Math.ceil(W/S)+1,rows=Math.ceil(H/S)+1,gx=Math.round(lx/S),gy=Math.round(ly/S);
+    cells=[];inner=[];
+    const cx=(gx+oc.width/2)*S,cy=(gy+oc.height/2)*S,maxd=Math.hypot(W,H);
+    for(let r2=0;r2<rows;r2++)for(let c=0;c<cols;c++){
+      const mx=c-gx,my=r2-gy;let a=0;if(mx>=0&&my>=0&&mx<oc.width&&my<oc.height)a=md[(my*oc.width+mx)*4+3]/255;
+      const x=c*S,y=r2*S,cell={x,y,a,k:tiles[(c*7+r2*13)%tiles.length],pk:null,sw:0,d:Math.hypot(x-cx,y-cy)/maxd,rx:(Math.random()-.5),ry:(Math.random()-.5)};
+      cells.push(cell);if(a>.35)inner.push(cell);
+    }
+    // static background layer: every tile, very dim, slightly larger than the view so it can drift
+    bg=document.createElement('canvas');bg.width=(W+S*2)*DPR;bg.height=(H+S*2)*DPR;const b=bg.getContext('2d');b.scale(DPR,DPR);
+    b.fillStyle='#0a2440';b.fillRect(0,0,W+S*2,H+S*2);b.globalAlpha=.2;
+    for(let y=0;y<H+S*2;y+=S)for(let x=0;x<W+S*2;x+=S){const k=tiles[((x/S|0)*5+(y/S|0)*11)%tiles.length];b.drawImage(sprite,(k.j%SC)*T,(k.j/SC|0)*T,T,T,x,y,S-1,S-1)}
+    b.globalAlpha=1;const g=b.createLinearGradient(0,0,W,0);g.addColorStop(0,'rgba(10,36,64,.55)');g.addColorStop(.55,'rgba(10,36,64,.1)');g.addColorStop(1,'rgba(10,36,64,.35)');b.fillStyle=g;b.fillRect(0,0,W+S*2,H+S*2);
+    if(!t0)t0=performance.now();
+  }
+  function tile(k,x,y,s,al){ctx.globalAlpha=al;ctx.drawImage(sprite,(k.j%SC)*T,(k.j/SC|0)*T,T,T,x,y,s,s)}
+  function frame(now){
+    raf=0;if(!vis)return;
+    const t=now-t0;ctx.setTransform(DPR,0,0,DPR,0,0);
+    const dx=RM?0:Math.sin(now/9000)*S*.8-S,dy=RM?0:Math.cos(now/11000)*S*.6-S;
+    ctx.globalAlpha=1;ctx.drawImage(bg,0,0,bg.width,bg.height,dx,dy,W+S*2,H+S*2);
+    // swap a few tiles inside the emblem
+    if(!RM&&now-lastSwap>90&&t>2600){lastSwap=now;for(let n=0;n<3;n++){const c=inner[Math.random()*inner.length|0];if(c){c.pk=c.k;c.k=tiles[Math.random()*tiles.length|0];c.sw=now}}}
+    const R=S*6,sheen=(now/3200)%1.6-.3;let lens=[];
+    for(const c of inner){
+      const st=RM?1:ease(Math.min(1,Math.max(0,(t-c.d*1600-c.rx*250)/900)));if(st<=0)continue;
+      const ox=(1-st)*c.rx*S*14,oy=(1-st)*c.ry*S*14,dist=Math.hypot(c.x+S/2-px,c.y+S/2-py);
+      if(dist<R*1.05){lens.push([c,dist]);continue}
+      const g=Math.max(0,1-Math.abs((c.x/W+c.y/H*.35)-sheen)*5)*.25;const al=st*(.82+.18*c.a)+g;
+      const s2=(S-1)*st;
+      if(c.pk&&now-c.sw<600){const f=(now-c.sw)/600;tile(c.pk,c.x+ox,c.y+oy,s2,al*(1-f));tile(c.k,c.x+ox,c.y+oy,s2,al*f)}else tile(c.k,c.x+ox,c.y+oy,s2,Math.min(1,al));
+    }
+    // lens: tiles near the pointer grow so the photos can be seen
+    lens.sort((a,b)=>b[1]-a[1]);
+    for(const [c,d] of lens){const z=1+2.4*Math.pow(1-d/(R*1.05),1.6),s2=(S-1)*z,x=c.x+S/2-s2/2+(c.x+S/2-px)*(z-1)*.35,y=c.y+S/2-s2/2+(c.y+S/2-py)*(z-1)*.35;
+      ctx.globalAlpha=1;ctx.fillStyle='#fff';ctx.fillRect(x-1,y-1,s2+2,s2+2);tile(c.k,x,y,s2,1)}
+    ctx.globalAlpha=1;
+    if(!RM||t<200)raf=requestAnimationFrame(frame);
+  }
+  const kick=()=>{if(!raf&&vis)raf=requestAnimationFrame(frame)};
+  let ready=0;const go=()=>{if(++ready<2)return;layout();kick()};
+  sprite.onload=go;mark.onload=go;if(sprite.complete&&sprite.naturalWidth)go();if(mark.complete&&mark.naturalWidth)go();
+  let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{if(ready>=2){layout();kick()}},150)});
+  new IntersectionObserver(es=>{vis=es[0].isIntersecting&&!document.hidden;kick()}).observe(cover);
+  document.addEventListener('visibilitychange',()=>{vis=!document.hidden;kick()});
+  const hit=(x,y)=>inner.find(c=>x>=c.x&&x<c.x+S&&y>=c.y&&y<c.y+S);
+  cover.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();px=e.clientX-r.left;py=e.clientY-r.top;cover.classList.toggle('lens',!!hit(px,py));if(RM)frame(performance.now());kick()});
+  cover.addEventListener('pointerleave',()=>{px=py=-1e4;cover.classList.remove('lens');if(RM)frame(performance.now());kick()});
+  cv.addEventListener('click',e=>{const r=cv.getBoundingClientRect(),c=hit(e.clientX-r.left,e.clientY-r.top);if(c)open(c.k.i)});
+}
+}
 
 }
 </script>
