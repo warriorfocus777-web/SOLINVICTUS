@@ -10,7 +10,7 @@ const REALM = "iasc";
 const PREFIX = "/sol/reset/";
 const COOKIE = "solgate_iasc";
 const ITER = 20000;
-const VERIFIERS = ["b607e393efa6b58ca1e01e9b3f3cae6847b33e3fd85620e703e7a6a405fbb109", "ab1bf0069298fa1f8b22b2e14cc7b31a27d0004f89cbbcd459d5747adcd1360f"];
+const VERIFIERS = ["c3afc36e8bdd5fd642ec29aa0cd74cab17b04b284d54b0f8f3f65461a9befba7"];
 const MAX_AGE = 60 * 60 * 24 * 30;
 
 const enc = new TextEncoder();
