@@ -421,13 +421,72 @@ footer h3{color:#144372;font-size:17px;margin-bottom:8px}footer a{color:#1f69b3}
 .plogo img{max-height:100%;max-width:70%;object-fit:contain}
 @media (prefers-color-scheme:dark){.plogo{background:#fff;padding:6px 10px;border-radius:3px;align-self:flex-start;height:58px}}
 :root[data-theme=dark] .plogo{background:#fff;padding:6px 10px;border-radius:3px;align-self:flex-start}
+
+/* v8: views */
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:#144372;color:#fff;padding:10px 14px;border-radius:3px;font-weight:500}
+.skip:focus{top:8px}
+[data-view][hidden]{display:none!important}
+.vnav{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin:0;border-top:1px solid var(--line);background:var(--line)}
+.vnav a{display:flex;flex-direction:column;gap:2px;padding:22px max(4vw,16px);background:var(--bg);text-decoration:none;color:var(--head);transition:background .2s}
+.vnav a:hover{background:var(--pale)}.vnav a small{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.vnav a b{font:700 22px/1.15 var(--fc)}.vnav .nx{text-align:right;align-items:flex-end;grid-column:2}
+.nav a[aria-current=page]{border-bottom-color:#144372;font-weight:500}
+.doorsband{padding-top:clamp(34px,5vw,60px)}
+.findbig{display:flex;align-items:center;gap:12px;min-width:min(420px,100%);height:52px;padding:0 14px;border:1px solid var(--line);border-radius:4px;background:var(--card);color:var(--muted);font:400 16px var(--f);cursor:text;text-align:left}
+.findbig:hover{border-color:var(--blue)}.findbig svg{width:20px;height:20px;fill:none;stroke:var(--blue);stroke-width:1.9;stroke-linecap:round;flex:none}
+.findbig span{flex:1}.findbig kbd{font:500 12px var(--f);border:1px solid var(--line);border-radius:3px;padding:1px 7px;background:var(--sunk)}
+.cont{display:flex;align-items:center;gap:14px;margin:18px 0 0;padding:14px 18px;background:var(--pale);border-left:4px solid var(--blue);text-decoration:none;color:var(--head)}
+.cont b{font:700 18px var(--fc)}.cont small{color:var(--muted)}.cont i{margin-left:auto;font-style:normal;font-size:22px;color:var(--blue)}
+.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+.door{position:relative;display:flex;flex-direction:column;min-height:300px;overflow:hidden;background:#0a2440;color:#fff;text-decoration:none;isolation:isolate}
+.door img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .9s cubic-bezier(.2,.7,.1,1),filter .6s;filter:saturate(.85)}
+.door::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,36,64,.05) 20%,rgba(10,36,64,.88) 72%)}
+.door:hover img,.door:focus-visible img{transform:scale(1.05);filter:saturate(1.05)}
+.door .k{margin-top:auto;padding:0 22px;font:700 12px/1 var(--f);letter-spacing:.1em;text-transform:uppercase;color:#b9d4ef}
+.door h3{color:#fff;font-size:30px;padding:8px 22px 0}
+.door p{margin:6px 22px 0;font-size:15px;color:rgba(255,255,255,.86)}
+.door .fig{margin:14px 22px 20px;display:flex;align-items:center;gap:10px;font:700 15px var(--fc);color:#fff}
+.door .fig i{flex:1;height:3px;background:rgba(255,255,255,.22);position:relative;overflow:hidden;max-width:120px}.door .fig i::after{content:"";position:absolute;inset:0;width:var(--p,0%);background:#6aaae8}
+.door .go{position:absolute;right:18px;top:16px;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.5);display:grid;place-items:center;font-size:18px;transition:background .2s,transform .3s}
+.door:hover .go{background:#fff;color:#0a2440;transform:translateX(3px)}
+.door:focus-visible{outline:3px solid #6aaae8;outline-offset:3px}
+@media(max-width:980px){.doors{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.door.wide{grid-column:1/-1;min-height:200px}
+@media(max-width:560px){.doors{grid-template-columns:1fr}.door{min-height:190px}.door h3{font-size:26px}.findbig{min-width:0;width:100%}}
+.bbar{display:none}
+@media(max-width:760px){
+  .bbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:repeat(5,1fr);background:rgba(255,255,255,.97);border-top:1px solid #d9dee3;padding-bottom:env(safe-area-inset-bottom);backdrop-filter:blur(6px)}
+  .bbar a,.bbar button{display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 2px 9px;min-height:56px;border:0;background:none;color:#4a5560;font:500 11px var(--f);text-decoration:none}
+  .bbar svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+  .bbar [aria-current=page]{color:#1f69b3}
+  body{padding-bottom:64px}.totop{bottom:76px}
+  .top .nav{display:none}
+}
+
+/* v8b: emblem controls */
+.eline{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px 16px;margin-top:24px;max-width:480px;pointer-events:auto}.eline .dayc{grid-column:1/-1}
+.dayc{min-height:48px}.dayc b{display:block;font:700 20px/1.15 var(--fc);color:#fff;font-variant-numeric:tabular-nums}.dayc small{display:block;font-size:13px;color:#b9d4ef;margin-top:2px}
+#dayR{-webkit-appearance:none;appearance:none;width:100%;height:28px;background:transparent;cursor:pointer}
+#dayR::-webkit-slider-runnable-track{height:3px;background:linear-gradient(90deg,#6aaae8 var(--p,100%),rgba(255,255,255,.25) var(--p,100%))}
+#dayR::-moz-range-track{height:3px;background:rgba(255,255,255,.25)}#dayR::-moz-range-progress{height:3px;background:#6aaae8}
+#dayR::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;margin-top:-7.5px;border-radius:50%;background:#fff;border:3px solid #1f69b3}
+#dayR::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid #1f69b3}
+#dayR:focus-visible{outline:2px solid #fff;outline-offset:4px}
+.disb{min-height:40px;padding:0 14px;border:1px solid rgba(255,255,255,.55);border-radius:3px;background:transparent;color:#fff;font:500 14px var(--f);cursor:pointer}
+.disb:hover,.disb[aria-pressed=true]{background:rgba(255,255,255,.14)}
+.etip{position:absolute;z-index:3;pointer-events:none;max-width:280px;padding:8px 11px;background:rgba(6,24,44,.94);color:#fff;font-size:13px;line-height:1.35;border-radius:3px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.etip small{display:block;color:#b9d4ef;font-size:12px;margin-top:3px}
+dialog.zoomin .lb{animation:zin .38s cubic-bezier(.2,.7,.1,1);transform-origin:var(--ox,50%) var(--oy,50%)}
+@keyframes zin{from{opacity:0;transform:scale(.18)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){dialog.zoomin .lb{animation:none}}
 </style>
 </head>
 <body>
+<a class="skip" href="#main-content">Skip to content</a>
 <header class="top"><div class="wrap">
   <a class="brand" href="#top"><img src="img/logo-mark.png" width="332" height="368" alt="UNDAC"><span>Induction Course 2026<small>Nairobi, Kenya · 15–27 November</small></span></a>
   <nav class="nav" aria-label="Sections">
-    <a href="#structure">How it worked</a><a href="#programme">Programme</a><a href="#days">Albums</a><a href="#simex">SIMEX replay</a><a href="#osocc">OSOCC</a><a href="#refresh">Refresh</a><a href="#partners">Partners</a>
+    <a href="#programme">Programme</a><a href="#days">Albums</a><a href="#simex">SIMEX replay</a><a href="#osocc">OSOCC</a><a href="#refresh">Refresh</a><a href="#partners">Partners</a>
   </nav>
   <div class="tools">
     <button class="tool" id="findBtn" type="button" aria-label="Search the course" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K /"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>Search</span><kbd id="kbdHint">Ctrl K</kbd></button>
@@ -436,26 +495,38 @@ footer h3{color:#144372;font-size:17px;margin-bottom:8px}footer a{color:#1f69b3}
   <i class="readbar" id="readbar" aria-hidden="true"></i>
 </div></header>
 
-<main id="top">
-<section class="cover" aria-labelledby="t"><canvas id="emblem" aria-hidden="true"></canvas><div class="wrap">
+<main id="top"><span id="main-content" tabindex="-1"></span>
+<section class="cover" data-view="home" aria-labelledby="t"><canvas id="emblem" aria-hidden="true"></canvas><div class="etip" id="etip" hidden></div><div class="wrap">
   <div>
     <p class="eyebrow">Nairobi, Kenya · 15–27 November 2026</p>
     <h1 id="t">UNDAC Induction Course 2026</h1>
     <p>Thirteen days of sessions, exercises and a simulated deployment. This page keeps the course together for the new members, facilitators and partners who made it: the course day by day, a replay of the SIMEX and a refresher on what was covered.</p>
     <div class="btns"><a class="btn" href="#programme">Open the programme</a><a class="btn ghost" href="#days">Albums</a><a class="btn ghost" href="#refresh">Refresh your training</a><button class="btn ghost" id="share" type="button">Copy page link</button></div>
-    <p class="mosaic-hint" aria-hidden="true">The emblem is made of the course photos. Move across it, and select a tile to open the photo.</p>
+    <div class="eline" id="eline">
+      <div class="dayc" aria-live="polite"><b id="dayN">15–27 November 2026</b><small id="dayS">The emblem is made of the course photos</small></div>
+      <label class="sr" for="dayR">Show the photos of one day</label><input type="range" id="dayR" min="0" max="13" step="1" value="13" aria-valuetext="All days">
+      <button type="button" class="disb" id="disB" aria-pressed="false">Dissolve into the album</button>
+    </div>
+    <p class="mosaic-hint" aria-hidden="true">Move across the emblem to see the photos in colour; select one to open it. Drag the slider to see one day.</p>
   </div>
 </div></section>
 
-<div class="tiles" aria-label="Key figures">
+<div class="tiles" data-view="home" aria-label="Key figures">
   <div class="tile"><b>13 days</b><span>15 to 27 November 2026</span></div>
   <div class="tile"><b id="photoCount">—</b><span>photos and clips in the albums</span></div>
   <div class="tile"><b>10</b><span>operational partners profiled</span></div>
   <div class="tile"><b>5</b><span>steps in the SIMEX replay</span></div>
 </div>
-<div class="wrap"><p class="src">Sources: dates from the course poster (OCHA / UNDAC); partners from OCHA's brochure UNDAC Operational Partners (January 2019); photo and wall counts are live on this page.</p></div>
+<div class="wrap" data-view="home"><p class="src">Sources: dates from the course poster (OCHA / UNDAC); partners from OCHA's brochure UNDAC Operational Partners (January 2019); photo and wall counts are live on this page.</p></div>
 
-<section class="band" id="course" aria-labelledby="c-h"><div class="wrap reel">
+
+<section class="band doorsband" data-view="home" aria-labelledby="dr-h"><div class="wrap">
+  <div class="sechead"><div><p class="eyebrow">Inside this page</p><h2 id="dr-h">Go back over the course</h2></div>
+    <button type="button" class="findbig" id="findBig"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>Search sessions, photos, acronyms, partners…</span><kbd>/</kbd></button></div>
+  <a class="cont" id="cont" href="#" hidden></a>
+  <div class="doors" id="doors"></div>
+</div></section>
+<section class="band" id="course" data-view="days" aria-labelledby="c-h"><div class="wrap reel">
   <video controls preload="none" playsinline poster="img/reel-poster.jpg" aria-label="Video: a 60-second highlight reel of the course, with captions on deployment time, personal preparedness, the UNDAC Handbook methodology, a flood scenario and a simulated Reception and Departure Centre."><source src="media/reel.mp4" type="video/mp4"></video>
   <div>
     <p class="eyebrow">The course in 60 seconds</p>
@@ -471,7 +542,7 @@ footer h3{color:#144372;font-size:17px;margin-bottom:8px}footer a{color:#1f69b3}
   </div>
 </div></section>
 
-<section class="band" id="structure" aria-labelledby="s-h"><div class="wrap">
+<section class="band" id="structure" data-view="programme" aria-labelledby="s-h"><div class="wrap">
   <p class="eyebrow">How the course was built</p>
   <h2 id="s-h">Learn it, practise it, then live it</h2>
   <p class="lede">The programme moves in three layers. Course sessions introduce each building block. A desk-top exercise (DTX) puts the blocks to work in week 1. A simulation exercise (SIMEX) in week 2 runs a full deployment, from arrival to handover, and is debriefed at length.</p>
@@ -479,7 +550,7 @@ footer h3{color:#144372;font-size:17px;margin-bottom:8px}footer a{color:#1f69b3}
   <p class="src">Source: UNDAC Induction Course 2026 programme (OCHA / UNDAC), version of 18 November 2026. Session counts are taken from the programme.</p>
 </div></section>
 
-<section class="band sunk" id="programme" aria-labelledby="g-h"><div class="wrap">
+<section class="band sunk" id="programme" data-view="programme" aria-labelledby="g-h"><div class="wrap">
   <div class="sechead"><div><p class="eyebrow">Programme</p><h2 id="g-h">The two weeks, session by session</h2></div><p class="muted small" style="margin:0;max-width:48ch">Select a session to see when it ran, the photos taken during it and where to refresh it. Select a day to open its album. Use the legend to show or hide each strand.</p></div>
   <div class="tabs" role="tablist" aria-label="Programme weeks" id="calTabs">
     <button role="tab" id="ct-1" aria-controls="cal-1" aria-selected="true">Week 1 · Foundations and DTX<small>15–21 November</small></button>
@@ -492,15 +563,15 @@ footer h3{color:#144372;font-size:17px;margin-bottom:8px}footer a{color:#1f69b3}
   <p class="src">Source: UNDAC Induction Course 2026 programme spreadsheet (OCHA / UNDAC, updated 18 November 2026). Times are local (Nairobi). Free time is left blank.</p>
 </div></section>
 
-<section class="band" id="days" aria-labelledby="d-h"><div class="wrap">
+<section class="band" id="days" data-view="days" aria-labelledby="d-h"><div class="wrap">
   <div class="sechead"><div><p class="eyebrow">Albums</p><h2 id="d-h">The course, day by day</h2></div><p class="muted small" style="margin:0">Each photo is matched to the session running when it was taken. Select a photo to enlarge it; use the arrow keys to move through.</p></div>
   <div class="tabs" role="tablist" aria-label="Albums" id="weekTabs"></div>
   <div id="weekPanels"></div>
   <p class="src">Photos and videos: UNDAC Induction Course 2026, shared by participants in the course folder (photographers to confirm). Readable name cards are blurred; phone clips have no sound. Photos and clips from 22 to 26 November added from contributors' uploads, matched by capture time. Session labels come from matching each photo's capture time with the programme.</p>
 </div></section>
 
-<section class="band sunk" id="simex" aria-labelledby="s-h"><div class="wrap">
-  <div class="sechead"><div><p class="eyebrow">SIMEX replay</p><h2 id="s-h">Five steps through the simulated deployment</h2></div><p class="muted small" style="margin:0">From the briefing on 22 November to the last debrief: what happened, what the handbook says about it and one question to ask yourself. Use the arrow keys to step through.</p></div>
+<section class="band sunk" id="simex" data-view="simex" aria-labelledby="sx-h"><div class="wrap">
+  <div class="sechead"><div><p class="eyebrow">SIMEX replay</p><h2 id="sx-h">Five steps through the simulated deployment</h2></div><p class="muted small" style="margin:0">From the briefing on 22 November to the last debrief: what happened, what the handbook says about it and one question to ask yourself. Use the arrow keys to step through.</p></div>
   <div class="rail" role="tablist" aria-label="SIMEX steps" id="rail"></div>
   <div class="sprog" aria-hidden="true"><i id="railBar"></i></div>
   <div class="step" id="step" role="tabpanel" aria-live="polite"></div>
@@ -508,7 +579,7 @@ footer h3{color:#144372;font-size:17px;margin-bottom:8px}footer a{color:#1f69b3}
   <p class="src">Sources: times from the UNDAC Induction Course 2026 programme spreadsheet; handbook notes from the UNDAC Handbook, 8th edition (2024), sections named on each step; photos and clips from the course folder, matched by capture time. The handbook notes are paraphrased.</p>
 </div></section>
 
-<section class="band" id="osocc" aria-labelledby="o-h"><div class="wrap">
+<section class="band" id="osocc" data-view="osocc" aria-labelledby="o-h"><div class="wrap">
   <p class="eyebrow">Inside the OSOCC</p>
   <h2 id="o-h">The structure you worked in</h2>
   <p class="lede">The On-Site Operations Coordination Centre (OSOCC) is generally structured into four functions, each of which may be made up of several cells. Select a function to see its cells and where it appeared on the course.</p>
@@ -519,7 +590,7 @@ footer h3{color:#144372;font-size:17px;margin-bottom:8px}footer a{color:#1f69b3}
   <p class="src">Source: UNDAC Handbook, 8th edition (2024), section D.2.2 and figure D.2 (OSOCC functional structure). Not all functions or cells are needed in every situation.</p>
 </div></section>
 
-<section class="band sunk" id="refresh" aria-labelledby="r-h"><div class="wrap">
+<section class="band sunk" id="refresh" data-view="refresh" aria-labelledby="r-h"><div class="wrap">
   <p class="eyebrow">Refresher</p>
   <h2 id="r-h">Keep the training fresh</h2>
   <p class="lede">A knowledge check, the key concepts, two learning pathways and the handbook's acronyms. Everything here is drawn from the UNDAC Handbook (8th edition, 2024) and OCHA's own training pages, and points back to them.</p>
@@ -576,7 +647,7 @@ footer h3{color:#144372;font-size:17px;margin-bottom:8px}footer a{color:#1f69b3}
   </div>
 </div></section>
 
-<section class="band" id="partners" aria-labelledby="p-h"><div class="wrap">
+<section class="band" id="partners" data-view="partners" aria-labelledby="p-h"><div class="wrap">
   <p class="eyebrow">Partners</p>
   <h2 id="p-h">The people behind the course and the system</h2>
   <div class="course-p">
@@ -592,7 +663,7 @@ footer h3{color:#144372;font-size:17px;margin-bottom:8px}footer a{color:#1f69b3}
   <p class="src">Logos: each organisation's own published logo (vectorised or cleaned for display; use to be confirmed with each partner). Profiles summarise OCHA's brochure UNDAC Operational Partners (January 2019); the current list is kept by OCHA's Emergency Response Section on the <a href="https://undac.un.org/en/undac-network">UNDAC Network page</a>. Partner photos: credits as shown, reuse to confirm.</p>
 </div></section>
 
-<section class="band sunk" id="class" hidden aria-labelledby="k-h"><div class="wrap">
+<section class="band sunk" id="class" hidden data-view="class" aria-labelledby="k-h"><div class="wrap">
   <p class="eyebrow">Class of 2026</p>
   <h2 id="k-h">The class wall</h2>
   <p class="lede">New members, facilitators and partners from the Nairobi course, in their own words. To be added, send the course team your name as you want it shown, your organisation, your country and one line about the course.</p>
@@ -619,6 +690,13 @@ footer h3{color:#144372;font-size:17px;margin-bottom:8px}footer a{color:#1f69b3}
   <div><h3>Official sources</h3><p><a href="https://undac.un.org/en/about-undac">About UNDAC</a><br><a href="https://reliefweb.int/report/world/undac-handbook-8th-edition">UNDAC Handbook, 8th edition</a><br><a href="https://sites.google.com/dialoguing.org/oplg/courses/undac-induction">UNDAC Induction Course page</a><br><a href="https://undac.un.org/en/resources">UNDAC resources and training</a></p></div>
   <div><h3>Photos</h3><p>UNDAC Induction Course 2026, shared by participants (photographers to confirm). Location and device data removed; readable name cards blurred.</p></div>
 </div></footer>
+<nav class="bbar" aria-label="Quick navigation">
+  <a href="#top" data-v="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</a>
+  <a href="#programme" data-v="programme"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="1"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Programme</a>
+  <a href="#days" data-v="days"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>Albums</a>
+  <a href="#refresh" data-v="refresh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v5h-5"/></svg>Refresh</a>
+  <button type="button" id="bbFind"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>Search</button>
+</nav>
 <button class="totop" id="totop" aria-label="Back to top">↑</button>
 
 
@@ -1193,10 +1271,160 @@ logRefresh();
  logRefresh()}
 
 
+
+/* ================= v8b: emblem — thirteen days become the emblem (WebGL photomosaic) ================= */
+{
+const cv=$('#emblem'),cover=cv&&cv.closest('.cover');
+const ATL={"t": 128, "cols": 16, "w": 2048, "h": 1024, "keys": ["d-202616-133857", "d-202616-143246", "d-202617-171930", "d-202617-183752", "d-202618-120029", "d-202618-163505", "d-202619-082913", "d-202619-091046", "d-202619-091911", "d-202619-115221", "d-202619-115504", "d-202619-141201", "d-202619-165711", "d-202619-174924", "d-202619-191824", "d-202619-212808", "d-202620-080450", "d-202620-081043", "d-202620-094642", "d-202620-170434", "k-142638", "d-202622-140011", "d-202622-182839", "k-091553", "k-094412", "k-101525", "k-131706", "k-132933", "k-150142", "k-155746", "k-160034", "d-202624-141936", "d-202624-142343", "d-202624-142711", "d-202624-142824", "d-202624-143040", "d-202624-143145", "d-202626-083619", "d-202626-084505", "d-202626-122538", "h-6530", "h-6613", "h-6620", "h-6638", "h-6640", "h-6641", "h-6648", "h-6651", "h-6653", "h-6655", "h-6661", "h-6668", "h-6671", "plenary", "session-coordination", "report-back", "report-back", "outdoor-station", "lawn-exercise", "courtyard", "osocc-notice-board", "osocc-syndicate", "exercise-briefing", "group-work", "savanna"], "lum": [0.464, 0.44, 0.397, 0.494, 0.651, 0.393, 0.543, 0.476, 0.626, 0.631, 0.474, 0.523, 0.534, 0.592, 0.428, 0.286, 0.436, 0.591, 0.624, 0.712, 0.597, 0.48, 0.586, 0.433, 0.482, 0.414, 0.53, 0.508, 0.498, 0.506, 0.521, 0.572, 0.582, 0.607, 0.465, 0.473, 0.52, 0.553, 0.56, 0.541, 0.444, 0.474, 0.467, 0.443, 0.339, 0.274, 0.557, 0.286, 0.473, 0.498, 0.481, 0.438, 0.594, 0.483, 0.638, 0.509, 0.53, 0.58, 0.612, 0.349, 0.273, 0.554, 0.55, 0.525, 0.617]};
+let gl=null,ext=null;
+try{gl=cv.getContext('webgl',{antialias:true,alpha:false,premultipliedAlpha:false,preserveDrawingBuffer:false});ext=gl&&gl.getExtension('ANGLE_instanced_arrays')}catch(e){gl=null}
+if(gl&&ext)try{
+window.__emblemGL=true;
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const MON=['','','','','','','','','','','','','','','','15','16','17','18','19','20','21','22','23','24','25','26','27'];
+// photos available on this copy of the page, with their day and brightness
+const PH2=[];ATL.keys.forEach((k,j)=>{const it=flat.find(x=>keyOf(x)===k);if(it)PH2.push({j,it,day:it.d?it.d-15:12.6,lum:ATL.lum[j]})});
+const byDay=d=>PH2.filter(p=>Math.round(p.day)===d).length;
+// ---------- GL setup ----------
+const VS=`attribute vec2 a_c;attribute vec3 a_p;attribute vec3 a_a;attribute vec2 a_uv;attribute vec4 a_i;attribute vec3 a_s;
+uniform vec2 u_res;uniform float u_day;uniform float u_scrub;uniform vec2 u_ptr;uniform float u_R;uniform float u_dis;uniform vec2 u_tilt;uniform vec2 u_drift;uniform vec2 u_cell;
+varying vec2 v_uv;varying float v_t;varying float v_l;varying float v_a;varying float v_hl;varying float v_dim;varying float v_bg;
+void main(){float bg=a_i.w;vec3 p=mix(a_p,a_a,u_dis*(1.0-bg));
+float ap=bg>0.5?1.0:clamp((u_day-a_i.y)*1.5-a_i.z*0.45,0.0,1.0);ap=1.0-pow(1.0-ap,3.0);
+vec2 c=p.xy+p.z*0.5+u_drift*bg;float d=distance(c,u_ptr);float l=(1.0-bg)*smoothstep(u_R,0.0,d)*(1.0-u_dis*0.85);
+float sc=p.z*mix(0.15,1.0,ap)*(1.0+1.8*l)-(1.0-u_dis*(1.0-bg));
+vec2 dir=normalize(vec2(a_i.z-0.5,fract(a_i.z*7.13)-0.5)+vec2(0.0001));
+c+=dir*(1.0-ap)*180.0;c+=(c-u_ptr)*l*0.24;c+=u_tilt*(a_i.z-0.5)*12.0*(1.0-bg)*(1.0-u_dis);
+vec2 pos=c+(a_c-0.5)*max(sc,0.0);vec2 clip=pos/u_res*2.0-1.0;clip.y=-clip.y;
+gl_Position=vec4(clip,0.5*bg-0.5*l,1.0);
+v_uv=a_uv+mix(0.02+a_c*0.96,a_s.xy+a_c*a_s.z,u_dis*(1.0-bg))*u_cell;v_t=a_i.x;v_l=l;v_bg=bg;v_a=bg>0.5?(1.0-u_dis*0.7):ap;
+v_hl=0.0;v_dim=0.0;if(u_scrub>=0.0&&bg<0.5){v_hl=1.0-step(0.5,abs(a_i.y-u_scrub));v_dim=step(u_scrub+0.5,a_i.y)+step(a_i.y,u_scrub-0.5)*0.55;}}`;
+const FS=`precision mediump float;uniform sampler2D u_tex;uniform float u_disF;uniform float u_sweep;uniform vec2 u_dres;
+varying vec2 v_uv;varying float v_t;varying float v_l;varying float v_a;varying float v_hl;varying float v_dim;varying float v_bg;
+void main(){vec3 col=texture2D(u_tex,v_uv).rgb;float lum=dot(col,vec3(0.299,0.587,0.114));
+vec3 dk=vec3(0.039,0.141,0.251),md=vec3(0.122,0.412,0.702),lt=vec3(0.93,0.96,1.0);
+float k=clamp(v_t*0.82+(lum-0.5)*0.5+0.03,0.0,1.0);vec3 duo=mix(dk,md,smoothstep(0.0,0.52,k));duo=mix(duo,lt,smoothstep(0.52,1.0,k));
+if(v_bg>0.5)duo=mix(dk,md,0.1+lum*0.42);
+float rv=max(v_l,max(u_disF*(1.0-v_bg),v_hl));vec3 c=mix(duo,col,rv);c=mix(c,dk,v_dim*0.8);
+vec2 q=gl_FragCoord.xy/u_dres;float s=exp(-pow(q.x*0.8+(1.0-q.y)*0.35-u_sweep,2.0)*80.0);c+=s*0.2*v_t*(1.0-rv);
+gl_FragColor=vec4(c,v_a);}`;
+function sh(t,src){const o=gl.createShader(t);gl.shaderSource(o,src);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw gl.getShaderInfoLog(o);return o}
+const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,VS));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS))throw new Error('emblem link: '+gl.getProgramInfoLog(pr));gl.useProgram(pr);
+const U={};['u_res','u_day','u_scrub','u_ptr','u_R','u_dis','u_disF','u_tilt','u_drift','u_cell','u_tex','u_sweep','u_dres'].forEach(n=>U[n]=gl.getUniformLocation(pr,n));
+const AL={};['a_c','a_p','a_a','a_uv','a_i','a_s'].forEach(n=>AL[n]=gl.getAttribLocation(pr,n));
+const qb=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,qb);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([0,0,1,0,0,1,0,1,1,0,1,1]),gl.STATIC_DRAW);
+gl.enableVertexAttribArray(AL.a_c);gl.vertexAttribPointer(AL.a_c,2,gl.FLOAT,false,0,0);
+const ib=gl.createBuffer();
+const tex=gl.createTexture();let texOK=false;
+const atlas=new Image();atlas.src='img/mosaic-atlas.webp';
+const mark=new Image();mark.src='img/logo-mark.png';
+// ---------- layout ----------
+let W=0,H=0,DPR=1,N=0,leaves=[],lens=[],bgN=0,eb=null;
+function layout(){
+  const r=cover.getBoundingClientRect();if(r.width<10||r.height<10){W=0;return false}
+  W=Math.round(r.width);H=Math.round(r.height);DPR=Math.min(2,devicePixelRatio||1);cv.width=W*DPR;cv.height=H*DPR;
+  const mobile=W<=900,ar=368/332;
+  let lh=mobile?Math.min(W*.86*ar,H*.6):H*.88,lw=lh/ar,lx=mobile?(W-lw)/2:Math.max(W*.5,W-lw-W*.06),ly=mobile?Math.max(12,(Math.min(W*1.0,580)-lh)/2):(H-lh)/2;
+  eb={x:lx,y:ly,w:lw,h:lh};
+  const B=mobile?Math.max(18,Math.round(W/13)):Math.max(24,Math.min(40,Math.round(H/22))),m=Math.max(4,Math.round(B/8));
+  // emblem coverage via an integral image
+  const ew=Math.ceil(lw),eh=Math.ceil(lh),oc=document.createElement('canvas');oc.width=ew;oc.height=eh;const ox=oc.getContext('2d');ox.drawImage(mark,0,0,ew,eh);
+  const md=ox.getImageData(0,0,ew,eh).data,I=new Float32Array((ew+1)*(eh+1));
+  for(let y=0;y<eh;y++){let row=0;for(let x=0;x<ew;x++){row+=md[(y*ew+x)*4+3]/255;I[(y+1)*(ew+1)+x+1]=I[y*(ew+1)+x+1]+row}}
+  const cov=(x,y,s)=>{let x0=Math.max(0,Math.floor(x-lx)),y0=Math.max(0,Math.floor(y-ly)),x1=Math.min(ew,Math.ceil(x+s-lx)),y1=Math.min(eh,Math.ceil(y+s-ly));if(x1<=x0||y1<=y0)return 0;
+    const v=I[y1*(ew+1)+x1]-I[y0*(ew+1)+x1]-I[y1*(ew+1)+x0]+I[y0*(ew+1)+x0];return v/(s*s)};
+  leaves=[];
+  const add=(x,y,s,t,bg)=>leaves.push({x,y,s,t,bg});
+  const sub=(x,y,s)=>{const c=cov(x,y,s);if(c>0.04&&c<0.96&&s/2>=m){const h=s/2;sub(x,y,h);sub(x+h,y,h);sub(x,y+h,h);sub(x+h,y+h,h)}else if(c<0.05)add(x,y,s,0,1);else add(x,y,s,c,0)};
+  const gx0=Math.floor(lx/B)*B,gy0=Math.floor(ly/B)*B,gx1=Math.ceil((lx+lw)/B)*B,gy1=Math.ceil((ly+lh)/B)*B;
+  for(let y=-B;y<H+B;y+=B)for(let x=-B;x<W+B;x+=B){if(x>=gx0&&x<gx1&&y>=gy0&&y<gy1)sub(x,y,B);else add(x,y,B,0,1)}
+  // background tiles first (drawn behind), emblem tiles after
+  leaves.sort((a,b)=>b.bg-a.bg);
+  // photos: match brightness, spread days
+  const nEm=leaves.filter(l=>!l.bg).length,quota=Math.ceil(nEm/PH2.length*1.15),used=new Map();
+  leaves.forEach((l,i)=>{l.r=Math.random();
+    if(l.bg){l.p=PH2[(i*7)%PH2.length];return}
+    const want=.3+.5*l.t;const cand=PH2.map(p=>[Math.abs(p.lum-want)+Math.random()*.14+((used.get(p)||0)>=quota?9:0),p]).sort((a,b)=>a[0]-b[0]);
+    l.p=cand[Math.floor(Math.random()*Math.min(l.s>=B/2?14:5,cand.length))][1];used.set(l.p,(used.get(l.p)||0)+1)});
+  // album layout for "dissolve": every emblem tile, ordered by day and time
+  const phs=[...PH2].sort((a,b)=>a.day-b.day||(a.it.tm||'').localeCompare(b.it.tm||'')||a.j-b.j);
+  const rx=mobile?W*.04:W*.53,ry=mobile?14:H*.07,rw=mobile?W*.92:W*.43,rh=mobile?Math.min(W*.98,570)-28:H*.86;
+  const cols=Math.ceil(Math.sqrt(phs.length*rw/rh)),rows=Math.ceil(phs.length/cols),cs=Math.min(rw/cols,rh/rows),gap=Math.max(2,cs*.06);
+  phs.forEach((p,k)=>{const mine=leaves.filter(l=>!l.bg&&l.p===p),n=Math.max(1,Math.floor(Math.sqrt(mine.length))),ox=rx+(k%cols)*cs,oy=ry+Math.floor(k/cols)*cs,size=cs-gap;
+    mine.forEach((l,q)=>{const qq=q%(n*n),sx=(qq%n)/n,sy=Math.floor(qq/n)/n;l.ax=ox+sx*size;l.ay=oy+sy*size;l.as=size/n+.6;l.su=sx;l.sv=sy;l.ss=1/n})});
+  leaves.forEach(l=>{if(l.bg){l.ax=l.x;l.ay=l.y;l.as=l.s;l.su=0;l.sv=0;l.ss=1}});
+  // upload instances
+  const D=new Float32Array(leaves.length*15);const T=ATL.t,cw=T/ATL.w,ch=T/ATL.h;
+  leaves.forEach((l,i)=>{const o=i*15,j=l.p.j;D.set([l.x,l.y,l.s,l.ax,l.ay,l.as,(j%ATL.cols)*cw,Math.floor(j/ATL.cols)*ch,l.t,l.bg?0:l.p.day,l.r,l.bg,l.su||0,l.sv||0,l.ss||1],o)});
+  N=leaves.length;bgN=leaves.filter(l=>l.bg).length;
+  gl.bindBuffer(gl.ARRAY_BUFFER,ib);gl.bufferData(gl.ARRAY_BUFFER,D,gl.STATIC_DRAW);
+  const st=60;[['a_p',3,0],['a_a',3,12],['a_uv',2,24],['a_i',4,32],['a_s',3,48]].forEach(([n,sz,off])=>{gl.enableVertexAttribArray(AL[n]);gl.vertexAttribPointer(AL[n],sz,gl.FLOAT,false,st,off);ext.vertexAttribDivisorANGLE(AL[n],1)});
+  gl.uniform2f(U.u_cell,cw,ch);
+  return true;
+}
+// ---------- state & drawing ----------
+let day=RM?14.5:-0.4,dayT=0,started=0,scrub=-1,dis=0,disT=0,disA=0,disS=0,ptr=[-1e4,-1e4],tilt=[0,0],tiltT=[0,0],vis=true,raf=0,laid=false,R=110;
+const dayN=$('#dayN'),dayS=$('#dayS'),dayR=$('#dayR'),disB=$('#disB'),tip=$('#etip');
+const lbl=d=>{const dd=d+15;return `Day ${d+1} · ${wd(dd)} ${dd} November`};
+function counter(){
+  if(scrub>=0){dayN.textContent=lbl(scrub);const n=byDay(scrub),ss=PROG.filter(p=>p.d==scrub+15&&p.ty!='meal');const ty=[...new Set(ss.map(p=>TYN[p.ty]))].join(', ');dayS.textContent=`${n?n+(n>1?' photos and clips':' photo'):'No photos'} · ${ty||'free day'}`;return}
+  if(day<13){const d=Math.max(0,Math.min(12,Math.floor(day)));dayN.textContent=lbl(d);dayS.textContent='The course builds the emblem, day by day'}
+  else{dayN.textContent='15–27 November 2026';dayS.textContent=`${PH2.length} photos and clips make the emblem`}
+}
+function draw(now){
+  raf=0;if(!vis||!texOK)return;if(!laid){laid=layout();if(!laid)return}
+  if(!started)started=now;
+  const dt=Math.min(64,now-(draw.t||now));draw.t=now;
+  if(!RM){if(day<14.5){day=Math.min(14.5,(now-started-500)/520);}}
+  {const k=RM?1:Math.min(1,(now-disS)/1150);const e=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;dis=disA+(disT-disA)*e}
+  tilt[0]+=(tiltT[0]-tilt[0])*.06;tilt[1]+=(tiltT[1]-tilt[1])*.06;
+  gl.viewport(0,0,cv.width,cv.height);gl.clearColor(.039,.141,.251,1);gl.clearDepth(1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+  gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);
+  gl.uniform2f(U.u_res,W,H);gl.uniform2f(U.u_dres,cv.width,cv.height);gl.uniform1f(U.u_day,day);gl.uniform1f(U.u_scrub,scrub);
+  gl.uniform2f(U.u_ptr,ptr[0],ptr[1]);gl.uniform1f(U.u_R,R);gl.uniform1f(U.u_dis,dis);gl.uniform1f(U.u_disF,dis);gl.uniform2f(U.u_tilt,RM?0:tilt[0],RM?0:tilt[1]);
+  gl.uniform2f(U.u_drift,RM?0:Math.sin(now/9000)*14,RM?0:Math.cos(now/11000)*10);gl.uniform1f(U.u_sweep,RM?-9:((now/4200)%1.9)-.35);
+  gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tex);gl.uniform1i(U.u_tex,0);
+  ext.drawArraysInstancedANGLE(gl.TRIANGLES,0,6,N);
+  counter();
+  const moving=!RM||Math.abs(disT-dis)>.0005;
+  if(moving)raf=requestAnimationFrame(draw);
+}
+const kick=()=>{if(!raf&&vis)raf=requestAnimationFrame(draw)};
+atlas.onload=()=>{gl.bindTexture(gl.TEXTURE_2D,tex);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,atlas);gl.generateMipmap(gl.TEXTURE_2D);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+  const af=gl.getExtension('EXT_texture_filter_anisotropic');if(af)gl.texParameterf(gl.TEXTURE_2D,af.TEXTURE_MAX_ANISOTROPY_EXT,4);
+  if(mark.complete&&mark.naturalWidth){texOK=true;kick()}};
+mark.onload=()=>{if(atlas.complete&&atlas.naturalWidth&&!texOK)atlas.onload()};
+let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{laid=false;kick()},150)});
+addEventListener('viewchange',e=>{if(e.detail==='home'){laid=false;setTimeout(kick,30)}});
+new IntersectionObserver(es=>{vis=es[0].isIntersecting&&!document.hidden;kick()}).observe(cover);
+document.addEventListener('visibilitychange',()=>{vis=!document.hidden;draw.t=0;kick()});
+cv.addEventListener('webglcontextlost',e=>{e.preventDefault();vis=false});
+// ---------- pointer: lens, tilt, tooltip, open ----------
+const curPos=l=>[l.x+(l.ax-l.x)*dis,l.y+(l.ay-l.y)*dis,l.s+(l.as-l.s)*dis];
+const hit=(x,y)=>{for(let i=bgN;i<N;i++){const l=leaves[i],[lx,ly,ls]=curPos(l);if(x>=lx&&x<lx+ls&&y>=ly&&y<ly+ls)return l}return null};
+cover.addEventListener('pointermove',e=>{
+  const r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;ptr=[x,y];
+  if(e.pointerType==='mouse'){tiltT=[(x/W-.5)*2,(y/H-.5)*2]}
+  const l=(e.target===cv)&&hit(x,y);cover.classList.toggle('lens',!!l);
+  if(l&&e.pointerType==='mouse'){const it=l.p.it;tip.hidden=false;tip.innerHTML=`${esc(it.cap)}<small>${esc(it.lab)}</small>`;
+    const tx=Math.min(W-290,x+18),ty=y+18>H-80?y-70:y+18;tip.style.left=tx+'px';tip.style.top=ty+'px'}else tip.hidden=true;
+  if(RM)draw(performance.now());kick()});
+cover.addEventListener('pointerleave',()=>{ptr=[-1e4,-1e4];tiltT=[0,0];tip.hidden=true;cover.classList.remove('lens');if(RM)draw(performance.now());kick()});
+cv.addEventListener('click',e=>{const r=cv.getBoundingClientRect(),l=hit(e.clientX-r.left,e.clientY-r.top);if(!l)return;
+  lb.style.setProperty('--ox',e.clientX+'px');lb.style.setProperty('--oy',e.clientY+'px');lb.classList.add('zoomin');setTimeout(()=>lb.classList.remove('zoomin'),420);tip.hidden=true;open(l.p.it.i)});
+// ---------- timeline & dissolve ----------
+const setP=()=>dayR.style.setProperty('--p',(dayR.value/13*100)+'%');
+dayR.addEventListener('input',()=>{const v=+dayR.value;scrub=v>=13?-1:v;if(scrub>=0)day=14.5;dayR.setAttribute('aria-valuetext',scrub<0?'All days':lbl(scrub));setP();counter();if(RM)draw(performance.now());kick()});
+disB.onclick=()=>{disA=dis;disS=performance.now();disT=disT?0:1;disB.setAttribute('aria-pressed',!!disT);disB.textContent=disT?'Re-form the emblem':'Dissolve into the album';day=14.5;kick()};
+setP();counter();
+}catch(err){console.warn(err);window.__emblemGL=false;const n=cv.cloneNode(false);cv.replaceWith(n);$('#eline').hidden=true}
+}
+
 /* ================= v7: emblem mosaic — every course photo, arranged as the UNDAC emblem ================= */
 {
 const cv=$('#emblem'),cover=cv&&cv.closest('.cover');
-if(cv&&cv.getContext){
+if(cv&&cv.getContext&&!window.__emblemGL){
   const SPR={"t": 128, "cols": 10, "keys": ["d-202616-133857", "d-202616-143246", "d-202617-171930", "d-202617-183752", "d-202618-120029", "d-202618-163505", "d-202619-082913", "d-202619-091046", "d-202619-091911", "d-202619-115221", "d-202619-115504", "d-202619-141201", "d-202619-165711", "d-202619-174924", "d-202619-191824", "d-202619-212808", "d-202620-080450", "d-202620-081043", "d-202620-094642", "d-202620-170434", "k-142638", "d-202622-140011", "d-202622-182839", "k-091553", "k-094412", "k-101525", "k-131706", "k-132933", "k-150142", "k-155746", "k-160034", "d-202624-141936", "d-202624-142343", "d-202624-142711", "d-202624-142824", "d-202624-143040", "d-202624-143145", "d-202626-083619", "d-202626-084505", "d-202626-122538", "h-6530", "h-6613", "h-6620", "h-6638", "h-6640", "h-6641", "h-6648", "h-6651", "h-6653", "h-6655", "h-6661", "h-6668", "h-6671", "plenary", "session-coordination", "report-back", "report-back", "outdoor-station", "lawn-exercise", "courtyard", "osocc-notice-board", "osocc-syndicate", "exercise-briefing", "group-work", "savanna"]},T=SPR.t,SC=SPR.cols;
   const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
   const tiles=[];SPR.keys.forEach((k,j)=>{const it=flat.find(x=>keyOf(x)===k);if(it)tiles.push({j,i:it.i})});
@@ -1262,6 +1490,64 @@ if(cv&&cv.getContext){
   cover.addEventListener('pointerleave',()=>{px=py=-1e4;cover.classList.remove('lens');if(RM)frame(performance.now());kick()});
   cv.addEventListener('click',e=>{const r=cv.getBoundingClientRect(),c=hit(e.clientX-r.left,e.clientY-r.top);if(c)open(c.k.i)});
 }
+}
+
+
+/* ================= v8: views — a short home, then one section at a time ================= */
+{
+const VIEWS=[...new Set([...document.querySelectorAll('[data-view]')].filter(e=>!e.hidden).map(e=>e.dataset.view))];
+document.querySelectorAll('[data-view]').forEach(e=>{if(e.hidden)e.dataset.off='1'});
+const META={programme:['Programme','The two weeks, session by session, and how the course was built'],days:['Albums','Every day of the course, matched to the session running'],simex:['SIMEX replay','Five steps through the simulated deployment'],osocc:['Inside the OSOCC','The structure you worked in, function by function'],refresh:['Refresh','Knowledge check, acronym drill and learning pathways'],partners:['Partners','The organisations that deploy with UNDAC teams'],class:['Class of 2026','Names and notes from the class']};
+const ORDER=['programme','days','simex','osocc','refresh','partners','class'].filter(v=>VIEWS.includes(v));
+let cur=null;
+const firstOf=v=>document.querySelector(`[data-view="${v}"]:not([data-off])`);
+// previous / next at the end of each section
+ORDER.forEach((v,i)=>{const els=[...document.querySelectorAll(`[data-view="${v}"]`)],last=els[els.length-1];const n=document.createElement('nav');n.className='vnav';n.dataset.view=v;n.setAttribute('aria-label','More sections');
+  const pv=ORDER[i-1],nx=ORDER[i+1];
+  n.innerHTML=(pv?`<a href="#${firstOf(pv).id||pv}" data-go="${pv}"><small>← Previous</small><b>${META[pv][0]}</b></a>`:`<a href="#top" data-go="home"><small>← Back to</small><b>Home</b></a>`)+(nx?`<a class="nx" href="#${firstOf(nx).id||nx}" data-go="${nx}"><small>Next →</small><b>${META[nx][0]}</b></a>`:`<a class="nx" href="#top" data-go="home"><small>Back to →</small><b>Home</b></a>`);
+  last.after(n)});
+function show(v,opt={}){
+  if(!VIEWS.includes(v))v='home';
+  const changed=v!==cur;cur=v;
+  document.querySelectorAll('[data-view]').forEach(e=>{e.hidden=e.dataset.off==='1'||e.dataset.view!==v});
+  document.querySelectorAll('.nav a, .bbar a').forEach(a=>{const t=document.querySelector(a.getAttribute('href'));const tv=a.dataset.v||(t&&t.closest('[data-view]')?.dataset.view);if(tv===v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  document.title=(v==='home'?'':META[v][0]+' · ')+'UNDAC Induction Course 2026 · Kenya';
+  if(v!=='home')store.set('ind26-last',v);
+  if(changed&&!opt.noScroll){scrollTo(0,0);if(opt.focus){const h=firstOf(v)?.querySelector('h2,h1');if(h){h.tabIndex=-1;h.focus({preventScroll:true})}}}
+  if(v==='home')doors();
+  dispatchEvent(new CustomEvent('viewchange',{detail:v}));
+}
+window.__show=show;
+// any scroll to an element first brings its section into view
+const _siv=Element.prototype.scrollIntoView;
+Element.prototype.scrollIntoView=function(...a){const w=this.closest&&this.closest('[data-view]');if(w&&w.dataset.view!==cur)show(w.dataset.view,{noScroll:true});return _siv.apply(this,a)};
+// in-page links
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href^="#"]');if(!a||e.defaultPrevented||e.metaKey||e.ctrlKey)return;
+  const h=a.getAttribute('href');if(h==='#'||/^#(day-|photo-|simex-|find=)/.test(h))return;
+  if(h==='#top'||h==='#main-content'&&cur==='home'){e.preventDefault();show('home',{focus:true});history.pushState(null,'',location.pathname+location.search);return}
+  if(h==='#main-content'){e.preventDefault();const t=firstOf(cur)?.querySelector('h2,h1');if(t){t.tabIndex=-1;t.focus()}return}
+  const t=document.querySelector(h);const w=t&&t.closest('[data-view]');if(!w)return;
+  e.preventDefault();const v=w.dataset.view;const isFirst=firstOf(v)===t;
+  show(v,{focus:isFirst});if(!isFirst)t.scrollIntoView({block:'start'});
+  history.pushState(null,'',h);
+},true);
+function route(){const h=decodeURIComponent(location.hash||'');
+  if(!h||h==='#top'){show('home');return}
+  if(/^#(day-|photo-|simex-|find=)/.test(h)){if(!cur)show(/^#photo-|^#find=/.test(h)?'home':(h.startsWith('#day-')?'days':'simex'));return}
+  const t=document.querySelector(h);const w=t&&t.closest('[data-view]');show(w?w.dataset.view:'home');if(t&&w&&firstOf(w.dataset.view)!==t)requestAnimationFrame(()=>t.scrollIntoView({block:'start'}))}
+addEventListener('popstate',route);
+// home: section cards
+const IMG={programme:'d-202619-141201',days:'d-202616-133857',simex:'h-6648',osocc:'d-202624-142824',refresh:'d-202620-094642',partners:'d-202619-174924',class:'d-202619-212808'};
+function doors(){
+  const L=logData(),pct=Math.round(L.reduce((n,x)=>n+Math.min(1,x.p),0)/L.length*100),sim=store.get('ind26-simex',[]).length;
+  const FIG={programme:[`${new Set(PROG.filter(p=>p.n).map(p=>p.n)).size} numbered sessions · 13 days`,null],days:[`${flat.length} photos and clips`,null],simex:[`${sim} of ${ST.length} steps walked`,sim/ST.length],osocc:[`${FN.length} functions · ${FN.reduce((n,f)=>n+f.c.length,0)} cells`,null],refresh:[`${pct}% of your review done`,pct/100],partners:[`${PT.length} operational partners`,null],class:['The class wall',null]};
+  $('#doors').innerHTML=ORDER.map((v,i)=>`<a class="door${ORDER.length%3===1&&i===ORDER.length-1?' wide':''}" href="#${firstOf(v).id}"><img src="img/${IMG[v]}-800.webp" alt="" loading="lazy"><span class="go" aria-hidden="true">→</span><span class="k">${String(i+1).padStart(2,'0')}</span><h3>${META[v][0]}</h3><p>${META[v][1]}</p><span class="fig">${FIG[v][0]}${FIG[v][1]!=null?`<i style="--p:${Math.round(FIG[v][1]*100)}%"></i>`:''}</span></a>`).join('');
+  const last=store.get('ind26-last',null),c=$('#cont');
+  if(last&&ORDER.includes(last)){c.hidden=false;c.href='#'+firstOf(last).id;c.innerHTML=`<span><small>Continue where you left off</small><br><b>${META[last][0]}</b></span><i aria-hidden="true">→</i>`}else c.hidden=true;
+}
+$('#findBig').onclick=()=>palOpen('');$('#bbFind').onclick=()=>palOpen('');
+route();
 }
 
 }
