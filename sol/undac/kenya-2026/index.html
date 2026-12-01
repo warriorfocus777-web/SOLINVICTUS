@@ -479,6 +479,49 @@ footer h3{color:#144372;font-size:17px;margin-bottom:8px}footer a{color:#1f69b3}
 dialog.zoomin .lb{animation:zin .38s cubic-bezier(.2,.7,.1,1);transform-origin:var(--ox,50%) var(--oy,50%)}
 @keyframes zin{from{opacity:0;transform:scale(.18)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){dialog.zoomin .lb{animation:none}}
+
+/* v9: Super José */
+.jose{position:fixed;right:max(14px,2vw);bottom:max(14px,2vw);z-index:60;font-family:var(--f)}
+.jl{position:relative;width:56px;height:56px;padding:0;border:2px solid #fff;border-radius:50%;background:#1f69b3;box-shadow:0 6px 18px rgba(9,30,55,.28);cursor:pointer;transition:transform .35s cubic-bezier(.2,.7,.1,1),box-shadow .3s;overflow:visible}
+.jl img{width:100%;height:100%;border-radius:50%;display:block}
+.jl:hover,.jl:focus-visible{transform:translateY(-3px) rotate(-4deg);box-shadow:0 10px 26px rgba(9,30,55,.35)}
+.jl:focus-visible{outline:3px solid #6aaae8;outline-offset:3px}
+.jdot{position:absolute;right:1px;top:1px;width:12px;height:12px;border-radius:50%;background:#e8b04b;border:2px solid #fff}
+.jl[aria-expanded=true] .jdot,.jose.seen .jdot{display:none}
+.jhint{position:absolute;right:66px;bottom:6px;width:230px;padding:11px 30px 11px 13px;background:#fff;color:#1c2a38;border:1px solid #d9dee3;border-radius:10px 10px 2px 10px;font-size:13.5px;line-height:1.4;box-shadow:0 8px 24px rgba(9,30,55,.18);animation:jin .4s cubic-bezier(.2,.7,.1,1)}
+.jhx{position:absolute;right:4px;top:3px;border:0;background:none;font-size:18px;color:#7a8794;cursor:pointer;padding:2px 6px}
+.jp{position:absolute;right:0;bottom:68px;width:min(372px,calc(100vw - 28px));height:min(560px,calc(100vh - 120px));display:flex;flex-direction:column;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 22px 60px rgba(9,30,55,.32);overflow:hidden;animation:jin .3s cubic-bezier(.2,.7,.1,1);transform-origin:bottom right}
+@keyframes jin{from{opacity:0;transform:translateY(8px) scale(.97)}to{opacity:1;transform:none}}
+.jp header{display:flex;align-items:center;gap:10px;padding:12px 12px 12px 14px;background:#144372;color:#fff}
+.jp header img{width:40px;height:40px;border-radius:50%;border:2px solid rgba(255,255,255,.7)}
+.jp header b{display:block;font:700 17px/1.1 var(--fc)}.jp header small{display:block;font-size:11.5px;color:#b9d4ef;margin-top:2px}
+.jx{margin-left:auto;width:34px;height:34px;border:0;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;font-size:20px;cursor:pointer}
+.jx:hover{background:rgba(255,255,255,.22)}
+.jlog{flex:1;overflow-y:auto;padding:14px 12px 6px;display:flex;flex-direction:column;gap:8px;scroll-behavior:smooth;background:var(--bg)}
+.jm{max-width:88%;padding:9px 12px;border-radius:12px;font-size:14.5px;line-height:1.45;animation:jin .25s ease-out}
+.jm.b{align-self:flex-start;background:var(--card);border:1px solid var(--line);border-bottom-left-radius:3px}
+.jm.u{align-self:flex-end;background:#1f69b3;color:#fff;border-bottom-right-radius:3px}
+.jm b{color:var(--head)}.jm.u b{color:#fff}
+.jm .acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.jm .acts button{border:1px solid #1f69b3;background:transparent;color:#1f69b3;border-radius:14px;padding:4px 10px;font:500 13px var(--f);cursor:pointer;text-align:left}
+.jm .acts button:hover{background:#e6eff8}
+.jm .acts button.ok{background:#e3f1e7;border-color:#2e7d4f;color:#1e5c38}.jm .acts button.no{background:#fbe9e7;border-color:#b3412e;color:#8a2e1f}
+.jm small{display:block;color:var(--muted);font-size:12px;margin-top:6px}
+.jm.typing{display:flex;gap:4px;padding:12px}.jm.typing i{width:6px;height:6px;border-radius:50%;background:#8aa4bf;animation:jdots 1s infinite}.jm.typing i:nth-child(2){animation-delay:.15s}.jm.typing i:nth-child(3){animation-delay:.3s}
+@keyframes jdots{0%,60%,100%{opacity:.3;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+.jchips{display:flex;gap:6px;padding:8px 12px;overflow-x:auto;scrollbar-width:none;border-top:1px solid var(--line);background:var(--card)}
+.jchips button{flex:none;border:1px solid var(--line);background:var(--bg);color:var(--head);border-radius:14px;padding:5px 11px;font:500 13px var(--f);cursor:pointer}
+.jchips button:hover{border-color:#1f69b3;color:#1f69b3}
+.jin{display:flex;gap:6px;padding:10px 12px 12px;background:var(--card)}
+.jin input{flex:1;min-width:0;height:42px;padding:0 12px;border:1px solid var(--line);border-radius:21px;background:var(--bg);color:var(--ink);font:400 15px var(--f)}
+.jin input:focus-visible{outline:2px solid #1f69b3;outline-offset:1px}
+.jin button{width:42px;height:42px;border:0;border-radius:50%;background:#1f69b3;color:#fff;cursor:pointer;display:grid;place-items:center}
+.jin svg{width:18px;height:18px;fill:currentColor}
+.jfly{position:fixed;z-index:70;left:0;top:30vh;width:min(300px,46vw);height:auto;pointer-events:none;filter:drop-shadow(0 18px 30px rgba(9,30,55,.35));animation:jfly 3.2s cubic-bezier(.45,.05,.35,1) forwards}
+@keyframes jfly{0%{transform:translate(-120%,30vh) rotate(-14deg)}45%{transform:translate(38vw,-6vh) rotate(-6deg)}60%{transform:translate(50vw,-8vh) rotate(-3deg) scale(1.04)}100%{transform:translate(115vw,-40vh) rotate(-16deg)}}
+@media(prefers-reduced-motion:reduce){.jfly{animation:jfade 2.4s forwards;left:50%;top:50%;transform:translate(-50%,-50%)}@keyframes jfade{0%,100%{opacity:0}20%,80%{opacity:1}}.jp,.jm,.jhint{animation:none}}
+.totop{right:calc(max(14px,2vw) + 5px);bottom:calc(max(14px,2vw) + 68px)}
+@media(max-width:760px){.jose{bottom:74px;right:12px}.jl{width:50px;height:50px}.jp{bottom:60px;height:min(520px,calc(100vh - 170px))}.totop{right:76px;bottom:76px}}
 </style>
 </head>
 <body>
@@ -697,6 +740,18 @@ dialog.zoomin .lb{animation:zin .38s cubic-bezier(.2,.7,.1,1);transform-origin:v
   <a href="#refresh" data-v="refresh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v5h-5"/></svg>Refresh</a>
   <button type="button" id="bbFind"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>Search</button>
 </nav>
+
+<div class="jose" id="jose">
+  <button type="button" class="jl" id="jl" aria-expanded="false" aria-controls="jp" aria-label="Ask Super José, the guide to this page"><img src="img/jose-face.webp" alt="" width="56" height="56"><span class="jdot" aria-hidden="true"></span></button>
+  <div class="jhint" id="jhint" hidden><button type="button" class="jhx" aria-label="Dismiss">×</button>Need a hand? I know every session, photo and acronym on this page.</div>
+  <section class="jp" id="jp" role="dialog" aria-label="Super José, guide to this page" hidden>
+    <header><img src="img/jose-face.webp" alt="" width="40" height="40"><div><b>Super José</b><small>Your guide · works offline, nothing is sent anywhere</small></div><button type="button" class="jx" id="jx" aria-label="Close the guide">×</button></header>
+    <div class="jlog" id="jlog" role="log" aria-live="polite"></div>
+    <div class="jchips" id="jchips"></div>
+    <form class="jin" id="jin" autocomplete="off"><label class="sr" for="jq">Ask Super José</label><input id="jq" placeholder="Ask about a day, a session, an acronym…" maxlength="160"><button type="submit" aria-label="Send"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l16-8-6 16-2.5-6.5z"/></svg></button></form>
+  </section>
+</div>
+<img class="jfly" id="jfly" src="img/jose.webp" alt="" aria-hidden="true" hidden>
 <button class="totop" id="totop" aria-label="Back to top">↑</button>
 
 
@@ -1548,6 +1603,94 @@ function doors(){
 }
 $('#findBig').onclick=()=>palOpen('');$('#bbFind').onclick=()=>palOpen('');
 route();
+}
+
+
+/* ================= v9: Super José — a guide that answers from the page's own data ================= */
+{
+const J=$('#jose'),jl=$('#jl'),jp=$('#jp'),log=$('#jlog'),chips=$('#jchips'),inp=$('#jq'),hint=$('#jhint');
+const RMJ=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nrm=t=>norm(t).replace(/[^\w\s/&+-]/g,' ').replace(/\s+/g,' ').trim();
+const ACT=[];const act=(label,fn)=>{ACT.push(fn);return `<button type="button" data-a="${ACT.length-1}">${label}</button>`};
+const close=()=>{jp.hidden=true;jl.setAttribute('aria-expanded','false');jl.focus({preventScroll:true})};
+function say(html,acts,delay){const t=document.createElement('div');t.className='jm b typing';t.innerHTML='<i></i><i></i><i></i>';log.appendChild(t);log.scrollTop=log.scrollHeight;
+  setTimeout(()=>{t.className='jm b';t.innerHTML=html+(acts&&acts.length?`<div class="acts">${acts.join('')}</div>`:'');log.scrollTop=log.scrollHeight},RMJ?0:(delay??380+Math.min(700,html.length*4)))}
+function me(t){const d=document.createElement('div');d.className='jm u';d.textContent=t;log.appendChild(d);log.scrollTop=log.scrollHeight}
+const CHIPS=[['Where do I start?','start'],['What happened on day 9?','day 9'],['What is an RDC?','what is RDC'],['Quiz me','quiz me'],['My progress','my progress'],['Show me the SIMEX','show me the simex']];
+chips.innerHTML=CHIPS.map(([l,q])=>`<button type="button" data-q="${esc(q)}">${l}</button>`).join('');
+chips.addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(b){ask(b.textContent,b.dataset.q)}});
+log.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const f=ACT[+b.dataset.a];if(f)f(b)});
+const openView=v=>{__show(v,{focus:true});if(innerWidth<760)close()};
+let greeted=false;
+function greet(){if(greeted)return;greeted=true;
+  say(`Hi, I'm <b>Super José</b>. Cape on, passport ready. I can take you to any day, session or photo, explain an acronym, or quiz you on the handbook.`,[],300);
+  say(`Try a question below, or type something like <b>“Tuesday 24”</b>, <b>“OSOCC”</b> or <b>“photos of the RDC”</b>.`,[],900)}
+function openJ(){jp.hidden=false;jl.setAttribute('aria-expanded','true');J.classList.add('seen');hint.hidden=true;try{sessionStorage.setItem('jose-seen','1')}catch(e){}greet();setTimeout(()=>inp.focus({preventScroll:true}),60)}
+jl.onclick=()=>jp.hidden?openJ():close();$('#jx').onclick=close;
+jp.addEventListener('keydown',e=>{if(e.key==='Escape'){e.stopPropagation();close()}});
+hint.querySelector('.jhx').onclick=()=>{hint.hidden=true;try{sessionStorage.setItem('jose-seen','1')}catch(e){}};
+try{if(!sessionStorage.getItem('jose-seen'))setTimeout(()=>{if(jp.hidden&&!document.querySelector('dialog[open]')){hint.hidden=false;setTimeout(()=>hint.hidden=true,9000)}},7000)}catch(e){}
+$('#jin').addEventListener('submit',e=>{e.preventDefault();const t=inp.value.trim();if(!t)return;inp.value='';ask(t,t)});
+
+// ---------- understanding ----------
+const DAYW={monday:23,tuesday:24,wednesday:25,thursday:26,friday:27,saturday:21,sunday:22};
+function dayFrom(q){let m;
+  if((m=q.match(/\bday\s*(\d{1,2})\b/))&&+m[1]>=1&&+m[1]<=13)return +m[1]+14;
+  if((m=q.match(/\b(1[5-9]|2[0-7])(?:st|nd|rd|th)?\s*(?:nov|november)?\b/))&&/nov|day|on|the|\d\s*$|^\d/.test(q))return +m[1];
+  for(const [w,d] of Object.entries(DAYW))if(q.includes(w)){const n=q.match(/\b(1[5-9]|2[0-7])\b/);if(n)return +n[1];return q.includes('first')||q.includes('week 1')?d-7:d}
+  if(/\b(today|yesterday)\b/.test(q))return null;
+  return null}
+function dayAnswer(d){
+  const ss=PROG.filter(p=>p.d==d&&p.ty!='meal'),seen=new Set(),list=ss.filter(p=>{const k=p.name;if(seen.has(k))return false;seen.add(k);return true});
+  const n=PH.filter(x=>x.d==d).length;
+  const top=list.slice(0,6).map(p=>`${p.s} ${esc(label(p))}`).join('<br>');
+  say(`<b>Day ${d-14} · ${wd(d)} ${d} November</b> (week ${d<22?1:2}).<br>${top||'No sessions in the programme that day.'}${list.length>6?`<small>and ${list.length-6} more</small>`:''}<small>${n?n+' photos and clips from that day':'No photos from that day in the folder'}</small>`,
+    [act('Open the day album',()=>{goDay(d);if(innerWidth<760)close()}),act('See it in the programme',()=>{const p=list[0];if(p)openSession(p.i);else openView('programme');if(innerWidth<760)close()})])}
+function quizMe(){
+  const x=Q[Math.floor(Math.random()*Q.length)];
+  say(`<b>Quick one.</b> ${x.q}`,x.o.map((o,i)=>act(`${'ABCD'[i]}. ${o}`,b=>{const box=b.parentElement;if(box.dataset.done)return;box.dataset.done=1;
+    box.querySelectorAll('button').forEach((bb,j)=>{bb.disabled=true;if(j===x.a)bb.classList.add('ok')});const ok=i===x.a;if(!ok)b.classList.add('no');
+    say(`${ok?'<b>Correct.</b> Nice work.':`<b>Not quite.</b> It's ${'ABCD'[x.a]}.`} ${x.e}<small>Source: ${x.s}</small>`,[act('Another one',quizMe),act('Take the full check',()=>{openView('refresh');$('#tb-quiz').click()})])})),300)}
+function progress(){const L=logData(),pct=Math.round(L.reduce((n,x)=>n+Math.min(1,x.p),0)/L.length*100);
+  say(`You're at <b>${pct}%</b> of the after-course review.<br>${L.map(x=>`${x.t}: ${x.v}`).join('<br>')}<small>Kept in this browser only.</small>`,
+    L.filter(x=>x.p<1).slice(0,2).map(x=>act(x.a,()=>{x.run();if(innerWidth<760)close()})))}
+function fly(){const f=$('#jfly');f.hidden=false;f.style.animation='none';void f.offsetWidth;f.style.animation='';setTimeout(()=>f.hidden=true,3300)}
+window.__fly=fly;
+const VIEWQ=[[/\b(programme|program|schedule|calendar|agenda)\b/,'programme','the programme'],[/\b(album|albums|photos?|pictures?|gallery)\s*$/,'days','the albums'],[/\b(simex|simulation)\b/,'simex','the SIMEX replay'],[/\b(refresh|refresher|revise|review)\b/,'refresh','the refresher'],[/\b(partners?)\b\s*$/,'partners','the partners'],[/\b(class wall|class of 2026)\b/,'class','the class wall']];
+function ask(shown,raw){
+  me(shown);const q=nrm(raw);let m;
+  if(!q){return}
+  if(/^(hi|hello|hey|hola|bonjour|salut|good (morning|afternoon|evening))\b/.test(q)){say(`Hello! What would you like to go back over? A day, a session, a photo or an acronym?`);return}
+  if(/\b(thanks|thank you|merci|gracias|cheers)\b/.test(q)){say(`Any time. Coordination saves lives, and good guides save time.`);return}
+  if(/\b(bye|goodbye|ciao|see you)\b/.test(q)){say(`See you on the next deployment.`,[act('Close',close)]);return}
+  if(/\b(super|fly|cape|superjose|super jose)\b/.test(q)&&!/\bsupport\b/.test(q)){say(`Up, up and deployed.`);fly();return}
+  if(/\b(who are you|what are you|your name)\b/.test(q)){say(`I'm Super José, the course mascot and your guide to this page. I don't use the internet or any AI service: I answer from what's on this page.`);return}
+  if(/\b(help|what can you do|how does this work)\b/.test(q)){say(`I can:<br>· show any <b>day</b> (“day 9”, “Tuesday 24”)<br>· find a <b>session</b> or <b>photo</b> (“media interview”)<br>· explain an <b>acronym</b> (“what is MIRA”)<br>· <b>quiz</b> you, and show your <b>progress</b>`);return}
+  if(/\b(start|begin|new here|where do i|first time|overview)\b/.test(q)){say(`Here's a good path: <b>1.</b> the programme, to see how the two weeks fit together; <b>2.</b> the SIMEX replay, five steps with the handbook beside them; <b>3.</b> the refresher, to test yourself.`,[act('1 · Programme',()=>openView('programme')),act('2 · SIMEX replay',()=>openView('simex')),act('3 · Refresh',()=>openView('refresh'))]);return}
+  if(/\b(quiz|test me|question|knowledge check)\b/.test(q)){quizMe();return}
+  if(/\b(progress|my score|how am i doing|logbook)\b/.test(q)){progress();return}
+  if(/^(show|open|go to|take me( to)?|bring me to)\b/.test(q)){for(const [re,v,lab] of VIEWQ)if(re.test(q.replace(/^(show|open|go to|take me( to)?|bring me to)( me)?( the)?\s*/,''))||re.test(q)){say(`Taking you to ${lab}.`);setTimeout(()=>openView(v),500);return}}
+  const d=dayFrom(q);if(d){dayAnswer(d);return}
+  // acronym or concept
+  const tok=q.replace(/^(what is|what's|whats|what are|what does|define|meaning of|explain)\s+(an?\s+|the\s+)?/,'').replace(/\s+(mean|stand for|stands for)$/,'').trim();
+  const g=GL.find(([a])=>norm(a)===tok||norm(a).replace(/[^a-z0-9]/g,'')===tok.replace(/[^a-z0-9]/g,''));
+  if(g){const step=ST.find(x=>new RegExp('\\b'+g[0].replace(/[^\w]/g,'')+'\\b','i').test(x.t+' '+x.hb));const c=C.find(c=>norm(c[0]).includes(tok));
+    say(`<b>${esc(g[0])}</b> stands for <b>${esc(g[1])}</b>.${c?`<br>${esc(c[1])}`:''}${step?`<small>It comes up in the SIMEX replay, ${step.k.toLowerCase()}: ${esc(step.t)}.</small>`:''}`,
+      [{SIMEX:['simex','Open the SIMEX replay'],OSOCC:['osocc','Inside the OSOCC'],UNDAC:['programme','Open the programme']}[g[0]]?act({SIMEX:'Open the SIMEX replay',OSOCC:'See inside the OSOCC',UNDAC:'Open the programme'}[g[0]],()=>openView({SIMEX:'simex',OSOCC:'osocc',UNDAC:'programme'}[g[0]])):'',step?act('See it in the SIMEX replay',()=>{stepTo(ST.indexOf(step));openView('simex')}):'',act('Drill the acronyms',()=>{openView('refresh');$('#tb-gl').click()})].filter(Boolean));return}
+  const c=C.find(c=>norm(c[0])===tok||tok.length>4&&norm(c[0]).includes(tok));
+  if(c){say(`<b>${esc(c[0])}</b><br>${esc(c[1])}`,[act('Open the key concepts',()=>{openView('refresh');$('#tb-cards').click()})]);return}
+  const pt=tok.length>2&&PT.find(p=>norm(p[0]).includes(tok)||tok.includes(norm(p[0]).split(' ')[0])&&tok.length>3);
+  if(pt){say(`<b>${esc(pt[0])}</b> · ${esc(pt[1])}<br>${esc(pt[4]).slice(0,240)}${pt[4].length>240?'…':''}`,[act('Open the partner card',()=>{openView('partners');setTimeout(()=>document.getElementById('pc-'+PT.indexOf(pt))?.scrollIntoView({block:'center'}),80)})]);return}
+  for(const [re,v,lab] of VIEWQ)if(re.test(q)&&q.split(' ').length<=4){say(`Taking you to ${lab}.`);setTimeout(()=>openView(v),500);return}
+  // anything else: the page's own search
+  const toks=q.split(' ').filter(t=>t.length>1&&!/^(the|a|an|of|on|in|at|to|me|show|find|photo|photos|pictures?|about|is|was|what|where|when|who|how|do|does|did|i|we|my)$/.test(t));
+  const wantPhoto=/\b(photo|photos|picture|pictures|image|clip|video)\b/.test(q);
+  const res=toks.length?IDX.map(o=>[score1(o,toks.join(' '),toks),o]).filter(x=>x[0]>=0&&(!wantPhoto||x[1].ty==='Photo'||x[1].ty==='Clip')).sort((a,b)=>b[0]-a[0]).slice(0,4).map(x=>x[1]):[];
+  if(res.length){say(`Here's what I found${wantPhoto?' in the photos':''}:`,res.map(o=>act(`${o.ty}: ${esc(o.title.length>48?o.title.slice(0,46)+'…':o.title)}`,()=>{o.run();if(innerWidth<760||o.ty!=='Photo')close()})));return}
+  say(`I didn't catch that one. Try a day (“day 3”), a session name, an acronym (“MIRA”), or ask me to <b>quiz</b> you.`,[act('Open full search',()=>palOpen(raw))]);
+}
+// ---------- easter egg: type “jose” anywhere ----------
+let kb='';document.addEventListener('keydown',e=>{if(/INPUT|TEXTAREA/.test(document.activeElement?.tagName)||e.key.length!==1)return;kb=(kb+e.key.toLowerCase()).slice(-4);if(kb==='jose'){fly();setTimeout(()=>{if(jp.hidden)openJ();say(`You found me. Ask me anything about the course.`)},RMJ?200:1600)}});
 }
 
 }
