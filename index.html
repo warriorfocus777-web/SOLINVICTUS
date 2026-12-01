@@ -191,14 +191,17 @@ footer .shell>:last-child{text-align:right}
   .door:hover .emb-c22 path{animation:none}
 }
 
-/* IASC — one quiet door, the logo is the button */
-.iasc-door{display:flex;justify-content:center;margin:46px 0 8px}
-.iasc-btn{display:inline-flex;flex-direction:column;align-items:center;gap:12px;padding:20px 26px 16px;border:1px solid var(--line);background:rgba(0,0,0,.22);text-decoration:none;transition:border-color .3s,background .3s,transform .5s var(--ease)}
+/* IASC and UNDAC — two quiet doors, the logo is the button */
+.iasc-door{display:flex;justify-content:center;align-items:stretch;flex-wrap:wrap;gap:12px;margin:46px 0 8px}
+.iasc-btn{display:inline-flex;flex-direction:column;align-items:center;justify-content:space-between;gap:10px;min-width:178px;padding:16px 20px 13px;border:1px solid var(--line);background:rgba(0,0,0,.22);text-decoration:none;transition:border-color .3s,background .3s,transform .5s var(--ease)}
 .iasc-btn:hover,.iasc-btn:focus-visible{border-color:var(--line-strong);background:rgba(201,168,108,.055);transform:translateY(-2px)}
-.iasc-btn img{display:block;width:168px;max-width:62vw;height:auto;padding:10px 12px;background:#fff}
+.iasc-btn img{display:block;width:104px;max-width:40vw;height:auto;margin-top:6px;padding:6px 8px;background:#fff;opacity:.86;transition:opacity .3s}
+.iasc-btn:hover img,.iasc-btn:focus-visible img{opacity:1}
+.undac-mark{display:block;width:36px;height:40px;background:linear-gradient(180deg,#fbf3dc 0%,#e2c993 30%,#a5843f 62%,#d9bd84 100%);-webkit-mask:url(/sol/undac/kenya-2026/img/logo-mark.png) center/contain no-repeat;mask:url(/sol/undac/kenya-2026/img/logo-mark.png) center/contain no-repeat;opacity:.82;transition:opacity .3s}
+.iasc-btn:hover .undac-mark,.iasc-btn:focus-visible .undac-mark{opacity:1}
 .iasc-btn small{display:flex;align-items:center;gap:7px;color:var(--muted);font:500 10px/1.4 var(--ui);letter-spacing:.18em;text-transform:uppercase;transition:color .3s}
 .iasc-btn:hover small,.iasc-btn:focus-visible small{color:var(--accent)}
-@media (max-width:520px){.iasc-door{margin-top:34px}.iasc-btn{padding:16px 18px 13px}}
+@media (max-width:520px){.iasc-door{margin-top:34px;gap:10px}.iasc-btn{min-width:0;flex:1 1 140px;padding:14px 10px 12px}.iasc-btn small{font-size:9px;letter-spacing:.1em;text-align:center;justify-content:center}.iasc-btn img{width:92px}}
 :focus-visible{outline:2px solid var(--accent);outline-offset:4px}
 
 /* M7 — metal mark, opens the profile */
@@ -310,10 +313,14 @@ footer .shell>:last-child{text-align:right}
       </li>
     </ul>
 
-    <section class="iasc-door rise" style="--d:1.48s" aria-label="Humanitarian coordination">
+    <section class="iasc-door rise" style="--d:1.48s" aria-label="Humanitarian coordination: IASC and UNDAC">
       <a class="iasc-btn" href="/sol/reset/overview/">
         <img src="/sol/assistant/media/IASC_Logo_Blue.png" width="800" height="158" alt="Inter-Agency Standing Committee (IASC)">
         <small>Independent explainers <b aria-hidden="true">↗</b></small>
+      </a>
+      <a class="iasc-btn" href="/sol/undac/kenya-2026/" aria-label="UNDAC Induction Course 2026, Kenya">
+        <span class="undac-mark" aria-hidden="true"></span>
+        <small>Induction · Kenya 2026 <b aria-hidden="true">↗</b></small>
       </a>
     </section>
 
