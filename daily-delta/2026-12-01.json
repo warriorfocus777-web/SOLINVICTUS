@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-01",
+  "candidates": [
+    {
+      "title": "Haiti police seize 25 firearms in Martissant/Grand Ravine raid on gang stronghold",
+      "originator": "Haitian National Police (PNH)",
+      "publisher": "The Haitian Times",
+      "date": "30.11.2026",
+      "url": "https://haitiantimes.com/2026/11/30/haiti-police-seize-25-firearms-martissant-grand-ravine-raid/",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre7"],
+      "cell_hint": ["pnh_role", null],
+      "why_new": "New PNH-led weapons-seizure/raid report in Martissant/Grand Ravine, not in known-URL set; bears on PNH operational tempo and territorial-control claims."
+    },
+    {
+      "title": "Haiti PM says security forces reclaim gang stronghold",
+      "originator": "Office of the Haitian Prime Minister",
+      "publisher": "New Straits Times (wire)",
+      "date": "01.12.2026",
+      "url": "https://www.nst.com.my/world/world/2026/12/1589690/haiti-pm-says-security-forces-reclaim-gang-stronghold",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre22"],
+      "cell_hint": ["command", null],
+      "why_new": "PM-level public credit claim for the same stronghold operation; relevant to command-clarity/narrative tracking over who is credited for security gains."
+    },
+    {
+      "title": "Haiti: 'Bukele has given security forces the impetus to launch operations'",
+      "originator": "Salvadoran officials (quoted); analysis by outlet",
+      "publisher": "France 24",
+      "date": "30.11.2026",
+      "url": "https://france24.com/en/americas/20261130-haiti-bukele-has-given-security-forces-the-impetus-to-launch-operations",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre7"],
+      "cell_hint": ["foreign_force_role", "command"],
+      "why_new": "Fresh framing crediting Bukele/Salvadoran contingent as driver of recent operations tempo; bears on command-clarity between GSF, Salvadoran troops, and PNH/FAdH."
+    },
+    {
+      "title": "FLASH: a first contingent of 400 Chadian fighters already in Haiti, operating discreetly",
+      "originator": "Chadian Armed Forces / GSF",
+      "publisher": "HaitiLibre",
+      "date": "unconfirmed, likely late Nov 2026",
+      "url": "https://www.haitilibre.com/en/news-47343-flash-a-first-contingent-of-400-chadian-fighters-already-in-haiti-operating-discreetly.html",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre7", "cadre509"],
+      "cell_hint": ["foreign_force_role", "gsf_strength"],
+      "why_new": "New detail on Chadian contingent operating on the ground ahead of prior reported deployment figures (article id newer than all known HaitiLibre ids); bears on GSF troop-strength/foreign-force role tracking; exact date not visible in search snippet, please verify on open."
+    },
+    {
+      "title": "Jamaica reinforces its coastal borders as fears grow over gangs fleeing Haiti",
+      "originator": "Jamaica Ministry of National Security",
+      "publisher": "Miami Times",
+      "date": "unconfirmed, likely late Nov 2026",
+      "url": "https://www.miamitimesonline.com/news/world_national/jamaica-reinforces-its-coastal-borders-as-fears-grow-over-gangs-fleeing-haiti/article_6e99c72c-ac72-4424-a977-618deb0df0cb.html",
+      "lang": "en",
+      "desk_hint": ["cadre7"],
+      "cell_hint": [null],
+      "why_new": "Regional-spillover indicator surfacing in the same news cycle as the Martissant/Grand Ravine reporting; lower-confidence direct relevance, staged mainly as containment/end-state context; exact date unconfirmed."
+    },
+    {
+      "title": "Haitian police attack gang stronghold, kidnapping lair, while Jamaica issues warning",
+      "originator": "Wire synthesis (PNH operation + Jamaica statement)",
+      "publisher": "Yahoo News (AP/wire)",
+      "date": "unconfirmed, likely late Nov 2026",
+      "url": "https://yahoo.com/news/world/articles/haitian-police-attack-gang-stronghold-214021247.html",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre7"],
+      "cell_hint": ["pnh_role", null],
+      "why_new": "Wire synthesis combining the Martissant raid with the Jamaica border angle at a distinct, not-yet-known URL; likely overlaps with the Haitian Times/NST items above, offered as a corroborating source; exact date unconfirmed."
+    },
+    {
+      "title": "Haiti Forces Say They Seized Gran Ravin Gang Block",
+      "originator": "Haitian security forces (PNH/GSF, unspecified in snippet)",
+      "publisher": "Rio Times",
+      "date": "unconfirmed, likely late Nov 2026",
+      "url": "https://www.riotimesonline.com/haiti-forces-say-they-seized-gran-ravin-gang-block",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre7"],
+      "cell_hint": ["pnh_role", null],
+      "why_new": "Distinct outlet's report on the same Grand Ravine seizure, not previously staged or in desk ledgers; likely the same underlying event as the Haitian Times/Yahoo items above; exact date unconfirmed."
+    }
+  ]
+}
