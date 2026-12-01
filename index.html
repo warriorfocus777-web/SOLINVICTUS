@@ -191,18 +191,50 @@ footer .shell>:last-child{text-align:right}
   .door:hover .emb-c22 path{animation:none}
 }
 
-/* IASC and UNDAC — two quiet doors, the logo is the button */
-.iasc-door{display:flex;justify-content:center;align-items:stretch;flex-wrap:wrap;gap:12px;margin:46px 0 8px}
-.iasc-btn{display:inline-flex;flex-direction:column;align-items:center;justify-content:space-between;gap:10px;min-width:178px;padding:16px 20px 13px;border:1px solid var(--line);background:rgba(0,0,0,.22);text-decoration:none;transition:border-color .3s,background .3s,transform .5s var(--ease)}
+/* IASC and UNDAC — a sealed pair: press and hold the seal to open the two doors */
+.coord{display:flex;flex-direction:column;align-items:center;margin:46px 0 8px;min-height:150px}
+.seal{position:relative;display:none;flex-direction:column;align-items:center;gap:8px;padding:6px 18px 4px;border:0;background:none;color:var(--accent);cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.js .seal{display:flex}
+.seal svg{width:96px;height:96px;overflow:visible;transition:transform .6s var(--ease),filter .6s var(--ease)}
+.seal circle{fill:none;stroke:currentColor;vector-effect:non-scaling-stroke}
+.s-out{stroke-width:1;opacity:.22}.s-trk{stroke-width:1;opacity:.12}
+.s-prg{stroke-width:1.6;stroke-dasharray:1;stroke-dashoffset:1;stroke-linecap:round;transition:stroke-dashoffset .45s var(--ease)}
+.s-gl circle{stroke-width:1.1;opacity:.85;transition:transform .7s var(--ease),opacity .6s}
+.s-lbl{font:500 10px/1.3 var(--ui);letter-spacing:.22em;text-transform:uppercase;color:var(--text);opacity:.78}
+.s-hint{font:400 10px/1.3 var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);transition:color .3s,opacity .3s}
+.seal::before{content:"";position:absolute;left:50%;top:54px;width:150px;height:150px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(201,168,108,.14),transparent);opacity:.35;transition:opacity .6s var(--ease);pointer-events:none}
+.seal:hover::before,.seal:focus-visible::before{opacity:.75}
+.seal:hover .s-l,.seal:focus-visible .s-l{transform:translateX(-2px)}.seal:hover .s-r,.seal:focus-visible .s-r{transform:translateX(2px)}
+.seal:hover .s-hint,.seal:focus-visible .s-hint{color:var(--accent)}
+.seal.holding .s-prg{stroke-dashoffset:0;transition:stroke-dashoffset var(--hold,.75s) linear}
+.seal.holding .s-l{transform:translateX(-9px);transition-duration:var(--hold,.75s)}.seal.holding .s-r{transform:translateX(9px);transition-duration:var(--hold,.75s)}
+.seal.holding svg{transform:scale(.96);filter:drop-shadow(0 0 14px rgba(201,168,108,.28))}
+.seal.nudge svg{animation:nudge .5s var(--ease)}
+@keyframes nudge{30%{transform:rotate(-5deg)}60%{transform:rotate(4deg)}}
+.seal.done{pointer-events:none}
+.seal.done svg{transform:scale(1.18);filter:drop-shadow(0 0 22px rgba(201,168,108,.45))}
+.seal.done .s-l{transform:translateX(-30px);opacity:0}.seal.done .s-r{transform:translateX(30px);opacity:0}
+.seal.done,.seal.done .s-lbl,.seal.done .s-hint{transition:opacity .5s var(--ease) .15s}
+.seal.done{opacity:0}
+.seal.gone{display:none}
+.iasc-door{display:flex;justify-content:center;align-items:stretch;flex-wrap:wrap;gap:12px}
+.js .iasc-door{display:none}
+.js .iasc-door.open{display:flex}
+.iasc-door.open .iasc-btn{animation:doorIn 1s var(--ease) both}
+.iasc-door.open .iasc-btn:nth-child(2){animation-delay:.12s}
+.iasc-door.still .iasc-btn{animation:none}
+@keyframes doorIn{from{opacity:0;transform:translateY(12px) scale(.97);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
+.iasc-btn{display:inline-flex;flex-direction:column;align-items:center;justify-content:space-between;gap:12px;min-width:178px;padding:20px 20px 13px;border:1px solid var(--line);background:rgba(0,0,0,.22);text-decoration:none;transition:border-color .3s,background .3s,transform .5s var(--ease)}
 .iasc-btn:hover,.iasc-btn:focus-visible{border-color:var(--line-strong);background:rgba(201,168,108,.055);transform:translateY(-2px)}
-.iasc-btn img{display:block;width:104px;max-width:40vw;height:auto;margin-top:6px;padding:6px 8px;background:#fff;opacity:.86;transition:opacity .3s}
-.iasc-btn:hover img,.iasc-btn:focus-visible img{opacity:1}
-.undac-mark{display:block;width:30px;height:34px;margin-top:4px;background:linear-gradient(180deg,#fbf3dc 0%,#e2c993 30%,#a5843f 62%,#d9bd84 100%);-webkit-mask:url(/assets/images/undac-mark.png) center/contain no-repeat;mask:url(/assets/images/undac-mark.png) center/contain no-repeat;opacity:.82;transition:opacity .3s}
-.iasc-btn:hover .undac-mark,.iasc-btn:focus-visible .undac-mark{opacity:1}
+.gold-mark{display:block;background:linear-gradient(180deg,#fbf3dc 0%,#e2c993 30%,#a5843f 62%,#d9bd84 100%);opacity:.82;transition:opacity .3s}
+.iasc-mark{width:96px;height:34px;-webkit-mask:url(/assets/images/iasc-mark.png) center/contain no-repeat;mask:url(/assets/images/iasc-mark.png) center/contain no-repeat}
+.undac-mark{width:30px;height:34px;-webkit-mask:url(/assets/images/undac-mark.png) center/contain no-repeat;mask:url(/assets/images/undac-mark.png) center/contain no-repeat}
+.iasc-btn:hover .gold-mark,.iasc-btn:focus-visible .gold-mark{opacity:1}
 .iasc-btn small{display:flex;align-items:center;gap:7px;color:var(--muted);font:500 10px/1.4 var(--ui);letter-spacing:.18em;text-transform:uppercase;transition:color .3s}
 .iasc-btn:hover small,.iasc-btn:focus-visible small{color:var(--accent)}
 .iasc-btn .lk{width:10px;height:10px;opacity:.75;flex:none}
-@media (max-width:520px){.iasc-door{margin-top:34px;gap:10px}.iasc-btn{min-width:0;flex:1 1 140px;padding:14px 10px 12px}.iasc-btn small{font-size:9px;letter-spacing:.1em;text-align:center;justify-content:center}.iasc-btn img{width:92px}}
+@media (max-width:520px){.coord{margin-top:34px}.iasc-door{gap:10px;width:100%}.iasc-btn{min-width:0;flex:1 1 140px;padding:18px 10px 12px}.iasc-btn small{font-size:9px;letter-spacing:.12em}}
+@media (prefers-reduced-motion:reduce){.seal svg,.s-gl circle,.s-prg{transition:none!important}.seal.holding .s-prg{transition:stroke-dashoffset var(--hold,.75s) linear!important}.iasc-door.open .iasc-btn,.seal.nudge svg{animation:none}}
 :focus-visible{outline:2px solid var(--accent);outline-offset:4px}
 
 /* M7 — metal mark, opens the profile */
@@ -314,15 +346,27 @@ footer .shell>:last-child{text-align:right}
       </li>
     </ul>
 
-    <section class="iasc-door rise" style="--d:1.48s" aria-label="Humanitarian coordination: IASC and UNDAC">
-      <a class="iasc-btn" href="/sol/reset/overview/" aria-label="IASC (password required)">
-        <img src="/sol/assistant/media/IASC_Logo_Blue.png" width="800" height="158" alt="Inter-Agency Standing Committee (IASC)">
-        <small><svg class="lk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="1"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>IASC</small>
-      </a>
-      <a class="iasc-btn" href="/sol/undac/kenya-2026/" aria-label="UNDAC (password required)">
-        <span class="undac-mark" aria-hidden="true"></span>
-        <small><svg class="lk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="1"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>UNDAC</small>
-      </a>
+    <section class="coord rise" style="--d:1.48s" aria-label="Humanitarian coordination: IASC and UNDAC">
+      <button class="seal" id="seal" type="button" aria-expanded="false" aria-controls="coordDoors" aria-describedby="sealHint">
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <circle class="s-out" cx="60" cy="60" r="57"/>
+          <circle class="s-trk" cx="60" cy="60" r="49"/>
+          <circle class="s-prg" cx="60" cy="60" r="49" pathLength="1" transform="rotate(-90 60 60)"/>
+          <g class="s-gl"><circle class="s-l" cx="52" cy="60" r="17"/><circle class="s-r" cx="68" cy="60" r="17"/></g>
+        </svg>
+        <span class="s-lbl">Coordination</span>
+        <span class="s-hint" id="sealHint">Press and hold</span>
+      </button>
+      <div class="iasc-door" id="coordDoors">
+        <a class="iasc-btn" href="/sol/reset/overview/" aria-label="IASC (password required)">
+          <span class="gold-mark iasc-mark" aria-hidden="true"></span>
+          <small><svg class="lk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="1"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>IASC</small>
+        </a>
+        <a class="iasc-btn" href="/sol/undac/kenya-2026/" aria-label="UNDAC (password required)">
+          <span class="gold-mark undac-mark" aria-hidden="true"></span>
+          <small><svg class="lk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="1"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>UNDAC</small>
+        </a>
+      </div>
     </section>
 
     <section class="m7 rise" style="--d:1.6s" aria-label="M7 and J6">
@@ -582,6 +626,46 @@ var BURN = function (box, pts, vb, o) {
   setTimeout(b.start,1700);
   var door=box.closest(".door");
   if(door)door.addEventListener("pointerenter",function(){if(!b.busy())b.start();});
+})();
+</script>
+
+<script>
+/* Coordination seal: press and hold to open the IASC and UNDAC doors.
+   Keyboard (Enter/Space) and assistive-technology clicks open it at once; a quick tap shows the hint. */
+(function(){
+  var seal=document.getElementById('seal'),doors=document.getElementById('coordDoors'),hint=document.getElementById('sealHint');
+  if(!seal||!doors)return;
+  var HOLD=750,t=null,down=false,opened=false;
+  seal.style.setProperty('--hold',HOLD+'ms');
+  function store(){try{sessionStorage.setItem('sol-coord','1')}catch(e){}}
+  function open(instant){
+    if(opened)return;opened=true;clearTimeout(t);down=false;
+    seal.classList.remove('holding');seal.setAttribute('aria-expanded','true');store();
+    if(instant){seal.classList.add('gone');doors.classList.add('open','still');return}
+    seal.classList.add('done');
+    try{navigator.vibrate&&navigator.vibrate(12)}catch(e){}
+    setTimeout(function(){seal.classList.add('gone');doors.classList.add('open');
+      var first=doors.querySelector('a');if(first&&document.activeElement===seal)first.focus({preventScroll:true})},520);
+  }
+  function cancel(){if(!down)return;down=false;clearTimeout(t);seal.classList.remove('holding')}
+  var held=false;
+  seal.addEventListener('pointerdown',function(e){
+    if(opened||e.button>0)return;down=true;held=true;seal.classList.remove('nudge');
+    try{seal.setPointerCapture(e.pointerId)}catch(err){}
+    void seal.offsetWidth;seal.classList.add('holding');
+    t=setTimeout(function(){open(false)},HOLD);
+  });
+  seal.addEventListener('pointerup',function(){if(down&&!opened){cancel();seal.classList.add('nudge');hint.textContent='Keep holding'}});
+  seal.addEventListener('pointercancel',cancel);seal.addEventListener('lostpointercapture',cancel);
+  seal.addEventListener('contextmenu',function(e){e.preventDefault()});
+  seal.addEventListener('click',function(e){
+    if(opened)return;
+    if(held){held=false;return}           /* pointer users: the hold decides */
+    open(false);                           /* keyboard and screen readers: open at once */
+  });
+  seal.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();held=false;open(false)}});
+  seal.addEventListener('animationend',function(){seal.classList.remove('nudge')});
+  try{if(sessionStorage.getItem('sol-coord')==='1')open(true)}catch(e){}
 })();
 </script>
 </body>

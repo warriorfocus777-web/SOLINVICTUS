@@ -119,7 +119,7 @@ main{position:relative;width:100%;max-width:380px;text-align:center;animation:ri
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){main{animation:none}}
 .mark{display:flex;justify-content:center;align-items:center;height:64px;margin:0 auto 26px}
-.mark img{display:block;width:118px;height:auto;padding:7px 9px;background:#fff;opacity:.9}
+.mark .gold.iasc{width:132px;height:40px;-webkit-mask-image:url(/assets/images/iasc-mark.png);mask-image:url(/assets/images/iasc-mark.png)}
 .mark .gold{display:block;width:46px;height:52px;background:linear-gradient(180deg,#fbf3dc 0%,#e2c993 30%,#a5843f 62%,#d9bd84 100%);-webkit-mask:url(/assets/images/undac-mark.png) center/contain no-repeat;mask:url(/assets/images/undac-mark.png) center/contain no-repeat}
 .eyebrow{display:inline-flex;align-items:center;gap:14px;font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
 .eyebrow::before,.eyebrow::after{content:"";width:28px;height:1px;background:var(--accent);opacity:.6}
