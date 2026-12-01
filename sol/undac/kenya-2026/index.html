@@ -487,7 +487,7 @@ dialog.zoomin .lb{animation:zin .38s cubic-bezier(.2,.7,.1,1);transform-origin:v
 .jl:hover,.jl:focus-visible{transform:translateY(-3px) rotate(-4deg);box-shadow:0 10px 26px rgba(9,30,55,.35)}
 .jl:focus-visible{outline:3px solid #6aaae8;outline-offset:3px}
 .jdot{position:absolute;right:1px;top:1px;width:12px;height:12px;border-radius:50%;background:#e8b04b;border:2px solid #fff}
-.jl[aria-expanded=true] .jdot,.jose.seen .jdot{display:none}
+.jl[aria-expanded=true] .jdot,.jose.jseen .jdot{display:none}
 .jhint{position:absolute;right:66px;bottom:6px;width:230px;padding:11px 30px 11px 13px;background:#fff;color:#1c2a38;border:1px solid #d9dee3;border-radius:10px 10px 2px 10px;font-size:13.5px;line-height:1.4;box-shadow:0 8px 24px rgba(9,30,55,.18);animation:jin .4s cubic-bezier(.2,.7,.1,1)}
 .jhx{position:absolute;right:4px;top:3px;border:0;background:none;font-size:18px;color:#7a8794;cursor:pointer;padding:2px 6px}
 .jp{position:absolute;right:0;bottom:68px;width:min(372px,calc(100vw - 28px));height:min(560px,calc(100vh - 120px));display:flex;flex-direction:column;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 22px 60px rgba(9,30,55,.32);overflow:hidden;animation:jin .3s cubic-bezier(.2,.7,.1,1);transform-origin:bottom right}
@@ -542,6 +542,12 @@ dialog.zoomin .lb{animation:zin .38s cubic-bezier(.2,.7,.1,1);transform-origin:v
 @keyframes jwig{20%{transform:rotate(-14deg)}40%{transform:rotate(11deg)}60%{transform:rotate(-7deg)}80%{transform:rotate(4deg)}}
 @media(max-width:760px){.jcrest{left:12px;bottom:76px;width:42px;height:42px}}
 @media(prefers-reduced-motion:reduce){.jcrest[aria-pressed=true],.jose.jwig .jl{animation:none}}
+
+/* v11: figurine */
+.j3d{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+.jhero.is3d .jbody{display:none}
+.jhero.is3d{border-radius:50%}
+.jhero.is3d:focus-visible{outline:3px solid #6aaae8;outline-offset:-3px}
 </style>
 </head>
 <body>
@@ -1646,7 +1652,7 @@ let greeted=false;
 function greet(){if(greeted)return;greeted=true;
   say(`Hi, I'm <b>Super José</b>. Cape on, passport ready. I can take you to any day, session or photo, explain an acronym, or quiz you on the handbook.`,[],300);
   say(`Try a question below, or type something like <b>“Tuesday 24”</b>, <b>“OSOCC”</b> or <b>“photos of the RDC”</b>.`,[],900)}
-function openJ(){jp.hidden=false;jl.setAttribute('aria-expanded','true');J.classList.add('seen');hint.hidden=true;try{sessionStorage.setItem('jose-seen','1')}catch(e){}greet();setTimeout(()=>inp.focus({preventScroll:true}),60)}
+function openJ(){jp.hidden=false;jl.setAttribute('aria-expanded','true');J.classList.add('jseen');hint.hidden=true;try{sessionStorage.setItem('jose-seen','1')}catch(e){}greet();setTimeout(()=>inp.focus({preventScroll:true}),60)}
 jl.onclick=()=>jp.hidden?openJ():close();$('#jx').onclick=close;
 jp.addEventListener('keydown',e=>{if(e.key==='Escape'){e.stopPropagation();close()}});
 hint.querySelector('.jhx').onclick=()=>{hint.hidden=true;try{sessionStorage.setItem('jose-seen','1')}catch(e){}};
@@ -1695,37 +1701,49 @@ function frame(now){if(!flying)return;const e=now-t0,u=e/DUR;
   if(RMJ){const o=Math.min(1,u/.06,(1-u)/.06);hero.style.opacity=o;hero.style.transform=`translate3d(${innerWidth/2-W/2}px,${innerHeight/2-H/2}px,0) scale(1.1)`}
   else{hero.style.transform=pose(u);ghosts.forEach((g,k)=>{const ug=u-(k+1)*.007;g.style.opacity=ug>0?[.28,.16,.08][k]:0;if(ug>0)g.style.transform=pose(ug)})}
   raf=requestAnimationFrame(frame)}
-function flight(){if(flying){land(false,true);return}
+let J3=null,J3p=null,starting=false,use3d=false;
+// the figurine lives in a separate module, fetched when the browser is idle or the crest is approached
+function load3d(){if(J3p)return J3p;
+  J3p=(()=>{try{const c=document.createElement('canvas');if(!(c.getContext('webgl2')||c.getContext('webgl')))return Promise.resolve(false)}catch(e){return Promise.resolve(false)}
+    return import('./js/jose3d.js').then(m=>{try{const o=m.create(SKY);return o.ready.then(()=>(J3=o))}catch(e){J3=false;return false}}).catch(()=>{J3=false;return false})})();
+  return J3p}
+crest.addEventListener('pointerenter',load3d,{once:true});crest.addEventListener('focus',load3d,{once:true});
+addEventListener('load',()=>setTimeout(()=>(window.requestIdleCallback||(f=>f()))(load3d),2500));
+async function flight(){if(flying){land(false,true);return}if(starting)return;
+  starting=true;crest.setAttribute('aria-pressed','true');
+  await Promise.race([load3d(),new Promise(r=>setTimeout(r,5000))]);starting=false;
   if(innerWidth<760&&!jp.hidden)close();
-  W=Math.round(Math.min(230,innerWidth*.42));H=Math.round(W*425/460);
-  hero.style.width=W+'px';hero.style.height=H+'px';ghosts.forEach(g=>{g.style.width=W+'px';g.style.height=H+'px';g.style.opacity=0});
-  hero.style.transition='';hero.style.opacity=1;hero.style.transform=RMJ?'':pose(0);
+  use3d=!!J3;hero.classList.toggle('is3d',use3d);
+  W=Math.round(Math.min(170,innerWidth*.3));H=Math.round(W*1.625);
+  hero.style.transition='';hero.style.opacity=1;
   from=document.activeElement;SKY.hidden=false;flying=true;crest.setAttribute('aria-pressed','true');hint.hidden=true;
   jsr.textContent='Super José is flying across the page for 11 seconds. Press Enter to catch him, or Escape to let him go.';
-  if(from===crest)hero.focus({preventScroll:true});
-  t0=performance.now();raf=requestAnimationFrame(frame)}
+  if(use3d){ghosts.forEach(g=>g.style.opacity=0);hero.style.transform='translate3d(-400px,-400px,0)';
+    J3.fly({dur:DUR,reduced:RMJ,onFrame:({x,y,r})=>{if(!flying)return;hero.style.width=hero.style.height=Math.round(2*r)+'px';hero.style.transform=`translate3d(${(x-r).toFixed(1)}px,${(y-r).toFixed(1)}px,0)`},onEnd:()=>{if(flying)land(false)}})}
+  else{hero.style.width=W+'px';hero.style.height=H+'px';ghosts.forEach(g=>{g.style.width=W+'px';g.style.height=H+'px';g.style.opacity=0});hero.style.transform=RMJ?'':pose(0);t0=performance.now();raf=requestAnimationFrame(frame)}
+  if(from===crest)hero.focus({preventScroll:true})}
+function caughtMsg(){const n=store.get('ind26-jose',0)+1;store.set('ind26-jose',n);SKY.hidden=true;greeted=true;if(jp.hidden)openJ();
+  say(n===1?`<b>You caught me!</b> Reflexes worthy of the standby roster. What shall we go over?`:`<b>Caught again</b>, that’s ${n} times now. What shall we go over?`,
+    [act('Quiz me',()=>ask('Quiz me','quiz me')),act('Where do I start?',()=>ask('Where do I start?','start')),act('What happened on day 9?',()=>ask('What happened on day 9?','day 9')),act('What is an RDC?',()=>ask('What is an RDC?','what is RDC'))],250)}
 function land(caught,quiet){cancelAnimationFrame(raf);flying=false;crest.setAttribute('aria-pressed','false');
   const back=()=>{if(document.activeElement===hero||document.activeElement===document.body)(from&&from.isConnected?from:crest).focus({preventScroll:true})};
-  if(!caught){SKY.hidden=true;back();if(quiet){jsr.textContent='';return}
+  if(!caught){if(use3d)J3.stop();SKY.hidden=true;back();if(quiet){jsr.textContent='';return}
     jsr.textContent='Super José flew off. The guide is in the bottom corner whenever you need it.';
     J.classList.add('jwig');setTimeout(()=>J.classList.remove('jwig'),950);
     if(jp.hidden){const t=$('#jhintT'),o=t.textContent;t.textContent='Too quick? I’m always here in the corner.';hint.hidden=false;setTimeout(()=>{hint.hidden=true;t.textContent=o},4200)}
     return}
-  // caught: he shrinks into the guide button, then the guide opens
+  const r=jl.getBoundingClientRect();jsr.textContent='You caught Super José. Opening the guide.';
+  if(use3d){hero.style.transform='translate3d(-400px,-400px,0)';J3.catchTo(r.left+r.width/2,r.top+r.height/2,caughtMsg,RMJ);return}
+  // photo fallback: he shrinks into the guide button, then the guide opens
   ghosts.forEach(g=>g.style.opacity=0);
-  const r=jl.getBoundingClientRect();
   hero.style.transition=RMJ?'opacity .25s':'transform .75s cubic-bezier(.3,.7,.1,1),opacity .3s .5s';
   if(!RMJ)hero.style.transform=`translate3d(${r.left+r.width/2-W/2}px,${r.top+r.height/2-H/2}px,0) scale(.16) rotateY(360deg)`;
-  hero.style.opacity=0;
-  const n=store.get('ind26-jose',0)+1;store.set('ind26-jose',n);
-  setTimeout(()=>{SKY.hidden=true;greeted=true;if(jp.hidden)openJ();
-    say(n===1?`<b>You caught me!</b> Reflexes worthy of the standby roster. What shall we go over?`:`<b>Caught again</b>, that’s ${n} times now. What shall we go over?`,
-      [act('Quiz me',()=>ask('Quiz me','quiz me')),act('Where do I start?',()=>ask('Where do I start?','start')),act('What happened on day 9?',()=>ask('What happened on day 9?','day 9')),act('What is an RDC?',()=>ask('What is an RDC?','what is RDC'))],250)},RMJ?260:780)}
+  hero.style.opacity=0;setTimeout(caughtMsg,RMJ?260:780)}
 // a moving target: catch on pointer down (a click needs press and release on the same spot); click still covers Enter and Space
 hero.addEventListener('pointerdown',e=>{if(flying){e.preventDefault();land(true)}});hero.addEventListener('click',()=>{if(flying)land(true)});
 crest.addEventListener('click',flight);
 document.addEventListener('keydown',e=>{if(flying&&e.key==='Escape'){e.preventDefault();land(false,true)}},true);
-addEventListener('resize',()=>{if(flying){W=Math.round(Math.min(230,innerWidth*.42));H=Math.round(W*425/460);hero.style.width=W+'px';hero.style.height=H+'px'}});
+addEventListener('resize',()=>{if(flying){W=Math.round(Math.min(170,innerWidth*.3));H=Math.round(W*1.625);hero.style.width=W+'px';hero.style.height=H+'px'}});
 window.__fly=fly;
 const VIEWQ=[[/\b(programme|program|schedule|calendar|agenda)\b/,'programme','the programme'],[/\b(album|albums|photos?|pictures?|gallery)\s*$/,'days','the albums'],[/\b(simex|simulation)\b/,'simex','the SIMEX replay'],[/\b(refresh|refresher|revise|review)\b/,'refresh','the refresher'],[/\b(partners?)\b\s*$/,'partners','the partners'],[/\b(class wall|class of 2026)\b/,'class','the class wall']];
 function ask(shown,raw){
@@ -1761,7 +1779,7 @@ function ask(shown,raw){
   say(`I didn't catch that one. Try a day (“day 3”), a session name, an acronym (“MIRA”), or ask me to <b>quiz</b> you.`,[act('Open full search',()=>palOpen(raw))]);
 }
 // ---------- easter egg: type “jose” anywhere ----------
-let kb='';document.addEventListener('keydown',e=>{if(/INPUT|TEXTAREA/.test(document.activeElement?.tagName)||e.key.length!==1)return;kb=(kb+e.key.toLowerCase()).slice(-4);if(kb==='jose'&&!flying)flight()});
+let kb='';document.addEventListener('keydown',e=>{if(/INPUT|TEXTAREA/.test(document.activeElement?.tagName)||e.key.length!==1)return;kb=(kb+e.key.toLowerCase()).slice(-4);if(kb==='jose'&&!flying&&!starting)flight()});
 }
 
 }
