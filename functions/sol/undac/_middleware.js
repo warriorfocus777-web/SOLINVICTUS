@@ -10,7 +10,7 @@ const REALM = "undac";
 const PREFIX = "/sol/undac/";
 const COOKIE = "solgate_undac";
 const ITER = 20000;
-const VERIFIERS = ["61aaeb637ce248bd52fc733e83d8b3aae989e5cc49f724fde445d637b3da2ff6"];
+const VERIFIERS = ["cb2c6ae5becda9b3f0f96b9e84e0b06ff3bf475f9bd84b45c1af1179c5243671"];
 const MAX_AGE = 60 * 60 * 24 * 30;
 
 const enc = new TextEncoder();
