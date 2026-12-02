@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-02",
+  "candidates": [
+    {
+      "title": "Haiti's security forces raid notorious gang stronghold",
+      "originator": "BBC News (wire); PM Alix Didier Fils-Aimé statement; PNH",
+      "publisher": "The Star (Kenya), carrying BBC News copy",
+      "date": "01.12.2026",
+      "url": "https://www.the-star.co.ke/news/world/2026-12-01-haitis-security-forces-raid-notorious-gang-stronghold",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre7", "cadre509"],
+      "cell_hint": ["foreign_force_role", "pnh_role"],
+      "why_new": "BBC wire report on a raid on the Maranatha neighbourhood (Grand Ravine gang, leader 'Ti Lapli'), not in known-URL set: adds specifics beyond the already-staged 2026-12-01 Martissant/Grand Ravine items — ~4,500 rounds and dozens of weapons seized, 'strong resistance', and ties the raid explicitly to the ~2,500-strong Salvadoran troop deployment, with a claim that three Salvadoran soldiers have died (new casualty figure for the foreign-force contingent, relevant to cadre509 casualty tracking)."
+    },
+    {
+      "title": "Haiti security forces raid gang stronghold in Port-au-Prince",
+      "originator": "UKPulse News Desk (rewrite of BBC News reporting)",
+      "publisher": "UKPulse",
+      "date": "01.12.2026",
+      "url": "https://ukpulse.co.uk/news/haiti-security-forces-raid-gang-stronghold-in-port-au-prince",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre7"],
+      "cell_hint": ["foreign_force_role", null],
+      "why_new": "Distinct URL not in known-URL set carrying the same Maranatha/Grand Ravine raid story as the BBC/The Star item above (same facts: PM statement, gang casualties, timing coinciding with Salvadoran troop arrival); staged as a corroborating source, but this is the same underlying event/report, not independent confirmation — likely redundant with the The Star/BBC entry above."
+    },
+    {
+      "title": "Haiti's Security Forces Raid Gang Stronghold in Maranatha",
+      "originator": "NexVani Desk (AI-assisted rewrite citing BBC News as source)",
+      "publisher": "NexVani Media",
+      "date": "01.12.2026",
+      "url": "https://nexvanimedia.com/news/haitis-security-situation-gang-raid",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre7", "cadre509"],
+      "cell_hint": ["foreign_force_role", "pnh_role"],
+      "why_new": "Third distinct URL not in known-URL set on the same Maranatha raid (explicitly cites the BBC News piece as its source); adds one additional detail not in the other two — an allegation that the Grand Ravine gang used a former evangelical school campus to hold kidnapping victims. Also a derivative rewrite of the same underlying BBC report as the two entries above, not independent corroboration."
+    }
+  ]
+}
