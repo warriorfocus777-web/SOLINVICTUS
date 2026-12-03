@@ -607,6 +607,89 @@ dialog.zoomin .lb{animation:zin .38s cubic-bezier(.2,.7,.1,1);transform-origin:v
 .sxl-prac li{background:var(--card);border:1px solid var(--line);border-top:3px solid #1f69b3;padding:12px 14px;font-size:14.5px;line-height:1.45}
 .sxl-prac b{display:block;font:700 16px var(--fc);color:var(--head);margin-bottom:4px}
 @media(max-width:760px){.sxl-two{grid-template-columns:1fr}}
+
+/* v15: paths, start cards, practise, library drawer, field card */
+.pnav{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 20px}
+.pnav .pl{font:700 12px var(--f);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-right:4px}
+.pnav a{padding:6px 12px;border:1px solid var(--line);background:var(--card);color:var(--head);text-decoration:none;font-size:14px;border-radius:3px}
+.pnav a:hover{border-color:#1f69b3;color:#1f69b3}
+.pnav a[aria-current=page]{background:#144372;border-color:#144372;color:#fff}
+.startband{padding-bottom:8px}
+.start-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.start{background:var(--card);border:1px solid var(--line);border-top:4px solid #1f69b3;padding:18px 18px 16px;display:flex;flex-direction:column}
+.start .k{font:700 13px var(--fc);color:#1f69b3;letter-spacing:.04em;text-transform:uppercase}
+.start h3{margin:4px 0 4px;font:700 24px/1.15 var(--fc);color:var(--head)}
+.start p{margin:0 0 10px;font-size:15px;line-height:1.45}
+.start ul{list-style:none;margin:0 0 12px;padding:0}
+.start li a{display:flex;justify-content:space-between;padding:7px 0;border-top:1px solid var(--line);color:var(--head);text-decoration:none;font-size:15px}
+.start li a:hover{color:#1f69b3}.start li a span{color:var(--muted);font-size:13px}
+.start .sp{margin-top:auto;font-size:13px;color:var(--muted)}
+.start .sbar{height:6px;background:var(--line);margin:6px 0 12px}.start .sbar i{display:block;height:100%;background:#1f69b3}
+.start .go2{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 16px;background:#1f69b3;color:#fff;text-decoration:none;font-weight:500}
+.start .go2:hover{background:#144372}
+.sxl-teaser{margin:24px 0 0}.sxl-teaser a{display:inline-block;padding:12px 16px;border:1px solid #1f69b3;color:#1f69b3;font-weight:500;text-decoration:none;background:var(--card)}
+.sxl-teaser a:hover{background:#1f69b3;color:#fff}
+#practise .sxl{margin:0;padding:0;border:0}
+#practise .sxl-sub{font-size:20px;margin:28px 0 12px}
+.pr-tools{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.pr-prog{font-size:14px;color:var(--muted)}
+.hab{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:14px;cursor:pointer;color:var(--head)}
+.hab input{width:18px;height:18px;accent-color:#2e7d4f}
+.sxl-list li.done{border-color:#2e7d4f;box-shadow:inset 3px 0 0 #2e7d4f}
+.sxl-list li.done::before{content:'✓';color:#2e7d4f}
+.sxl-prac li{display:flex;flex-direction:column}
+.sxl-prac .dr{margin-top:auto;padding-top:10px}
+.sxl-prac textarea{width:100%;min-height:96px;margin:6px 0 8px;padding:8px 10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:400 14.5px/1.45 var(--f);resize:vertical}
+.sxl-prac textarea:focus-visible{outline:2px solid #1f69b3;outline-offset:1px}
+.sxl-prac .model{margin:8px 0 0;padding:8px 10px 6px 26px;background:var(--bg);border-left:3px solid #2e7d4f;font-size:14px;line-height:1.45}
+.sxl-prac .model li{margin:0 0 4px;border:0;padding:0;background:none;display:list-item}
+.dr button{min-height:36px;padding:0 12px;border:1px solid var(--line);background:var(--bg);color:var(--head);font:500 14px var(--f);cursor:pointer;margin-right:6px}
+.dr button:hover{border-color:#1f69b3;color:#1f69b3}
+.pr-quiz{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin:18px 0 10px;padding:16px 18px;background:#144372;color:#fff}
+.pr-quiz b{display:block;font:700 19px var(--fc)}.pr-quiz span{font-size:14px;color:#c9dcef}
+.pr-quiz .b2{background:#fff;color:#144372;border-color:#fff}
+.lib-ph{margin:26px 0 12px;display:flex;align-items:baseline;gap:10px;font:700 20px/1.2 var(--fc);color:var(--head)}
+.lib-ph small{font:400 13px var(--f);color:var(--muted)}
+.lib-n{display:inline-grid;place-items:center;flex:none;width:24px;height:24px;border-radius:50%;background:#144372;color:#fff;font:700 13px var(--fc)}
+.lib-card.seen{border-color:#b9cde3}
+.lib-card .lib-tag{display:flex;align-items:center;gap:6px}
+.lib-card .lib-tag .lib-n{width:20px;height:20px;font-size:11.5px}
+.lib-card .seen-m{font-size:12px;color:#2e7d4f}
+.lib-dlg{margin:0 0 0 auto;padding:0;border:0;width:min(580px,100vw);max-width:100vw;height:100%;max-height:100%;background:var(--card);color:var(--ink);box-shadow:-10px 0 40px rgba(9,30,55,.25)}
+.lib-dlg::backdrop{background:rgba(9,30,55,.45)}
+.lib-dlg[open]{animation:dlgIn .28s cubic-bezier(.2,.7,.1,1)}
+@keyframes dlgIn{from{transform:translateX(40px);opacity:0}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.lib-dlg[open]{animation:none}}
+.lib-dlg .dh{position:sticky;top:0;display:flex;align-items:center;gap:10px;padding:14px 18px;background:#144372;color:#fff;z-index:1}
+.lib-dlg .dh span{font-size:13px;color:#c9dcef}.lib-dlg .dh .lib-n{background:#fff;color:#144372}
+.lib-dlg .dx{margin-left:auto;width:38px;height:38px;border:0;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font-size:22px;cursor:pointer}
+.lib-dlg .db{padding:18px 22px 28px}
+.lib-dlg h2{margin:0 0 6px;font:700 26px/1.2 var(--fc);color:var(--head)}
+.lib-dlg h3{margin:20px 0 8px;font:700 16px var(--fc);color:var(--head);text-transform:uppercase;letter-spacing:.04em}
+.lib-dlg ul.pts{margin:0;padding-left:20px}.lib-dlg ul.pts li{margin:0 0 8px;line-height:1.5}
+.lib-dlg .phs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.lib-dlg .phs button{padding:0;border:0;background:var(--line);cursor:zoom-in;aspect-ratio:4/3;overflow:hidden}
+.lib-dlg .phs img{width:100%;height:100%;object-fit:cover;display:block}
+.lib-dlg .les{display:flex;flex-direction:column;gap:6px}
+.lib-dlg .les button{text-align:left;padding:10px 12px;border:1px solid var(--line);border-left:3px solid #e8b04b;background:var(--bg);color:var(--head);font:500 14.5px var(--f);cursor:pointer}
+.lib-dlg .les button:hover{border-color:#1f69b3}
+.lib-dlg .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.fc{display:none}
+@media print{
+ body.printfc>*:not(#fieldcard){display:none!important}
+ body.printfc #fieldcard{display:block;font:10pt/1.35 Roboto,Arial,sans-serif;color:#000}
+ #fieldcard h1{font:700 16pt 'Roboto Condensed',Arial,sans-serif;color:#144372;margin:0 0 2pt}
+ #fieldcard .fs{font-size:9pt;color:#444;margin:0 0 8pt}
+ #fieldcard .cols{columns:2;column-gap:14pt}
+ #fieldcard h2{font:700 11.5pt 'Roboto Condensed',Arial,sans-serif;color:#144372;margin:8pt 0 4pt;break-after:avoid}
+ #fieldcard ol,#fieldcard ul{margin:0 0 6pt;padding-left:14pt}#fieldcard li{margin:0 0 3pt;break-inside:avoid}
+ #fieldcard b{color:#144372}
+ @page{size:A4;margin:12mm}
+}
+@media(max-width:900px){.start-grid{grid-template-columns:1fr}}
+.lib-stats:focus-visible{outline:2px solid #1f69b3;outline-offset:3px}
+@media(max-width:760px){.lib-stats{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;gap:8px}.lib-stats li{flex:0 0 72%;scroll-snap-align:start}}
+@media(max-width:760px){.lib-dlg .phs{grid-template-columns:repeat(2,1fr)}.lib-dlg h2{font-size:22px}}
 </style>
 </head>
 <body>
@@ -614,7 +697,7 @@ dialog.zoomin .lb{animation:zin .38s cubic-bezier(.2,.7,.1,1);transform-origin:v
 <header class="top"><div class="wrap">
   <a class="brand" href="#top"><img src="img/logo-mark.png" width="332" height="368" alt="UNDAC"><span>Induction Course 2026<small>Nairobi, Kenya · 15–27 November</small></span></a>
   <nav class="nav" aria-label="Sections">
-    <a href="#programme">Programme</a><a href="#days">Albums</a><a href="#simex">SIMEX replay</a><a href="#osocc">OSOCC</a><a href="#refresh">Refresh</a><a href="#library">Library</a><a href="#partners">Partners</a>
+    <a href="#programme" data-path="relive">Relive</a><a href="#library" data-path="learn">Learn</a><a href="#practise" data-path="practise">Practise</a><a href="#partners" data-path="people">People</a>
   </nav>
   <div class="tools">
     <button class="tool" id="findBtn" type="button" aria-label="Search the course" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K /"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>Search</span><kbd id="kbdHint">Ctrl K</kbd></button>
@@ -648,8 +731,14 @@ dialog.zoomin .lb{animation:zin .38s cubic-bezier(.2,.7,.1,1);transform-origin:v
 <div class="wrap" data-view="home"><p class="src">Sources: dates from the course poster (OCHA / UNDAC); partners from OCHA's brochure UNDAC Operational Partners (January 2019); photo and wall counts are live on this page.</p></div>
 
 
+<section class="band startband" data-view="home" aria-labelledby="st-h"><div class="wrap">
+  <p class="eyebrow">Start here</p>
+  <h2 id="st-h">Three ways back into the course</h2>
+  <div class="start-grid" id="startGrid"></div>
+</div></section>
+
 <section class="band doorsband" data-view="home" aria-labelledby="dr-h"><div class="wrap">
-  <div class="sechead"><div><p class="eyebrow">Inside this page</p><h2 id="dr-h">Go back over the course</h2></div>
+  <div class="sechead"><div><p class="eyebrow">Inside this page</p><h2 id="dr-h">Every section</h2></div>
     <button type="button" class="findbig" id="findBig"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>Search sessions, photos, acronyms, partners…</span><kbd>/</kbd></button></div>
   <a class="cont" id="cont" href="#" hidden></a>
   <div class="doors" id="doors"></div>
@@ -704,25 +793,7 @@ dialog.zoomin .lb{animation:zin .38s cubic-bezier(.2,.7,.1,1);transform-origin:v
   <div class="sprog" aria-hidden="true"><i id="railBar"></i></div>
   <div class="step" id="step" role="tabpanel" aria-live="polite"></div>
   <div class="stepnav"><button type="button" class="sbtn" id="sPrev">Previous step</button><span class="small muted" id="sPos"></span><button type="button" class="sbtn" id="sNext">Next step</button></div>
-  <section class="sxl" id="sxl" aria-labelledby="sxl-h">
-    <p class="eyebrow">After the exercise</p>
-    <h3 id="sxl-h">What the SIMEX showed</h3>
-    <p class="lede">All four teams ran active, collaborative coordination: 3W, partner meetings, people-in-need figures for the flash appeal, PSEA and USAR demobilisation. They read everything and got faster, but replies often missed what was asked and open requests were not closed. Ten lessons, drawn across the teams, each with one habit to keep.</p>
-    
-    <h4 class="sxl-sub">The exercise in numbers</h4>
-    <ul class="lib-stats" id="sxlNum"></ul>
-    <ol class="sxl-list" id="sxlList"></ol>
-    <div class="sxl-two">
-      <div class="sxl-box"><h4 class="sxl-sub">Asks that slipped through in more than one team</h4><ul class="sxl-slip" id="sxlSlip"></ul></div>
-      <div class="sxl-box"><h4 class="sxl-sub">Write it like this</h4><ol class="sxl-rules" id="sxlRules"></ol>
-        <p class="sxl-ex"><b>Lines from the exercise that worked</b></p><ul class="sxl-q ok" id="sxlStrong"></ul>
-        <p class="sxl-ex"><b>Lines that left the reader guessing</b></p><ul class="sxl-q no" id="sxlWeak"></ul></div>
-    </div>
-    <h4 class="sxl-sub">Practise again: six injects that tested the teams</h4>
-    <ul class="sxl-prac" id="sxlPrac"></ul>
-    <details class="sxl-hot"><summary>Hotwash questions: five to ask yourself</summary><ol id="sxlHot"></ol></details>
-    <p class="src">Sources: UNDAC SIMEX Executive Summary and SIMEX debrief reports for teams A to D, 26 November 2026, generated automatically by the SIMEX Mail Ops system from the exercise email traffic (AI-generated, not an evaluation of individuals). Figures are ranges across the four teams; quoted lines are anonymous. Team-by-team findings, names and the exercise-control material are left out.</p>
-  </section>
+  <p class="sxl-teaser"><a href="#practise">What the SIMEX taught us: ten habits and six drills <span aria-hidden="true">→</span></a></p>
 
   <p class="src">Sources: times from the UNDAC Induction Course 2026 programme spreadsheet; handbook notes from the UNDAC Handbook, 8th edition (2024), sections named on each step; photos and clips from the course folder, matched by capture time. The handbook notes are paraphrased.</p>
 </div></section>
@@ -738,8 +809,32 @@ dialog.zoomin .lb{animation:zin .38s cubic-bezier(.2,.7,.1,1);transform-origin:v
   <p class="src">Source: UNDAC Handbook, 8th edition (2024), section D.2.2 and figure D.2 (OSOCC functional structure). Not all functions or cells are needed in every situation.</p>
 </div></section>
 
+<section class="band" id="practise" data-view="practise" aria-labelledby="pr-h"><div class="wrap">
+  <div class="sechead"><div><p class="eyebrow">Practise</p><h2 id="pr-h">Turn the SIMEX into habits</h2></div>
+    <div class="pr-tools"><span class="pr-prog" id="habN" aria-live="polite"></span><button type="button" class="b2 o" id="fcBtn">Print the field card</button></div></div>
+  <p class="lede">The four teams coordinated well and got faster, but replies often missed what was asked and open requests were not closed. Ten habits, six drills from the exercise and the rules for writing a useful reply. Tick a habit once you would do it without thinking.</p>
+  <div class="sxl" id="sxl">
+    <h3 class="sxl-sub">Ten habits from the SIMEX</h3>
+    <ol class="sxl-list" id="sxlList"></ol>
+    <h3 class="sxl-sub">Drills: six situations from the exercise</h3>
+    <p class="small muted" style="margin-top:-4px">Write your answer first, then compare it with what worked. Nothing you type leaves this browser.</p>
+    <ul class="sxl-prac" id="sxlPrac"></ul>
+    <div class="sxl-two">
+      <div class="sxl-box"><h3 class="sxl-sub">Write it like this</h3><ol class="sxl-rules" id="sxlRules"></ol>
+        <p class="sxl-ex"><b>Lines from the exercise that worked</b></p><ul class="sxl-q ok" id="sxlStrong"></ul>
+        <p class="sxl-ex"><b>Lines that left the reader guessing</b></p><ul class="sxl-q no" id="sxlWeak"></ul></div>
+      <div class="sxl-box"><h3 class="sxl-sub">Asks that slipped through in more than one team</h3><ul class="sxl-slip" id="sxlSlip"></ul></div>
+    </div>
+    <h3 class="sxl-sub">The exercise in numbers</h3>
+    <ul class="lib-stats" id="sxlNum" tabindex="0" aria-label="The exercise in numbers"></ul>
+    <details class="sxl-hot"><summary>Hotwash questions: five to ask yourself</summary><ol id="sxlHot"></ol></details>
+    <div class="pr-quiz"><div><b>Ready for a round?</b><span id="prQn">Ten questions drawn from the knowledge-check bank.</span></div><button type="button" class="b2" id="prQuiz">Start a knowledge check</button></div>
+    <p class="src">Sources: UNDAC SIMEX Executive Summary and SIMEX debrief reports for teams A to D, 26 November 2026, generated automatically by the SIMEX Mail Ops system from the exercise email traffic (AI-generated, not an evaluation of individuals). Figures are ranges across the four teams; quoted lines are anonymous. Team-by-team findings, names and the exercise-control material are left out.</p>
+  </div>
+</div></section>
+
 <section class="band sunk" id="refresh" data-view="refresh" aria-labelledby="r-h"><div class="wrap">
-  <p class="eyebrow">Refresher</p>
+  <p class="eyebrow">Knowledge check</p>
   <h2 id="r-h">Keep the training fresh</h2>
   <p class="lede">A knowledge check, the key concepts, two learning pathways and the handbook's acronyms. Everything here is drawn from the UNDAC Handbook (8th edition, 2024) and OCHA's own training pages, and points back to them.</p>
   <div class="tabs" role="tablist" aria-label="Refresher" id="refTabs">
@@ -800,7 +895,7 @@ dialog.zoomin .lb{animation:zin .38s cubic-bezier(.2,.7,.1,1);transform-origin:v
   <h2 id="l-h">What each session taught</h2>
   <p class="lede">Short revision notes drawn from the course&rsquo;s own slide decks, one card per session. The decks remain the reference: each card links to its deck in the course Drive, which opens for anyone with access to the course folder.</p>
   <h3 class="lib-h">Numbers worth remembering</h3>
-  <ul class="lib-stats" id="libStats"></ul>
+  <ul class="lib-stats" id="libStats" tabindex="0" aria-label="Numbers worth remembering"></ul>
   <div class="chips" id="libChips" role="group" aria-label="Filter sessions by theme"></div>
   <p class="small muted" id="libCount" aria-live="polite"></p>
   <div class="lib-grid" id="libGrid"></div>
@@ -852,9 +947,9 @@ dialog.zoomin .lb{animation:zin .38s cubic-bezier(.2,.7,.1,1);transform-origin:v
 </div></footer>
 <nav class="bbar" aria-label="Quick navigation">
   <a href="#top" data-v="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</a>
-  <a href="#programme" data-v="programme"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="1"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Programme</a>
-  <a href="#days" data-v="days"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>Albums</a>
-  <a href="#refresh" data-v="refresh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v5h-5"/></svg>Refresh</a>
+  <a href="#programme" data-path="relive"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>Relive</a>
+  <a href="#library" data-path="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h6a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h6z"/></svg>Learn</a>
+  <a href="#practise" data-path="practise"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 12l3 3 5-6"/></svg>Practise</a>
   <button type="button" id="bbFind"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>Search</button>
 </nav>
 
@@ -1356,7 +1451,7 @@ const norm=t=>String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u03
 const IDX=[];
 const add=(o)=>{o.n=norm(o.title);o.k=norm(o.title+' '+(o.sub||'')+' '+(o.kw||''));IDX.push(o)};
 [['Programme','The interactive two-week calendar','#programme'],['Albums','Photos and clips, day by day','#days'],['SIMEX replay','Five steps through the simulated deployment','#simex'],['Inside the OSOCC','The four functions and their cells','#osocc'],
- ['Knowledge check','Ten questions from the handbook','#refresh','quiz'],['Key concepts','Six cards to revise','#refresh','cards'],['Learning pathways','Two routes and the pathway into the UNDAC Refresher','#refresh','paths'],['Acronyms','Search and drill the handbook acronyms','#refresh','gl'],['Partners','The UNDAC operational partners','#partners'],['Session library','What each session taught, from the course decks','#library'],['How it worked','Course sessions, DTX and SIMEX','#structure']]
+ ['Knowledge check','Ten questions from the handbook','#refresh','quiz'],['Key concepts','Six cards to revise','#refresh','cards'],['Learning pathways','Two routes and the pathway into the UNDAC Refresher','#refresh','paths'],['Acronyms','Search and drill the handbook acronyms','#refresh','gl'],['Partners','The UNDAC operational partners','#partners'],['Session library','What each session taught, by mission phase','#library'],['Practise','Ten habits, six drills and the field card','#practise'],['How it worked','Course sessions, DTX and SIMEX','#structure']]
  .forEach(([t,sub,h,tab])=>add({ty:'Section',title:t,sub,ic:'§',run:()=>{if(tab)$('#tb-'+tab).click();go(h)}}));
 for(let d=15;d<=27;d++){const ss=PROG.filter(p=>p.d==d&&p.ty!='meal'),n=PH.filter(x=>x.d==d).length;
   add({ty:'Day',title:`${wd(d)} ${d} November`,sub:`Day ${d-14} · Week ${d<22?1:2} · ${n?n+' photos and clips':'no photos'}`,kw:ss.map(p=>p.name).join(' ')+` day ${d-14} ${d} nov`,ic:String(d-14),run:()=>goDay(d)})}
@@ -1371,29 +1466,60 @@ const LIB=[{"id": "simexl", "th": "mgmt", "t": "SIMEX: what the exercise showed"
 const LTH=[["found", "Foundations"], ["coord", "Coordination"], ["info", "Assessment and information"], ["spec", "Specialist coordination"], ["mgmt", "Mission and team"], ["comms", "Communication"]];
 const LST=[["326", "UNDAC missions since 1993", "Course opening deck, Nov 2026"], ["12–48 h", "to deploy anywhere, free of charge", "Course opening deck, Nov 2026"], ["64", "INSARAG-classified USAR teams in 47 countries: 34 Heavy, 24 Medium, 6 Light", "USAR coordination deck, Nov 2026"], ["77", "globally classified EMTs, with 116 more in the process", "EMT deck, WHO EMT Secretariat figures, Nov 2026"], ["US$30m", "CERF ceiling per emergency, disbursed within about 10 days", "Humanitarian financing deck, Nov 2026"], ["21 days", "Türkiye 2023 joint MIRA report, against about 42 without preparedness", "Situation analysis deck, Nov 2026"]];
 
-const LTN=Object.fromEntries(LTH);let lfilt='all';
-const pIdx=name=>name?PROG.findIndex(p=>p.name===name):-1;
+
+const LPH=[['before','Before you go'],['arrive','Arrive and set up'],['coord','Coordinate'],['understand','Understand the situation'],['communicate','Communicate'],['fund','Plan and fund'],['leave','Hand over and leave'],['after','After the exercise']];
+const LPM={opening:'before',undac:'before',tor:'before',psea:'before',contract:'before',it:'before',poa:'arrive',osocc:'arrive',security:'arrive',coord:'coord',usar:'coord',emt:'coord',cmcoord:'coord',env:'coord',im:'understand',sitan:'understand',report:'understand',viz:'understand',media:'communicate',facil:'communicate',finance:'fund',handover:'leave',simexl:'after'};
+const LLES={undac:['role'],tor:['role'],psea:['psea'],contract:['load'],it:['read'],poa:['track','load'],osocc:['role','load'],security:['deliver'],coord:['loop','track'],usar:['role'],emt:['role'],cmcoord:['role'],env:['env'],im:['source','read'],sitan:['pin','source'],report:['read','deliver'],viz:['loop'],media:['deliver'],facil:['load'],finance:['pin'],handover:['track','loop'],simexl:['loop','read','track']};
+const phOf=id=>LPM[id]||'before',phN=id=>LPH.findIndex(p=>p[0]===phOf(id))+1,phL=id=>(LPH.find(p=>p[0]===phOf(id))||['',''])[1];
+let lfilt='all';
+const libSeen=()=>new Set(store.get('ind26-lib',[]));
+window.__libProg=()=>[libSeen().size,LIB.length];
+const libPhotos=x=>{const own=x.pn?PROG.filter(p=>p.name===x.pn||p.name===x.pn+' (continued)').flatMap(p=>p.photos||[]):[];const day=x.d&&x.pn!==null?PH.filter(p=>p.d===x.d&&!own.includes(p)):[];return {own,day,all:[...own,...day]}};
+const libDate=x=>x.pn===null?'Reference':`${wd(x.d)} ${x.d} Nov`;
+function libCard(x,seen){const qn=Q.filter(q=>q.t===x.id).length;
+  return `<article class="lib-card${seen.has(x.id)?' seen':''}" id="lib-${x.id}" aria-labelledby="lib-${x.id}-h"><header><span class="lib-tag"><span class="lib-n" aria-hidden="true">${phN(x.id)}</span>${esc(phL(x.id))}</span><span>${seen.has(x.id)?'<span class="seen-m">✓ read · </span>':''}${libDate(x)}</span></header>
+    <h3 id="lib-${x.id}-h">${esc(x.t)}</h3><p class="lib-sum">${esc(x.sum)}</p><p class="lib-rule"><b>Field rule</b>${esc(x.rule)}</p>
+    <div class="lib-act"><button type="button" data-lo="${x.id}">Open notes<span class="sr">: ${esc(x.t)}</span></button>${qn?`<button type="button" data-lq="${x.id}">Test yourself (${qn})</button>`:''}</div></article>`}
 function libDraw(){
   $('#libStats').innerHTML=LST.map(([n,l,src])=>`<li><b>${esc(n)}</b><span>${esc(l)}</span><small>Source: ${esc(src)}</small></li>`).join('');
-  const cnt=t=>LIB.filter(x=>t==='all'||x.th===t).length;
-  $('#libChips').innerHTML=[['all','All sessions'],...LTH].map(([k,l])=>`<button class="chip" data-lf="${k}" aria-pressed="${lfilt===k}">${esc(l)} <span class="muted">${cnt(k)}</span></button>`).join('');
-  const list=LIB.filter(x=>lfilt==='all'||x.th===lfilt);
-  $('#libCount').textContent=`${list.length} session${list.length>1?'s':''}${lfilt==='all'?'':' in '+LTN[lfilt]}`;
-  $('#libGrid').innerHTML=list.map(x=>{const qn=Q.filter(q=>q.t===x.id).length,pi=pIdx(x.pn);
-    return `<article class="lib-card" id="lib-${x.id}" aria-labelledby="lib-${x.id}-h"><header><span class="lib-tag">${esc(LTN[x.th])}</span><span>${x.pn===null?'Reference':wd(x.d)+' '+x.d+' Nov'}</span></header>
-      <h3 id="lib-${x.id}-h">${esc(x.t)}</h3><p class="lib-sum">${esc(x.sum)}</p>
-      <p class="lib-rule"><b>Field rule</b>${esc(x.rule)}</p>
-      <details><summary>Key points (${x.pts.length}) and a practice prompt</summary><ul>${x.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul><p class="lib-try"><b>Try it</b>${esc(x.tryit)}</p></details>
-      <div class="lib-act">${qn?`<button type="button" data-lq="${x.id}">Test yourself (${qn})</button>`:''}${pi>=0?`<button type="button" data-ls="${pi}">In the programme</button>`:''}${x.src?`<a href="${x.src}" target="_blank" rel="noopener">Session slides<span class="sr"> (opens the course Drive in a new tab)</span></a>`:`<button type="button" data-lx="1">Read the six lessons</button>`}</div></article>`}).join('');
+  const cnt=k=>LIB.filter(x=>k==='all'||phOf(x.id)===k).length;
+  $('#libChips').innerHTML=[['all','All phases'],...LPH].map(([k,l],n)=>`<button class="chip" data-lf="${k}" aria-pressed="${lfilt===k}">${n?n+' · ':''}${esc(l)} <span class="muted">${cnt(k)}</span></button>`).join('');
+  const seen=libSeen(),ph=lfilt==='all'?LPH:LPH.filter(p=>p[0]===lfilt);
+  $('#libCount').textContent=`${seen.size} of ${LIB.length} notes opened in this browser. Cards follow the mission cycle, from before you deploy to after the exercise.`;
+  $('#libGrid').innerHTML=ph.map(([k,l])=>{const list=LIB.filter(x=>phOf(x.id)===k);if(!list.length)return'';
+    return `<h3 class="lib-ph"><span class="lib-n" aria-hidden="true">${LPH.findIndex(p=>p[0]===k)+1}</span>${esc(l)} <small>${list.length} session${list.length>1?'s':''}</small></h3><div class="lib-grid">${list.map(x=>libCard(x,seen)).join('')}</div>`}).join('');
 }
 libDraw();
+$('#libGrid').classList.remove('lib-grid');
 $('#libChips').addEventListener('click',e=>{const b=e.target.closest('[data-lf]');if(!b)return;lfilt=b.dataset.lf;libDraw();$('#libChips [aria-pressed=true]').focus()});
-$('#libGrid').addEventListener('click',e=>{const q=e.target.closest('[data-lq]'),p=e.target.closest('[data-ls]');
-  if(q){$('#tb-quiz').click();newRound(q.dataset.lq);quiz();go('#refresh')}
-  if(p)openSession(+p.dataset.ls);
-  if(e.target.closest('[data-lx]'))openSxl()});
-function openLib(id,open){lfilt='all';libDraw();const c=document.getElementById('lib-'+id);if(!c)return;go('#lib-'+id);if(open){const d=c.querySelector('details');if(d)d.open=true}
-  c.classList.add('hl');setTimeout(()=>c.classList.remove('hl'),2200)}
+const dlg=document.createElement('dialog');dlg.className='lib-dlg';dlg.id='libDlg';dlg.setAttribute('aria-labelledby','libDlgH');document.body.appendChild(dlg);
+let dlgFrom=null;
+function libOpen(id){const x=LIB.find(l=>l.id===id);if(!x)return;dlgFrom=document.activeElement;
+  const seen=store.get('ind26-lib',[]);if(!seen.includes(id)){seen.push(id);store.set('ind26-lib',seen)}
+  const phx=libPhotos(x),ph=phx.all.slice(0,8),qn=Q.filter(q=>q.t===x.id).length,pi=x.pn?PROG.findIndex(p=>p.name===x.pn):-1,les=(LLES[id]||[]).map(k=>SXL.find(l=>l[0]===k)).filter(Boolean);
+  dlg.innerHTML=`<div class="dh"><span class="lib-n" aria-hidden="true">${phN(id)}</span><span>${esc(phL(id))} · ${libDate(x)}</span><button type="button" class="dx" aria-label="Close the notes">×</button></div>
+   <div class="db"><h2 id="libDlgH">${esc(x.t)}</h2><p class="lib-sum">${esc(x.sum)}</p><p class="lib-rule"><b>Field rule</b>${esc(x.rule)}</p>
+   <h3>Key points</h3><ul class="pts">${x.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>
+   <h3>Try it</h3><p class="lib-try">${esc(x.tryit)}</p>
+   ${les.length?`<h3>Tested in the SIMEX</h3><div class="les">${les.map(l=>`<button type="button" data-dl="${l[0]}">${esc(l[1])}<span class="sr">: open the lesson</span></button>`).join('')}</div>`:''}
+   ${ph.length?`<h3>${phx.own.length?'From this session':'From the same day'}</h3><div class="phs">${ph.map(p=>`<button type="button" data-dp="${p.i}" aria-label="Open photo: ${esc(p.cap)}"><img src="${p.t=='vid'?p.poster:p.src}" alt="" loading="lazy"></button>`).join('')}</div>`:''}
+   <div class="lib-act acts">${qn?`<button type="button" data-dq="1">Test yourself (${qn})</button>`:''}${pi>=0?`<button type="button" data-ds="${pi}">In the programme</button>`:''}${x.src?`<a href="${x.src}" target="_blank" rel="noopener">Session slides<span class="sr"> (opens the course Drive in a new tab)</span></a>`:''}</div></div>`;
+  dlg.dataset.id=id;if(!dlg.open)dlg.showModal();dlg.querySelector('.dx').focus();
+  const c=document.getElementById('lib-'+id);if(c&&!c.classList.contains('seen')){c.classList.add('seen')}
+}
+dlg.addEventListener('close',()=>{const id=dlg.dataset.id;libDraw();if(!dlg.dataset.away){const b=document.querySelector(`[data-lo="${id}"]`)||(dlgFrom&&dlgFrom.isConnected?dlgFrom:null);b&&b.focus({preventScroll:true})}delete dlg.dataset.away});
+dlg.addEventListener('click',e=>{if(e.target===dlg){dlg.close();return}
+  const id=dlg.dataset.id,away=f=>{dlg.dataset.away=1;dlg.close();f()};
+  if(e.target.closest('.dx'))dlg.close();
+  else if(e.target.closest('[data-dq]'))away(()=>{$('#tb-quiz').click();newRound(id);quiz();go('#refresh')});
+  else if(e.target.closest('[data-ds]'))away(()=>openSession(+e.target.closest('[data-ds]').dataset.ds));
+  else if(e.target.closest('[data-dl]')){const k=e.target.closest('[data-dl]').dataset.dl;away(()=>openSxl(k))}
+  else if(e.target.closest('[data-dp]')){const n=+e.target.closest('[data-dp]').dataset.dp;away(()=>open(n))}});
+$('#libGrid').addEventListener('click',e=>{const o=e.target.closest('[data-lo]'),q=e.target.closest('[data-lq]');
+  if(o)libOpen(o.dataset.lo);
+  if(q){$('#tb-quiz').click();newRound(q.dataset.lq);quiz();go('#refresh')}});
+function openLib(id,open){lfilt='all';libDraw();const c=document.getElementById('lib-'+id);if(!c)return;go('#lib-'+id);
+  if(open)setTimeout(()=>libOpen(id),350);else{c.classList.add('hl');setTimeout(()=>c.classList.remove('hl'),2200)}}
 window.__openLib=openLib;
 const SXL=[["loop", "Close the loop", "Teams set up OSOCCs, daily partner meetings, 3W trackers and VOSOCC postings quickly. But many partner reports, on road damage, damage data, shelter and military updates, got only a thank-you, with no follow-up or commitment.", "Every reply to a partner report says what you will do with it, who owns it and by when."], ["read", "Read the inject before you reply", "Many replies went to the wrong thread or carried a document meant for another inject, such as a PSEA plan sent in answer to a request for an environmental overview. Teams seemed to reply to the last email thread rather than the incoming message.", "Open the incoming message, restate the ask in your first line, check the attachment, and reply in its own thread."], ["env", "Environmental hazards: right instinct, messy execution", "All teams pushed early for environmental expertise on the oil spill, the chemical truck and the dams, and some produced sharp question lists and 48-hour plans. But repeated parallel requests for an expert’s profile and terms of reference caused confusion, and the government request and clearance steps were slow.", "One thread, one owner: send the expert profile, the ToR and the government request together, through the team leader."], ["psea", "PSEA and AAP: make them actions, not “fyi”", "Some teams convened a PSEA working group, drafted key messages and committed to an AAP strategy with focal points. Others answered in one line, or forwarded allegations with only “fyi”, and several AAP asks went unanswered.", "Name PSEA and AAP focal points on day one, and treat every PSEA or AAP message as a task with an owner."], ["pin", "People in need: one set of figures", "Draft people-in-need figures and sector priorities were ready for the flash appeal on Wednesday. One sector figure was revised from 299,000 to 463,000 after it had already gone to the RC’s office without the cluster lead’s validation, and figures differed between teams.", "Validate each sector figure with its cluster lead before it leaves the OSOCC, and keep one set of figures across sub-OSOCCs."], ["role", "Recommend, don’t decide", "Some replies told USAR partners that UNDAC could not decide, or suggested sending teams home; one EMT referral was deflected defensively; and a dispute over USAR worksite priorities was never clearly settled.", "Say what UNDAC recommends and who decides (the LEMA for USAR, the Ministry of Health for EMTs), in a calm, service-minded tone."]];const SXH=["Why did so many replies answer the previous thread or attach the wrong document? How do you check which message you are answering?", "How did you choose between JET, local clearance and a government request for environmental expertise, and what slowed the request down?", "What does a useful reply to a partner report look like, compared with a bare thank-you? How were the 3W and partner reports actually used?", "PSEA and AAP: what worked, what stayed at “fyi”, and who owned the RC’s statement?", "When should UNDAC recommend rather than decide, for instance on USAR worksites or EMT registration, and how do you say so to partners?"];
 
@@ -1405,14 +1531,46 @@ $('#sxlSlip').innerHTML=SXS.map(([a,b])=>`<li>${esc(a)}<small>${esc(b)}</small><
 $('#sxlRules').innerHTML=SXR.map(r=>`<li>${esc(r)}</li>`).join('');
 $('#sxlStrong').innerHTML=SXG.map(r=>`<li>${esc(r)}</li>`).join('');
 $('#sxlWeak').innerHTML=SXW.map(r=>`<li>${esc(r)}</li>`).join('');
-$('#sxlPrac').innerHTML=SXP.map(([t,p])=>`<li><b>${esc(t)}</b>${esc(p)}</li>`).join('');
+const SXM=[["Answer a, b and c in that order, in separate short paragraphs.", "Separate what is reported from what is confirmed, and give the downstream settlements and populations.", "Say plainly what you cannot assess, and how and from whom you will get that expertise (the government request, JET).", "Commit to raising dam safety and evacuation with the authorities, and say by when."], ["Decide the role: lead, or propose co-leads with the RC’s PSEA network.", "Three messages: what is prohibited; assistance is free and never depends on favours; how to report safely and confidentially.", "One practical measure: posters and the hotline in the RDC and OSOCC, a named focal point, and a briefing for every arriving team."], ["Treat it as a task with an owner, never an “fyi” forward.", "Same day: updated key messages, contact with the cluster leads and the PSEA focal point or network.", "A short RC statement: zero tolerance, a survivor-centred response, referral to the proper investigating body, and how to report. No names, no speculation."], ["Quote both figures with their sources and times.", "Ask the partner to confirm the source, politely, in two lines.", "Say which figure you will use in the 3W and sitrep until the two are reconciled."], ["At 12:30, tell the requester you will be late, give a firm new time, and say what you can send now.", "Send the short product first (the key messages); the plan follows.", "Copy the team leader. Silence is the one wrong answer."], ["Ask the team for numbers, patient needs, mobility and expected length of stay.", "Link the EMT coordination cell (medical follow-up, no unsafe discharges), the shelter or CCCM cluster (accommodation) and protection.", "Agree a referral pathway, and name who reports back to whom, and by when."]];
+$('#sxlPrac').innerHTML=SXP.map(([t,p],n)=>`<li id="drill-${n}"><b>${esc(t)}</b>${esc(p)}<div class="dr"><button type="button" data-dst="${n}" aria-expanded="false">Start the drill</button><div class="dw" hidden><label class="sr" for="dta-${n}">Your answer: ${esc(t)}</label><textarea id="dta-${n}" placeholder="Your first two lines…"></textarea><button type="button" data-dcm="${n}">Compare with what worked</button><ul class="model" hidden aria-label="What worked">${SXM[n].map(m=>`<li>${esc(m)}</li>`).join('')}</ul></div></div></li>`).join('');
+$('#sxlPrac').addEventListener('click',e=>{const st=e.target.closest('[data-dst]'),cm=e.target.closest('[data-dcm]');if(st){const w=st.nextElementSibling;w.hidden=!w.hidden;st.setAttribute('aria-expanded',String(!w.hidden));st.textContent=w.hidden?'Start the drill':'Hide the drill';if(!w.hidden)w.querySelector('textarea').focus()}if(cm){const m=cm.nextElementSibling;m.hidden=false;cm.disabled=true;m.setAttribute('tabindex','-1');m.focus()}});
 SXP.forEach(([t,p])=>add({ty:'SIMEX step',title:'Practise: '+t,sub:p,kw:'simex practice scenario inject',ic:'▶',run:()=>{go('#sxlPrac')}}));
-$('#sxlList').innerHTML=SXL.map(([k,h,p,f])=>`<li id="sxl-${k}"><h4>${esc(h)}</h4><p>${esc(p)}</p><p class="habit"><b>Habit to keep</b>${esc(f)}</p></li>`).join('');
+const habSet=()=>new Set(store.get('ind26-habits',[]));window.__habProg=()=>[habSet().size,SXL.length];
+function habDraw(){const hs=habSet();$('#sxlList').innerHTML=SXL.map(([k,h,p,f])=>`<li id="sxl-${k}"${hs.has(k)?' class="done"':''}><h4>${esc(h)}</h4><p>${esc(p)}</p><p class="habit"><b>Habit to keep</b>${esc(f)}</p><label class="hab"><input type="checkbox" data-hb="${k}"${hs.has(k)?' checked':''}> I do this now</label></li>`).join('');$('#habN').textContent=`${hs.size} of ${SXL.length} habits ticked`}
+habDraw();
+$('#sxlList').addEventListener('change',e=>{const c=e.target.closest('[data-hb]');if(!c)return;const hs=habSet();c.checked?hs.add(c.dataset.hb):hs.delete(c.dataset.hb);store.set('ind26-habits',[...hs]);c.closest('li').classList.toggle('done',c.checked);$('#habN').textContent=`${hs.size} of ${SXL.length} habits ticked`});
 $('#sxlHot').innerHTML=SXH.map(q=>`<li>${esc(q)}</li>`).join('');
-function openSxl(k){go(k?'#sxl-'+k:'#sxl');if(k){const e=document.getElementById('sxl-'+k);if(e){e.classList.add('hl');setTimeout(()=>e.classList.remove('hl'),2200)}}}
+
+$('#prQn').textContent=`Ten questions drawn at random from a bank of ${Q.length}, or a short round on one session from the Library.`;
+$('#prQuiz').onclick=()=>{$('#tb-quiz').click();newRound();quiz();go('#refresh')};
+function printCard(){const fc=$('#fieldcard');
+  fc.innerHTML=`<h1>UNDAC field card</h1><p class="fs">UNDAC Induction Course 2026, Nairobi · habits from the SIMEX debriefs and field rules from the session decks · keep it with your deployment kit</p>
+  <div class="cols"><h2>Ten habits</h2><ol>${SXL.map(([k,h,p,f])=>`<li><b>${esc(h)}.</b> ${esc(f)}</li>`).join('')}</ol>
+  <h2>Write it like this</h2><ol>${SXR.map(r=>`<li>${esc(r)}</li>`).join('')}</ol>
+  <h2>Field rules, session by session</h2><ul>${LPH.map(([k,l])=>LIB.filter(x=>phOf(x.id)===k).map(x=>`<li><b>${esc(x.t)}:</b> ${esc(x.rule)}</li>`).join('')).join('')}</ul></div>
+  <p class="fs">Sources: UNDAC Induction Course 2026 session decks; UNDAC SIMEX executive summary and debrief reports, 26 November 2026.</p>`;
+  document.body.classList.add('printfc');setTimeout(()=>{print()},60)}
+addEventListener('afterprint',()=>document.body.classList.remove('printfc'));
+$('#fcBtn').onclick=printCard;window.__printCard=printCard;
+function openSxl(k){go(k?'#sxl-'+k:'#practise');if(k){const e=document.getElementById('sxl-'+k);if(e){e.classList.add('hl');setTimeout(()=>e.classList.remove('hl'),2200)}}}
 window.__openSxl=openSxl;
 SXL.forEach(([k,h,p,f])=>add({ty:'SIMEX step',title:'SIMEX lesson: '+h,sub:f,kw:p+' simex lesson hotwash executive summary',ic:'!',run:()=>openSxl(k)}));
-LIB.forEach(x=>add({ty:'Session notes',title:x.t,sub:'Library · '+LTN[x.th]+' · '+x.sum,kw:x.pts.join(' ')+' '+x.rule+' '+x.tryit,ic:'¶',run:()=>openLib(x.id,true)}));
+
+const NPATHS=[['relive','Relive','What happened',['programme','days','simex']],['learn','Learn','What it means',['library','osocc']],['practise','Practise','Can I do it',['practise','refresh']],['people','People','Who made it',['partners','class']]];
+const VNAME={programme:'Programme',days:'Albums',simex:'SIMEX replay',library:'Library',osocc:'Inside the OSOCC',practise:'Habits and drills',refresh:'Knowledge check',partners:'Partners',class:'Class of 2026'};
+const LIVEV=new Set([...document.querySelectorAll('[data-view]')].filter(e=>!e.hidden).map(e=>e.dataset.view));
+const vFirst=v=>LIVEV.has(v)?document.querySelector(`[data-view="${v}"]`):null;
+NPATHS.forEach(([k,l,,vs])=>{const live=vs.filter(vFirst);live.forEach(v=>{const sec=vFirst(v),w=sec.querySelector('.wrap')||sec;
+  const n=document.createElement('nav');n.className='pnav';n.setAttribute('aria-label',l+': sections');
+  n.innerHTML=`<span class="pl">${l}</span>`+live.map(o=>`<a href="#${vFirst(o).id||o}"${o===v?' aria-current="page"':''}>${VNAME[o]}</a>`).join('');w.prepend(n)})});
+function startDraw(){const g=$('#startGrid');if(!g)return;
+  const sim=store.get('ind26-simex',[]).length,lp=window.__libProg(),hp=window.__habProg(),best=store.get('ind26-best',0);
+  const P={relive:[`${sim} of ${ST.length} SIMEX steps walked`,sim/ST.length,'Open the programme','#programme'],learn:[`${lp[0]} of ${lp[1]} session notes opened`,lp[0]/lp[1],'Open the library','#library'],practise:[`${hp[0]} of ${hp[1]} habits ticked · best quiz ${best}/10`,(hp[0]/hp[1]+best/10)/2,'Open Practise','#practise']};
+  const SUB={programme:'session by session',days:'photos day by day',simex:'five steps',library:`${LIB.length} cards`,osocc:'four functions',practise:'ten habits, six drills',refresh:'quiz and acronyms'};
+  g.innerHTML=NPATHS.slice(0,3).map(([k,l,sub,vs],n)=>{const p=P[k];return `<div class="start"><span class="k">${n+1} · ${sub}</span><h3>${l}</h3><ul>${vs.filter(vFirst).map(v=>`<li><a href="#${vFirst(v).id||v}">${VNAME[v]}<span>${SUB[v]||''}</span></a></li>`).join('')}</ul>
+    <span class="sp">${p[0]}</span><span class="sbar" aria-hidden="true"><i style="width:${Math.round(Math.min(1,p[1])*100)}%"></i></span><a class="go2" href="${p[3]}">${p[2]} <span aria-hidden="true">&nbsp;→</span></a></div>`}).join('')}
+addEventListener('viewchange',e=>{const v=e.detail;document.querySelectorAll('[data-path]').forEach(a=>{const P=NPATHS.find(p=>p[0]===a.dataset.path);if(P&&P[3].includes(v))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});if(v==='home')startDraw()});
+LIB.forEach(x=>add({ty:'Session notes',title:x.t,sub:'Library · '+phN(x.id)+' '+phL(x.id)+' · '+x.sum,kw:x.pts.join(' ')+' '+x.rule+' '+x.tryit,ic:'¶',run:()=>openLib(x.id,true)}));
 Q.forEach((x,i)=>add({ty:'Question',title:x.q,sub:'Knowledge check · '+x.s,kw:x.o.join(' '),ic:'?',run:()=>{$('#tb-quiz').click();newRound(null,x);quiz();go('#refresh')}}));
 PT.forEach(p=>add({ty:'Partner',title:p[0],sub:p[1],kw:p[4]+' '+p[5],ic:p[0].slice(0,2),run:()=>{filt=-1;partners();go('#partners');setTimeout(()=>{const h=[...document.querySelectorAll('#pgrid h3')].find(h=>h.textContent===p[0]);flashEl(h&&h.closest('article'))},350)}}));
 GL.forEach(([a,f])=>add({ty:'Acronym',title:a,sub:f,ic:'Aa',ex:GLC.has(a)?6:0,run:()=>{$('#tb-gl').click();$('#glq').value=a;glDraw();go('#refresh')}}));
@@ -1506,6 +1664,8 @@ function logData(){
   const best=store.get('ind26-best',0),sim=store.get('ind26-simex',[]).length,cs=GL.filter(([a])=>GLC.has(a)),m=mastered(cs),pd=store.get('ind26-paths',{}),pn=Object.values(pd).filter(Boolean).length;
   return [
     {t:'Knowledge check',v:`${best} / ${ROUND}`,p:best/ROUND,d:'Your best score on a ten-question round.',a:'Take the check',run:()=>{$('#tb-quiz').click();go('#refresh')}},
+    {t:'Session notes',v:`${(window.__libProg?__libProg():[0,22])[0]} / ${(window.__libProg?__libProg():[0,22])[1]}`,p:window.__libProg?__libProg()[0]/__libProg()[1]:0,d:'Library cards you have opened.',a:'Open the library',run:()=>go('#library')},
+    {t:'Habits',v:`${(window.__habProg?__habProg():[0,10])[0]} / ${(window.__habProg?__habProg():[0,10])[1]}`,p:window.__habProg?__habProg()[0]/__habProg()[1]:0,d:'SIMEX habits you have ticked.',a:'Open Practise',run:()=>go('#practise')},
     {t:'SIMEX replay',v:`${sim} / ${ST.length}`,p:sim/ST.length,d:'Steps of the simulated deployment you have walked through.',a:'Open the replay',run:()=>go('#simex')},
     {t:'Course acronyms',v:`${m} / ${cs.length}`,p:m/cs.length,d:'Acronyms used on this course that you have mastered in the drill.',a:'Drill them',run:()=>{$('#tb-gl').click();go('#refresh')}},
     {t:'Learning pathways',v:`${pn} / ${totalSteps}`,p:pn/totalSteps,d:'Official resources you have ticked off on the two pathways.',a:'Open the pathways',run:()=>{$('#tb-paths').click();go('#refresh')}}];
@@ -1760,8 +1920,8 @@ if(cv&&cv.getContext&&!window.__emblemGL){
 {
 const VIEWS=[...new Set([...document.querySelectorAll('[data-view]')].filter(e=>!e.hidden).map(e=>e.dataset.view))];
 document.querySelectorAll('[data-view]').forEach(e=>{if(e.hidden)e.dataset.off='1'});
-const META={programme:['Programme','The two weeks, session by session, and how the course was built'],days:['Albums','Every day of the course, matched to the session running'],simex:['SIMEX replay','Five steps through the simulated deployment'],osocc:['Inside the OSOCC','The structure you worked in, function by function'],refresh:['Refresh','Knowledge check, acronym drill and learning pathways'],library:['Library','What each session taught, card by card, from the course decks'],partners:['Partners','The organisations that deploy with UNDAC teams'],class:['Class of 2026','Names and notes from the class']};
-const ORDER=['programme','days','simex','osocc','refresh','library','partners','class'].filter(v=>VIEWS.includes(v));
+const META={programme:['Programme','The two weeks, session by session, and how the course was built'],days:['Albums','Every day of the course, matched to the session running'],simex:['SIMEX replay','Five steps through the simulated deployment'],osocc:['Inside the OSOCC','The structure you worked in, function by function'],practise:['Practise','Ten habits, six drills and the field card'],refresh:['Knowledge check','Quiz rounds, acronym drill, key concepts and pathways'],library:['Library','What each session taught, by mission phase'],partners:['Partners','The organisations that deploy with UNDAC teams'],class:['Class of 2026','Names and notes from the class']};
+const ORDER=['programme','days','simex','library','osocc','practise','refresh','partners','class'].filter(v=>VIEWS.includes(v));
 let cur=null;
 const firstOf=v=>document.querySelector(`[data-view="${v}"]:not([data-off])`);
 // previous / next at the end of each section
@@ -1801,10 +1961,10 @@ function route(){const h=decodeURIComponent(location.hash||'');
   const t=document.querySelector(h);const w=t&&t.closest('[data-view]');show(w?w.dataset.view:'home');if(t&&w&&firstOf(w.dataset.view)!==t)requestAnimationFrame(()=>t.scrollIntoView({block:'start'}))}
 addEventListener('popstate',route);
 // home: section cards
-const IMG={programme:'d-202619-141201',days:'d-202616-133857',simex:'h-6648',osocc:'d-202624-142824',refresh:'d-202620-094642',library:'d-202617-183752',partners:'d-202619-174924',class:'d-202619-212808'};
+const IMG={programme:'d-202619-141201',days:'d-202616-133857',simex:'h-6648',osocc:'d-202624-142824',refresh:'d-202620-094642',library:'d-202617-183752',practise:'d-202617-171930',partners:'d-202619-174924',class:'d-202619-212808'};
 function doors(){
   const L=logData(),pct=Math.round(L.reduce((n,x)=>n+Math.min(1,x.p),0)/L.length*100),sim=store.get('ind26-simex',[]).length;
-  const FIG={programme:[`${new Set(PROG.filter(p=>p.n).map(p=>p.n)).size} numbered sessions · 13 days`,null],days:[`${flat.length} photos and clips`,null],simex:[`${sim} of ${ST.length} steps walked`,sim/ST.length],osocc:[`${FN.length} functions · ${FN.reduce((n,f)=>n+f.c.length,0)} cells`,null],refresh:[`${pct}% of your review done`,pct/100],library:[`${LIB.length} sessions · ${LST.length} key numbers`,null],partners:[`${PT.length} operational partners`,null],class:['The class wall',null]};
+  const FIG={programme:[`${new Set(PROG.filter(p=>p.n).map(p=>p.n)).size} numbered sessions · 13 days`,null],days:[`${flat.length} photos and clips`,null],simex:[`${sim} of ${ST.length} steps walked`,sim/ST.length],osocc:[`${FN.length} functions · ${FN.reduce((n,f)=>n+f.c.length,0)} cells`,null],refresh:[`${pct}% of your review done`,pct/100],library:[`${(window.__libProg||(()=>[0,LIB.length]))()[0]} of ${LIB.length} notes opened`,(window.__libProg?__libProg()[0]/LIB.length:null)],practise:[`${(window.__habProg||(()=>[0,10]))()[0]} of 10 habits ticked`,(window.__habProg?__habProg()[0]/10:null)],partners:[`${PT.length} operational partners`,null],class:['The class wall',null]};
   $('#doors').innerHTML=ORDER.map((v,i)=>`<a class="door${ORDER.length%3===1&&i===ORDER.length-1?' wide':''}" href="#${firstOf(v).id}"><img src="img/${IMG[v]}-800.webp" alt="" loading="lazy"><span class="go" aria-hidden="true">→</span><span class="k">${String(i+1).padStart(2,'0')}</span><h3>${META[v][0]}</h3><p>${META[v][1]}</p><span class="fig">${FIG[v][0]}${FIG[v][1]!=null?`<i style="--p:${Math.round(FIG[v][1]*100)}%"></i>`:''}</span></a>`).join('');
   const last=store.get('ind26-last',null),c=$('#cont');
   if(last&&ORDER.includes(last)){c.hidden=false;c.href='#'+firstOf(last).id;c.innerHTML=`<span><small>Continue where you left off</small><br><b>${META[last][0]}</b></span><i aria-hidden="true">→</i>`}else c.hidden=true;
@@ -1824,7 +1984,7 @@ const close=()=>{jp.hidden=true;jl.setAttribute('aria-expanded','false');jl.focu
 function say(html,acts,delay){const t=document.createElement('div');t.className='jm b typing';t.innerHTML='<i></i><i></i><i></i>';log.appendChild(t);log.scrollTop=log.scrollHeight;
   setTimeout(()=>{t.className='jm b';t.innerHTML=html+(acts&&acts.length?`<div class="acts">${acts.join('')}</div>`:'');log.scrollTop=log.scrollHeight},RMJ?0:(delay??380+Math.min(700,html.length*4)))}
 function me(t){const d=document.createElement('div');d.className='jm u';d.textContent=t;log.appendChild(d);log.scrollTop=log.scrollHeight}
-const CHIPS=[['Where do I start?','start'],['What happened on day 9?','day 9'],['What is an RDC?','what is RDC'],['Quiz me','quiz me'],['Session notes','show me the library'],['SIMEX lessons','show me the simex lessons'],['My progress','my progress'],['Show me the SIMEX','show me the simex']];
+const CHIPS=[['Where do I start?','start'],['What happened on day 9?','day 9'],['What is an RDC?','what is RDC'],['Quiz me','quiz me'],['Session notes','show me the library'],['Practise','show me practise'],['My progress','my progress'],['Show me the SIMEX','show me the simex']];
 chips.innerHTML=CHIPS.map(([l,q])=>`<button type="button" data-q="${esc(q)}">${l}</button>`).join('');
 chips.addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(b){ask(b.textContent,b.dataset.q)}});
 log.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const f=ACT[+b.dataset.a];if(f)f(b)});
@@ -1926,7 +2086,7 @@ crest.addEventListener('click',flight);
 document.addEventListener('keydown',e=>{if(flying&&e.key==='Escape'){e.preventDefault();land(false,true)}},true);
 addEventListener('resize',()=>{if(flying){W=Math.round(Math.min(170,innerWidth*.3));H=Math.round(W*1.625);hero.style.width=W+'px';hero.style.height=H+'px'}});
 window.__fly=fly;
-const VIEWQ=[[/\b(programme|program|schedule|calendar|agenda)\b/,'programme','the programme'],[/\b(album|albums|photos?|pictures?|gallery)\s*$/,'days','the albums'],[/\b(lessons?|hotwash|executive summary|what went wrong)\b/,'simex','the SIMEX lessons'],[/\b(simex|simulation)\b/,'simex','the SIMEX replay'],[/\b(refresh|refresher|revise|review)\b/,'refresh','the refresher'],[/\b(partners?)\b\s*$/,'partners','the partners'],[/\b(library|session notes|notes|slides|decks?)\b/,'library','the session library'],[/\b(class wall|class of 2026)\b/,'class','the class wall']];
+const VIEWQ=[[/\b(programme|program|schedule|calendar|agenda)\b/,'programme','the programme'],[/\b(album|albums|photos?|pictures?|gallery)\s*$/,'days','the albums'],[/\b(field card|print)\b/,'practise','the field card'],[/\b(practi[sc]e|habits?|drills?)\b/,'practise','Practise'],[/\b(lessons?|hotwash|executive summary|what went wrong)\b/,'practise','the SIMEX lessons'],[/\b(simex|simulation)\b/,'simex','the SIMEX replay'],[/\b(refresh|refresher|revise|review)\b/,'refresh','the refresher'],[/\b(partners?)\b\s*$/,'partners','the partners'],[/\b(library|session notes|notes|slides|decks?)\b/,'library','the session library'],[/\b(class wall|class of 2026)\b/,'class','the class wall']];
 function ask(shown,raw){
   me(shown);const q=nrm(raw);let m;
   if(!q){return}
@@ -1968,5 +2128,6 @@ let kb='';document.addEventListener('keydown',e=>{if(/INPUT|TEXTAREA/.test(docum
 
 }
 </script>
+<div id="fieldcard" class="fc" aria-hidden="true"></div>
 </body>
 </html>
