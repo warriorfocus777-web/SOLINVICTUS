@@ -690,6 +690,10 @@ dialog.zoomin .lb{animation:zin .38s cubic-bezier(.2,.7,.1,1);transform-origin:v
 .lib-stats:focus-visible{outline:2px solid #1f69b3;outline-offset:3px}
 @media(max-width:760px){.lib-stats{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;gap:8px}.lib-stats li{flex:0 0 72%;scroll-snap-align:start}}
 @media(max-width:760px){.lib-dlg .phs{grid-template-columns:repeat(2,1fr)}.lib-dlg h2{font-size:22px}}
+
+/* v17 */
+.detail .golib{display:inline-block;margin:0 0 6px;padding:0;border:0;background:none;font:inherit;cursor:pointer;text-align:left}
+@media(max-width:760px){.totop{display:none!important}}
 </style>
 </head>
 <body>
@@ -788,7 +792,7 @@ dialog.zoomin .lb{animation:zin .38s cubic-bezier(.2,.7,.1,1);transform-origin:v
 </div></section>
 
 <section class="band sunk" id="simex" data-view="simex" aria-labelledby="sx-h"><div class="wrap">
-  <div class="sechead"><div><p class="eyebrow">SIMEX replay</p><h2 id="sx-h">Five steps through the simulated deployment</h2></div><p class="muted small" style="margin:0">From the briefing on 22 November to the last debrief: what happened, what the handbook says about it and one question to ask yourself. Use the arrow keys to step through.</p></div>
+  <div class="sechead"><div><p class="eyebrow">SIMEX replay</p><h2 id="sx-h">Five steps through the simulated deployment</h2></div><p class="muted small" style="margin:0">From the briefing on 22 November to the last debrief: what happened, what the handbook says about it and one question to ask yourself. Use the arrow keys to step through. <a href="https://drive.google.com/file/d/1A3DpJuxMiFzgHzPdktsU8IJcHxkwVKhe/view" target="_blank" rel="noopener">Watch the Epeigonia scenario video<span class="sr"> (opens Google Drive in a new tab)</span></a> (Google Drive, course access needed).</p></div>
   <div class="rail" role="tablist" aria-label="SIMEX steps" id="rail"></div>
   <div class="sprog" aria-hidden="true"><i id="railBar"></i></div>
   <div class="step" id="step" role="tabpanel" aria-live="polite"></div>
@@ -811,7 +815,7 @@ dialog.zoomin .lb{animation:zin .38s cubic-bezier(.2,.7,.1,1);transform-origin:v
 
 <section class="band" id="practise" data-view="practise" aria-labelledby="pr-h"><div class="wrap">
   <div class="sechead"><div><p class="eyebrow">Practise</p><h2 id="pr-h">Turn the SIMEX into habits</h2></div>
-    <div class="pr-tools"><span class="pr-prog" id="habN" aria-live="polite"></span><button type="button" class="b2 o" id="fcBtn">Print the field card</button></div></div>
+    <div class="pr-tools"><span class="pr-prog" id="habN" aria-live="polite"></span><a class="b2" href="files/undac-field-card-2026.pdf" download>Field card (PDF)</a><button type="button" class="b2 o" id="fcBtn">Print it</button></div></div>
   <p class="lede">The four teams coordinated well and got faster, but replies often missed what was asked and open requests were not closed. Eleven habits, seven drills from the exercise and the rules for writing a useful reply. Tick a habit once you would do it without thinking.</p>
   <div class="sxl" id="sxl">
     <h3 class="sxl-sub">Eleven habits from the SIMEX</h3>
@@ -1123,7 +1127,7 @@ function cal(w){
 }
 function detail(i){const p=PROG[i];const box=$('#detail');box.className='detail c-'+p.ty;
   const link=REF.find(r=>r[0].test(p.name));
-  box.innerHTML=`<div><span class="sess">${TYN[p.ty]}</span><h3>${esc(label(p))}</h3><p class="meta">${wd(p.d)} ${p.d} November 2026 · ${p.s}–${p.e} · Day ${p.d-14} · Week ${p.d<22?1:2}</p>${link?`<a class="go" href="${link[1]}">${link[2]}</a>`:''}${PH.some(x=>x.d==p.d)?`<br><a class="go" href="#day-${p.d}">Open the album for ${p.d} November</a>`:''}</div>
+  box.innerHTML=`<div><span class="sess">${TYN[p.ty]}</span><h3>${esc(label(p))}</h3><p class="meta">${wd(p.d)} ${p.d} November 2026 · ${p.s}–${p.e} · Day ${p.d-14} · Week ${p.d<22?1:2}</p>${(()=>{const L=window.__libFor&&__libFor(p.name);return L?`<button type="button" class="go golib" data-libn="${L.id}">Session notes: ${esc(L.t)}</button><br>`:''})()}${link?`<a class="go" href="${link[1]}">${link[2]}</a>`:''}${PH.some(x=>x.d==p.d)?`<br><a class="go" href="#day-${p.d}">Open the album for ${p.d} November</a>`:''}</div>
    <div>${p.photos.length?`<p class="small muted" style="margin:0 0 6px">${p.photos.length} ${p.photos.length>1?'photos':'photo'} from this session</p><div class="thumbs">${p.photos.map(x=>`<button data-n="${x.i}" aria-label="Open: ${esc(x.cap)}"><img src="${x.t=='vid'?x.poster:x.src}" alt="${esc(x.alt)}" loading="lazy"></button>`).join('')}</div>`:'<p class="small muted">No photos from this session in the course folder.</p>'}</div>`}
 const REF=[[/OSOCC/i,'#osocc','Refresh: inside the OSOCC'],[/civil–military|Environmental|USAR|EMT/i,'#osocc','Refresh: where this sits in the OSOCC operations function'],[/partners marketplace/i,'#partners','See the UNDAC operational partners'],[/Handbook|building blocks|Plan of action|preparedness|contract|readiness/i,'#refresh','Refresh: knowledge check and key concepts'],[/media/i,'#osocc','Refresh: media sits in the OSOCC situation function']];
 const showCal=tabs($('#calTabs'));
@@ -1308,10 +1312,10 @@ Q.push(
 const ROUND=10;let QR=[],qtag=null;
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 function newRound(tag,first){qtag=tag||null;const pool=tag?Q.filter(x=>x.t===tag):Q;QR=tag?pool.slice():shuf(pool.filter(x=>x!==first)).slice(0,first?ROUND-1:ROUND);if(first)QR.unshift(first);qi=0;score=0}
-let qi=0,score=0,answered=false;newRound();
+let qi=0,score=0,answered=false;newRound();window.__newRound=()=>{newRound();quiz()};
 function quiz(){
   const el=$('#quiz');
-  if(qi>=QR.length){const b=qtag?store.get('ind26-best',0):Math.max(score,store.get('ind26-best',0));if(!qtag)store.set('ind26-best',b);
+  if(qi>=QR.length){const b=qtag?store.get('ind26-best',0):Math.max(score,store.get('ind26-best',0));if(!qtag){store.set('ind26-best',b);store.set('ind26-lastround',Date.now())}
     el.innerHTML=`<p class="eyebrow">Your result</p><p class="score">${score} / ${QR.length}</p><p>${score>=QR.length*.8?'Strong recall. Keep the handbook close for the details.':score>=QR.length*.5?(qtag?'A solid base. The session card has the key points.':'A solid base. The key concepts tab covers the questions you missed.'):(qtag?'Worth a second look at the session card and its slides.':'Worth a second look: the key concepts tab and the handbook sections cited cover each answer.')}</p><p class="small muted">${qtag?'Session round: '+esc((LIB.find(l=>l.id===qtag)||{}).t||'')+'. Your best on the general check: '+b+' / '+ROUND:'Best in this browser: '+b+' / '+ROUND+'. Each round draws '+ROUND+' questions from a bank of '+Q.length+'.'}</p><div class="qnav"><button class="b2" id="again">${qtag?'Try this session again':'New round'}</button>${qtag?'<button class="b2 o" id="newr">General round</button>':''}<a class="b2 o" href="https://reliefweb.int/report/world/undac-handbook-8th-edition">Open the UNDAC Handbook</a></div>`;
     $('#again').onclick=()=>{newRound(qtag);quiz()};const nr=$('#newr');if(nr)nr.onclick=()=>{newRound();quiz()};return}
   const x=QR[qi];answered=false;
@@ -1432,13 +1436,15 @@ const go=(sel,el)=>{const t=el||document.querySelector(sel);if(t)t.scrollIntoVie
 function lbExtras(it){
   const grp=it.d?flat.filter(x=>x.d===it.d):flat.filter(x=>!x.d);
   const box=$('#lbX2');
-  box.innerHTML=`<div class="acts">${it.sess?`<button type="button" data-sess="${it.sess.i}">Open this session in the programme</button>`:''}<button type="button" id="lbCopy">Copy link to this ${it.t=='vid'?'clip':'photo'}</button></div>
+  box.innerHTML=`<div class="acts">${it.sess?`<button type="button" data-sess="${it.sess.i}">Open this session in the programme</button>`:''}${(()=>{const L=it.sess&&window.__libFor&&__libFor(it.sess.name);return L?`<button type="button" data-libn="${L.id}">Session notes</button>`:''})()}<button type="button" id="lbCopy">Copy link to this ${it.t=='vid'?'clip':'photo'}</button></div>
    <div class="strip" role="list" aria-label="${it.d?'More from '+wd(it.d)+' '+it.d+' November':'More undated items'}">${grp.map(x=>`<button role="listitem" data-n="${x.i}" aria-label="${esc(x.cap)}" ${x===it?'aria-current="true"':''}><img src="${x.t=='vid'?x.poster:x.src}" alt="" loading="lazy"></button>`).join('')}</div>`;
   const cur=box.querySelector('[aria-current=true]');cur&&cur.scrollIntoView({block:'nearest',inline:'center'});
   $('#lbCopy').onclick=async e=>{const b=e.currentTarget;const u=location.href.split('#')[0]+'#photo-'+keyOf(it);try{await navigator.clipboard.writeText(u);b.textContent='Link copied'}catch(err){b.textContent='Copy the address bar'}};
   setHash('photo-'+keyOf(it));
 }
-$('#lbX2').addEventListener('click',e=>{const s=e.target.closest('[data-sess]');if(s){lb.close();openSession(+s.dataset.sess);e.stopPropagation()}});
+$('#lbX2').addEventListener('click',e=>{const s=e.target.closest('[data-sess]');if(s){lb.close();openSession(+s.dataset.sess);e.stopPropagation()}
+  const n=e.target.closest('[data-libn]');if(n){lb.close();window.__openLib&&__openLib(n.dataset.libn,true);e.stopPropagation()}});
+document.addEventListener('click',e=>{const n=e.target.closest('.golib[data-libn]');if(n&&window.__openLib)__openLib(n.dataset.libn,true)});
 lb.addEventListener('close',()=>{if(/^#photo-/.test(location.hash))setHash('')});
 /* the lightbox's own delegated click handler opens [data-n] only outside the dialog: handle the strip here */
 $('#lbX2').addEventListener('click',e=>{const b=e.target.closest('.strip [data-n]');if(b)open(+b.dataset.n)});
@@ -1477,6 +1483,7 @@ const phOf=id=>LPM[id]||'before',phN=id=>LPH.findIndex(p=>p[0]===phOf(id))+1,phL
 let lfilt='all';
 const libSeen=()=>new Set(store.get('ind26-lib',[]));
 window.__libProg=()=>[libSeen().size,LIB.length];
+window.__libFor=name=>LIB.find(x=>x.pn&&(name===x.pn||name===x.pn+' (continued)'));
 const libPhotos=x=>{const own=x.pn?PROG.filter(p=>p.name===x.pn||p.name===x.pn+' (continued)').flatMap(p=>p.photos||[]):[];const day=x.d&&x.pn!==null?PH.filter(p=>p.d===x.d&&!own.includes(p)):[];return {own,day,all:[...own,...day]}};
 const libDate=x=>x.dl||(x.pn===null?'Reference':`${wd(x.d)} ${x.d} Nov`);
 function libCard(x,seen){const qn=Q.filter(q=>q.t===x.id).length;
@@ -1994,14 +2001,17 @@ chips.addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(b){as
 log.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const f=ACT[+b.dataset.a];if(f)f(b)});
 const openView=v=>{__show(v,{focus:true});if(innerWidth<760)close()};
 let greeted=false;
+const roundDue=()=>{const t=store.get('ind26-lastround',0),seen=(store.get('ind26-lib',[])||[]).length;return t?Date.now()-t>6*864e5:seen>=3};
 function greet(){if(greeted)return;greeted=true;
+  if(roundDue())setTimeout(()=>say(store.get('ind26-lastround',0)?`It has been a week since your last round. Ten quick questions keep it fresh.`:`You have read a few session notes. Ten quick questions will lock them in.`,[act('Start a round',()=>{$('#tb-quiz').click();window.__newRound&&__newRound();go('#refresh');if(innerWidth<760)close()})],400),1300);
   say(`Hi, I'm <b>Super José</b>. Cape on, passport ready. I can take you to any day, session or photo, explain an acronym, or quiz you on the handbook.`,[],300);
   say(`Try a question below, or type something like <b>“Tuesday 24”</b>, <b>“OSOCC”</b> or <b>“photos of the RDC”</b>.`,[],900)}
 function openJ(){jp.hidden=false;jl.setAttribute('aria-expanded','true');J.classList.add('jseen');hint.hidden=true;try{sessionStorage.setItem('jose-seen','1')}catch(e){}greet();setTimeout(()=>inp.focus({preventScroll:true}),60)}
 jl.onclick=()=>jp.hidden?openJ():close();$('#jx').onclick=close;
 jp.addEventListener('keydown',e=>{if(e.key==='Escape'){e.stopPropagation();close()}});
 hint.querySelector('.jhx').onclick=()=>{hint.hidden=true;try{sessionStorage.setItem('jose-seen','1')}catch(e){}};
-try{if(!sessionStorage.getItem('jose-seen'))setTimeout(()=>{if(jp.hidden&&!document.querySelector('dialog[open]')&&!document.querySelector('.jsky:not([hidden])')){hint.hidden=false;setTimeout(()=>hint.hidden=true,9000)}},7000)}catch(e){}
+try{if(roundDue())$('#jhintT').textContent='Time for this week\u2019s ten-question round? Ask me.';}catch(e){}
+try{if(!sessionStorage.getItem('jose-seen')||roundDue())setTimeout(()=>{if(jp.hidden&&!document.querySelector('dialog[open]')&&!document.querySelector('.jsky:not([hidden])')){hint.hidden=false;setTimeout(()=>hint.hidden=true,9000)}},7000)}catch(e){}
 $('#jin').addEventListener('submit',e=>{e.preventDefault();const t=inp.value.trim();if(!t)return;inp.value='';ask(t,t)});
 
 // ---------- understanding ----------
