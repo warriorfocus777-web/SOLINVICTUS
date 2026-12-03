@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-03",
+  "candidates": [
+    {
+      "title": "Haiti launches new operation into gang-controlled territory",
+      "originator": "AFP (wire); PM Alix Didier Fils-Aimé statement (X, Facebook); PNH press release",
+      "publisher": "Jamaica Observer (carrying AFP copy)",
+      "date": "02.12.2026",
+      "url": "https://www.jamaicaobserver.com/2026/12/02/haiti-launches-new-operation-gang-controlled-territory/",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre7", "cadre509"],
+      "cell_hint": ["foreign_force_role", "command"],
+      "why_new": "AFP wire report (02.12.2026) on a new joint operation to retake Carrefour, a Port-au-Prince-area coastal municipality/highway chokepoint reportedly gang-controlled for ~3 years with no mayor or police presence; Haitian police and army are joined by Salvadoran soldiers (part of the 2,500 El Salvador sent at end of October, explicitly described as separate from the UN-backed GSF); PM Fils-Aimé says 'the battle has entered a new phase'; gangs set fire to an unoccupied police station in response; no casualty figures given. Not in known-URL set — distinct from the already-staged Dec 1 Maranatha/Grand Ravine raid story (different location, different force mix)."
+    },
+    {
+      "title": "Haitian and Salvadoran forces launch Carrefour operation",
+      "originator": "France 24 International (cited source, not independently fetched); Linxi News automated editorial rewrite",
+      "publisher": "Linxi News",
+      "date": "03.12.2026",
+      "url": "https://news.linxi.com.au/news/haitian-and-salvadoran-forces-move-against-gangs-in-carrefour",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre7", "cadre509"],
+      "cell_hint": ["foreign_force_role", null],
+      "why_new": "Distinct URL (not in known-URL set) carrying the same Carrefour operation story as the AFP/Jamaica Observer item above, citing a France 24 original (not separately fetched). Page itself discloses the byline is a 'virtual editorial persona' and the article an automated rewrite, and is marked 'Draft' — a derivative of the same underlying report, not independent corroboration. Staged only because it is a second distinct candidate URL on the dedup list; no new facts beyond the AFP version."
+    },
+    {
+      "title": "Haiti extends candidate registration deadline ahead of 2027 elections",
+      "originator": "Haiti's Provisional Electoral Council (CEP); CEP President Peterson Pierre-Louis",
+      "publisher": "Caribbean National Weekly",
+      "date": "02.12.2026",
+      "url": "https://www.caribbeannationalweekly.com/posts/haiti-extends-candidate-registration-deadline-ahead-of-2027-elections",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["election", null],
+      "why_new": "Not in known-URL set. Reports a CEP revised electoral calendar (released on/around 01.12.2026): presidential/legislative candidate document deadline extended from Nov 30 to Dec 10; local-candidate online registration/document deadline extended to Dec 30; preliminary presidential/legislative candidate list now expected Dec 26, followed by a challenge period. Reaffirms the first-round vote is now set for July 18, 2027 (postponed from the originally announced Dec 13, 2026 date) — concrete, dated movement on the electoral calendar relevant to cadre7/cadre509 election-condition tracking. CEP cites unnamed parties'/organizations' difficulty obtaining required paperwork as the reason for the extension."
+    },
+    {
+      "title": "'What Comes Next Won't Be Pretty.' Nayib Bukele Has a Message for Haitian Gang 'Cowards'",
+      "originator": "Nayib Bukele (X/Twitter post, 29.11.2026, in Haitian Creole per article's translation)",
+      "publisher": "Townhall (single-author opinion/commentary piece by Amy Curtis)",
+      "date": "01.12.2026",
+      "url": "https://townhall.com/news/amy-curtis/2026/12/01/bukele-haiti-gangs-n2687210",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["command", "casualty"],
+      "why_new": "Not in known-URL set. Reports a new Bukele ultimatum (X post dated 29.11.2026, distinct from his earlier-known Oct/Nov statements) demanding Haitian gangs disarm and 'hand over our technicians alive' — referring to four Salvadoran GSF-adjacent personnel reported missing/held since an 18 Oct ambush — with a threat ('what comes next won't be pretty') if they don't. Article also repeats an unconfirmed gang-side claim that the four hostages are dead, and an unconfirmed claim that Bukele 'called in an airstrike' based on coordinates crowdsourced on X. Flagging for cadre7/cadre509 command-clarity and casualty tracking, but sourcing is weak: this is a single-author opinion piece built entirely on social-media posts, with no official Salvadoran/Haitian government, GSF, or wire-service statement cited for either the ultimatum's authenticity, the hostages' status, or the alleged airstrike — needs independent verification before any promotion to a desk."
+    }
+  ]
+}
