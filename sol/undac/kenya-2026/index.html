@@ -694,6 +694,17 @@ dialog.zoomin .lb{animation:zin .38s cubic-bezier(.2,.7,.1,1);transform-origin:v
 /* v17 */
 .detail .golib{display:inline-block;margin:0 0 6px;padding:0;border:0;background:none;font:inherit;cursor:pointer;text-align:left}
 @media(max-width:760px){.totop{display:none!important}}
+
+/* v18 SIMEX videos */
+.sxvid{margin:0 0 12px}
+figure.sxvid video{display:block;width:100%;aspect-ratio:16/9;background:#111;border-radius:3px}
+figure.sxvid figcaption{font-size:.86rem;line-height:1.45;margin-top:6px;color:var(--muted,#555)}
+figure.sxvid figcaption b{color:var(--ink,#111)}
+a.sxlink{display:flex;gap:12px;align-items:center;padding:12px 14px;border:1px solid rgba(0,0,0,.14);border-radius:3px;text-decoration:none;color:inherit;background:#fff}
+a.sxlink:hover,a.sxlink:focus-visible{border-color:#1f69b3}
+a.sxlink .pl{position:static;flex:0 0 auto;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#1f69b3;color:#fff}
+a.sxlink b{display:block}
+a.sxlink small{display:block;color:var(--muted,#555);font-size:.84rem}
 </style>
 </head>
 <body>
@@ -792,7 +803,7 @@ dialog.zoomin .lb{animation:zin .38s cubic-bezier(.2,.7,.1,1);transform-origin:v
 </div></section>
 
 <section class="band sunk" id="simex" data-view="simex" aria-labelledby="sx-h"><div class="wrap">
-  <div class="sechead"><div><p class="eyebrow">SIMEX replay</p><h2 id="sx-h">Five steps through the simulated deployment</h2></div><p class="muted small" style="margin:0">From the briefing on 22 November to the last debrief: what happened, what the handbook says about it and one question to ask yourself. Use the arrow keys to step through. <a href="https://drive.google.com/file/d/1A3DpJuxMiFzgHzPdktsU8IJcHxkwVKhe/view" target="_blank" rel="noopener">Watch the Epeigonia scenario video<span class="sr"> (opens Google Drive in a new tab)</span></a> (Google Drive, course access needed).</p></div>
+  <div class="sechead"><div><p class="eyebrow">SIMEX replay</p><h2 id="sx-h">Five steps through the simulated deployment</h2></div><p class="muted small" style="margin:0">From the briefing on 22 November to the last debrief: what happened, what the handbook says about it and one question to ask yourself. Use the arrow keys to step through.</p></div>
   <div class="rail" role="tablist" aria-label="SIMEX steps" id="rail"></div>
   <div class="sprog" aria-hidden="true"><i id="railBar"></i></div>
   <div class="step" id="step" role="tabpanel" aria-live="polite"></div>
@@ -1184,7 +1195,7 @@ lb.addEventListener('touchend',e=>{if(tx==null)return;const dx=e.changedTouches[
 
 /* ---------- SIMEX replay ---------- */
 const ST=[
- {k:'Step 1',t:'Briefing',w:'22 November, 20:00',when:'Sunday 22 November · 20:00–21:00',
+ {k:'Step 1',vid:{kind:'link',href:'https://drive.google.com/file/d/1Henc0TvSXn1kQVbAS9GmS1okpZhwSDDM/view',t:'The Epeigonia scenario video',d:'The subtitled scenario briefing for Cyclone Asha. Google Drive, course access needed.'},t:'Briefing',w:'22 November, 20:00',when:'Sunday 22 November · 20:00–21:00',
   did:'The SIMEX opened with a briefing and a session on personal preparedness. Personal preparedness came back the next morning in the thematic sessions on mission readiness and wellbeing.',
   hb:'UNDAC members are expected to deploy anywhere in the world within 12 to 48 hours of a request. The handbook ends with a personal preparedness checklist to work through before that call comes.',cite:'UNDAC Handbook, 8th ed., C.1 and J.6',
   ask:'If the alert came tonight, what would you still need to sort out before you could leave?',ph:['k-094412'],go:['#refresh','Refresh: knowledge check']},
@@ -1200,13 +1211,14 @@ const ST=[
   did:'The OSOCC ran through to the evening: briefings at the boards, interviews with role-played community members, reporting, and a media interview at the situation board.',
   hb:'In the immediate lifesaving phase the workload may need a 24/7 commitment, so at least two shifts should cover the 24 hours. Until an OCHA Public Information Officer arrives, the OSOCC Manager usually holds media responsibilities.',cite:'UNDAC Handbook, 8th ed., D.2.2 (staffing; media cell)',
   ask:'How did your shift hand over to the next one, and what was lost?',ph:['d-202624-143040','h-6638','h-6640','h-6641','h-6648','h-6651','h-6653','h-6655','h-6661','h-6668'],go:['#refresh','Refresh: key concepts']},
- {k:'Step 5',t:'Debriefs',w:'26–27 November',when:'Thursday 26 and Friday 27 November',
+ {k:'Step 5',vid:{kind:'play',src:'media/endex.mp4',poster:'img/endex-poster.webp',href:'https://drive.google.com/file/d/1sHXw4tcUCSXlSNoMrNsC41jCvUeGmCZS/view',t:'ENDEX: the end of the exercise',d:'10-second illustrated clip that closed the SIMEX. Epeigonia is a fictional country.'},t:'Debriefs',w:'26–27 November',when:'Thursday 26 and Friday 27 November',
   did:'Teams walked back through the response together in the operations room, then in three more debriefs, a session on leadership styles and final mentor feedback.',
   hb:'A mission report is completed at the end of each mission. It focuses on what the team did, best practices, suggested improvements to contingency plans and updates to the UNDAC methodology, and it is part of the exit and handover strategy.',cite:'UNDAC Handbook, 8th ed., C.3.2',
   ask:'Write down one thing you would do differently on a real mission.',ph:['d-202626-083619','h-6671','d-202626-084505','d-202626-122538'],go:['#refresh','Refresh: test yourself']}];
 let si=0;
 const byKey=k=>flat.find(x=>x.src&&(x.src.includes('/'+k+'-')||x.src.endsWith('/'+k+'.mp4')));
 function railDraw(){
+  document.querySelectorAll('#step video').forEach(v=>v.pause());
   $('#rail').innerHTML=ST.map((x,i)=>`<button role="tab" id="st-${i}" aria-controls="step" aria-selected="${i==si}" tabindex="${i==si?0:-1}" class="${i<si?'done':''}"><b>${x.k}</b><span>${x.t}</span><small>${x.w}</small></button>`).join('');
   const x=ST[si],items=x.ph.map(byKey).filter(Boolean);
   $('#step').setAttribute('aria-labelledby','st-'+si);
@@ -1215,7 +1227,7 @@ function railDraw(){
    <div class="hb"><b>In the handbook</b><p>${x.hb}</p><cite>${x.cite}</cite></div>
    <div class="ask"><b>Ask yourself</b><p>${x.ask}</p></div>
    <a class="go" href="${x.go[0]}">${x.go[1]}</a></div>
-   <div><div class="reel2">${items.length?items.map(it=>`<button data-n="${it.i}" aria-label="Open: ${esc(it.cap)}"><img src="${it.t=='vid'?it.poster:it.src}" alt="${esc(it.alt)}" loading="lazy">${it.t=='vid'?`<span class="pl">${PLAY}${it.dur}</span>`:''}</button>`).join(''):'<div class="none">No photos from this step in the course folder.</div>'}</div>
+   <div>${x.vid?(x.vid.kind=='play'?`<figure class="sxvid"><video controls preload="none" playsinline poster="${x.vid.poster}" aria-label="${esc(x.vid.t)}"><source src="${x.vid.src}" type="video/mp4"></video><figcaption><b>${x.vid.t}</b> ${x.vid.d} <a href="${x.vid.href}" target="_blank" rel="noopener">Open on Google Drive<span class="sr"> (new tab)</span></a></figcaption></figure>`:`<a class="sxvid sxlink" href="${x.vid.href}" target="_blank" rel="noopener"><span class="pl" aria-hidden="true">${PLAY}</span><span><b>${x.vid.t}</b><small>${x.vid.d}</small></span><span class="sr"> (opens Google Drive in a new tab)</span></a>`):''}<div class="reel2">${items.length?items.map(it=>`<button data-n="${it.i}" aria-label="Open: ${esc(it.cap)}"><img src="${it.t=='vid'?it.poster:it.src}" alt="${esc(it.alt)}" loading="lazy">${it.t=='vid'?`<span class="pl">${PLAY}${it.dur}</span>`:''}</button>`).join(''):'<div class="none">No photos from this step in the course folder.</div>'}</div>
    <p class="small muted" style="margin:10px 0 0">${items.length} ${items.length==1?'photo':'photos and clips'} from this step · select one to enlarge</p></div>`;
   $('#railBar').style.width=((si+1)/ST.length*100)+'%';
   $('#sPos').textContent=`${si+1} / ${ST.length}`;$('#sPrev').disabled=si==0;$('#sNext').disabled=si==ST.length-1;
