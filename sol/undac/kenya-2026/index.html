@@ -2143,5 +2143,14 @@ let kb='';document.addEventListener('keydown',e=>{if(/INPUT|TEXTAREA/.test(docum
 }
 </script>
 <div id="fieldcard" class="fc" aria-hidden="true"></div>
+<script>
+/* field card PDF: inside the claude.ai viewer, save through the downloads capability; elsewhere the plain link works */
+(function(){const a=document.querySelector('a[href="files/undac-field-card-2026.pdf"]');if(!a||!window.claude||!claude.use)return;
+  let dl=null,blob=null;
+  claude.use('downloads').then(d=>{dl=d;if(!d)return;fetch(a.getAttribute('href')).then(r=>r.ok?r.blob():null).then(b=>blob=b).catch(()=>{})});
+  a.addEventListener('click',async e=>{if(!dl||!blob)return;e.preventDefault();const t=a.textContent;
+    try{await dl.save({filename:'undac-field-card-2026.pdf',data:blob})}catch(err){if(err&&err.code!=='declined'){a.textContent='Use Print it instead';setTimeout(()=>a.textContent=t,4000)}}});
+})();
+</script>
 </body>
 </html>
