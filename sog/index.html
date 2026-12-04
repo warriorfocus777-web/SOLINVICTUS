@@ -1995,5 +1995,103 @@ q.addEventListener('input',f);
 @media(max-width:600px){.ledger .lgr li{grid-template-columns:1.6em minmax(0,1fr)}.ledger .as{grid-column:2;justify-self:start}}
 </style>
 
+<style>
+/* ——— component harmony: one system for every control ———
+   Three sizes: L 48px (primary actions), M 40px (filters, secondary, search), S 26px (labels, badges).
+   Icon buttons: 40px circles (48px for the viewer's arrows).
+   One label face: Archivo 600, 11px, .18em tracking, uppercase. One border, one hover, one focus ring. */
+:root{
+ --c-h-l:48px;--c-h-m:40px;--c-h-s:26px;--c-icon:40px;
+ --c-bd:#3a3a3a;--c-bd-h:#9a9a9a;--c-bg:transparent;--c-bg-h:#0d0d0d;
+ --c-ink:var(--ink);--c-dim:var(--sil);
+ --c-font:600 11px/1 Archivo,"Helvetica Neue",Arial,sans-serif;--c-track:.18em;
+ --c-r:999px;--c-card:12px;--c-ease:.2s cubic-bezier(.2,.7,.2,1)
+}
+/* shared base for every text control */
+.pill,.chips button,.adims button,.readin a,.vw-ctl button,.cd-f .pill,.gl .set,nav .pill{
+ display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:var(--c-r);border:1px solid var(--c-bd);
+ background:var(--c-bg);color:var(--c-dim);font:var(--c-font);letter-spacing:var(--c-track);text-transform:uppercase;text-decoration:none;
+ white-space:nowrap;cursor:pointer;transition:border-color var(--c-ease),background var(--c-ease),color var(--c-ease),transform var(--c-ease)}
+.pill:hover,.chips button:hover,.adims button:hover,.readin a:hover,.vw-ctl button:hover,.cd-f .pill:hover,.gl .set:hover,nav .pill:hover{border-color:var(--c-bd-h);background:var(--c-bg-h);color:var(--c-ink)}
+/* L: primary actions */
+.pill{min-height:var(--c-h-l);padding:0 24px;color:var(--c-ink)}
+.pill.g,.vw-ctl button.g,.cd-f .pill.g{background:var(--gold);border-color:var(--gold);color:#000}
+.pill.g:hover,.vw-ctl button.g:hover,.cd-f .pill.g:hover{background:#f2c84b;border-color:#f2c84b;color:#000}
+/* M: secondary, filters, search, in-card actions */
+nav .pill,.chips button,.adims button,.readin a,.vw-ctl button,.cd-f .pill,.gl .set{min-height:var(--c-h-m);padding:0 16px}
+.vw-ctl button,.cd-f .pill{color:var(--c-ink)}
+.gl .set{background:rgba(0,0,0,.82);backdrop-filter:blur(6px)}
+.srch2 input{min-height:var(--c-h-m);border-radius:var(--c-r);border:1px solid var(--c-bd);background:#050505;font:400 14.5px/1 Inter,sans-serif;transition:border-color var(--c-ease)}
+.srch2 input:hover{border-color:var(--c-bd-h)}
+.srch2 input:focus{border-color:var(--gold);outline:none;box-shadow:0 0 0 3px rgba(227,181,47,.18)}
+/* toggles: one pressed state everywhere */
+.chips button[aria-pressed="true"],.adims button[aria-pressed="true"],.vw-ctl button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#000}
+.chips button span{color:var(--mid);margin-left:2px;font-variant-numeric:tabular-nums}
+.chips button[aria-pressed="true"] span{color:#555}
+.adims button{border-style:solid;font:var(--c-font);letter-spacing:var(--c-track);text-transform:uppercase}
+.adims button b{font:italic 500 13px/1 Archivo,sans-serif;letter-spacing:0;color:var(--gold);margin-right:2px}
+.adims button[aria-pressed="true"] b{color:#7a5a00}
+/* icon buttons: one circle */
+.cd-x,.cd-f .nv,.vw-x,.vw-nav{display:inline-grid;place-items:center;width:var(--c-icon);height:var(--c-icon);padding:0;border-radius:50%;border:1px solid var(--c-bd);
+ background:rgba(0,0,0,.6);color:var(--c-ink);font:400 18px/1 Inter,sans-serif;cursor:pointer;transition:border-color var(--c-ease),background var(--c-ease)}
+.cd-x:hover,.cd-f .nv:hover,.vw-x:hover,.vw-nav:hover{border-color:var(--c-bd-h);background:var(--c-bg-h)}
+.vw-nav{width:48px;height:48px;margin-top:-24px}
+@media(max-width:900px){.vw-nav{width:var(--c-icon);height:var(--c-icon);margin-top:calc(var(--c-icon)/-2)}}
+/* S: non-interactive labels and badges share one shape */
+.tag,.chip,.regtag,.ng,.as,.facts .chip{display:inline-flex;align-items:center;min-height:var(--c-h-s);padding:0 10px;border-radius:var(--c-r);
+ font:600 10.5px/1 Archivo,"Helvetica Neue",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;vertical-align:middle}
+.tag{min-height:22px;padding:0 9px;margin-right:10px;vertical-align:1px}
+.ng{min-height:22px;padding:0 8px;font-size:10px}
+.chip{color:var(--sil);border:1px solid #4a4a4a}
+.regtag{margin:0 0 14px}
+.as.s-c{border:3px double var(--ink);padding:0 8px}
+@media(min-width:1360px){.sn .ng{min-height:18px;font-size:9.5px;padding:0 6px}}
+/* coin-led controls align to the same rhythm */
+.cbtn{min-height:calc(var(--c-h-l) + 26px);border-color:var(--c-bd);transition:border-color var(--c-ease),background var(--c-ease)}
+.cbtn:hover{border-color:var(--gold)}
+.cbtn small{font:var(--c-font);letter-spacing:var(--c-track)}
+.pc{height:var(--c-h-l);border-color:var(--c-bd);font:var(--c-font);letter-spacing:var(--c-track);padding-left:16px}
+.pc i{width:var(--c-h-l);height:var(--c-h-l)}
+.pc:hover{border-color:var(--gold)}
+.sbtn{height:var(--c-h-l);font:var(--c-font);letter-spacing:var(--c-track);padding:0 26px 0 74px}
+.sbtn img{width:80px;height:80px;margin-top:-40px;left:-22px}
+.tlink{font:var(--c-font);letter-spacing:var(--c-track);padding:14px 0 12px}
+/* cards share one radius and one border */
+.pn a,.judg,.caut,.reg div,.rzp .ex,#cc,.collab{border-radius:var(--c-card)}
+.cd-c{border-radius:0 var(--c-card) var(--c-card) 0}
+.cd-v span{border-radius:10px;min-width:0;overflow:hidden}
+.cd-v span{font-size:9.5px;letter-spacing:.12em}
+.pn a,.reg div,.collab{border-color:var(--line2)}
+.pn a:hover{border-color:var(--c-bd-h)}
+/* one focus ring for everything interactive */
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.pill:focus-visible,.chips button:focus-visible,.adims button:focus-visible,.cbtn:focus-visible,.sbtn:focus-visible,.pc:focus-visible{outline-offset:4px}
+/* press feedback */
+.pill:active,.chips button:active,.adims button:active,.readin a:active,.vw-ctl button:active,.cd-f .pill:active,.cd-x:active,.cd-f .nv:active,.vw-x:active,.vw-nav:active{transform:scale(.97)}
+/* phones: 44px minimum touch targets, labels stay legible */
+@media(max-width:600px){
+ :root{--c-h-l:48px;--c-h-m:44px;--c-icon:44px}
+ .gl .set{min-height:36px}
+ .sbtn{height:48px;padding:0 20px 0 64px;letter-spacing:.14em}.sbtn img{width:70px;height:70px;margin-top:-35px;left:-18px}
+}
+@media(prefers-reduced-motion:reduce){.pill:active,.chips button:active,.adims button:active,.readin a:active,.vw-ctl button:active,.cd-f .pill:active,.cd-x:active,.cd-f .nv:active,.vw-x:active,.vw-nav:active{transform:none}}
+
+/* ledger status chip sits on the claim's first line */
+.ledger .lgr .as{grid-area:auto;grid-column:3;grid-row:1;align-self:start;margin-top:0}
+@media(max-width:600px){.ledger .lgr .as{grid-column:2;grid-row:auto}}
+/* phones: filters become one swipeable row instead of a wall of pills */
+@media(max-width:600px){
+ nav .pill{display:none}
+ .chips,.adims{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;
+  margin-left:calc(-1*max(5vw,16px));margin-right:calc(-1*max(5vw,16px));padding:2px max(5vw,16px) 6px;
+  -webkit-mask:linear-gradient(90deg,#000 calc(100% - 36px),transparent);mask:linear-gradient(90deg,#000 calc(100% - 36px),transparent)}
+ .chips::-webkit-scrollbar,.adims::-webkit-scrollbar{display:none}
+ .chips button,.adims button{flex:none;scroll-snap-align:start}
+ .adims>span,.adims>small,.adims>b:first-child{flex:none}
+ .srch2{margin-left:0;width:100%}
+ .cd-v{gap:6px}.cd-v span{padding:8px}
+}
+</style>
+
 </body>
 </html>
