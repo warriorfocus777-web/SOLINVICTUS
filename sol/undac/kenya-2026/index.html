@@ -716,6 +716,25 @@ a.sxlink small{display:block;color:var(--muted,#555);font-size:.84rem}
 .pst-pp .i-play{display:none}.pst-pp[aria-pressed="true"] .i-play{display:block}.pst-pp[aria-pressed="true"] .i-pause{display:none}
 .btns2{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 6px}
 @media(max-width:700px){.pst{grid-template-columns:1fr}.pst-frame{width:min(260px,72vw);margin:0 auto}}
+
+/* v20 sources and freshness */
+.fr-sum{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 12px}
+.fr-sum div{border:1px solid var(--line);border-radius:4px;padding:10px 14px;min-width:120px;background:var(--bg)}
+.fr-sum b{display:block;font-size:22px;color:var(--head)}
+.fr-sum span{font-size:13px;color:var(--muted)}
+.fr-filt{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.fr-filt button{min-height:40px;padding:0 14px;border-radius:3px;border:1px solid var(--line);background:var(--bg);color:var(--head);font:inherit;font-size:14px;cursor:pointer}
+.fr-filt button[aria-pressed="true"]{background:var(--head);border-color:var(--head);color:#fff}
+.fr-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.fr-list li{border:1px solid var(--line);border-left-width:4px;border-radius:4px;padding:12px 14px;background:var(--bg)}
+.fr-list li.st-current{border-left-color:#2e7d4f}.fr-list li.st-changing{border-left-color:#b45309}.fr-list li.st-confirm{border-left-color:#1f69b3}.fr-list li.st-course{border-left-color:#6b7280}
+.fr-list h3{font-size:16px;margin:4px 0 6px;line-height:1.35}
+.fr-list p{margin:0 0 6px;font-size:14.5px}
+.fr-meta{font-size:13px;color:var(--muted)}
+.fr-chip{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;letter-spacing:.02em;padding:2px 8px;border-radius:3px}
+.fr-chip.st-current{background:#e5f2eb;color:#1c6641}.fr-chip.st-changing{background:#fbefe2;color:#8a4708}.fr-chip.st-confirm{background:#e9f2f9;color:#0f4f84}.fr-chip.st-course{background:#eceff1;color:#3f4a52}
+.fr-chip.over{background:#fbe8e8;color:#9a1c1c}
+.fb .fr-q{margin-top:8px;font-size:13px}
 </style>
 </head>
 <body>
@@ -754,7 +773,7 @@ a.sxlink small{display:block;color:var(--muted,#555);font-size:.84rem}
   <div class="tile"><b>10</b><span>operational partners profiled</span></div>
   <div class="tile"><b>5</b><span>steps in the SIMEX replay</span></div>
 </div>
-<div class="wrap" data-view="home"><p class="src">Sources: dates from the <a href="#poster">course poster</a> (OCHA / UNDAC); partners from OCHA's brochure UNDAC Operational Partners (January 2019); photo and wall counts are live on this page.</p></div>
+<div class="wrap" data-view="home"><p class="src">Facts last checked 4 December 2026 (<a href="#sources">sources and freshness</a>). Sources: dates from the <a href="#poster">course poster</a> (OCHA / UNDAC); partners from OCHA's brochure UNDAC Operational Partners (January 2019); photo and wall counts are live on this page.</p></div>
 
 
 <section class="band sunk" id="poster" data-view="home" aria-labelledby="pst-h"><div class="wrap pst">
@@ -933,6 +952,16 @@ a.sxlink small{display:block;color:var(--muted,#555);font-size:.84rem}
     <dl class="gl" id="gl"></dl>
     <p class="src">Source: UNDAC Handbook, 8th edition (2024), list of acronyms; EMTCC from section D.1. DTX and SIMEX are course terms from the 2026 programme.</p>
   </div>
+</div></section>
+
+<section class="band" id="sources" data-view="refresh" aria-labelledby="fr-h"><div class="wrap">
+  <p class="eyebrow">Sources and freshness</p>
+  <h2 id="fr-h">How current is each fact on this page?</h2>
+  <p class="lede">Every time-sensitive fact, figure and quiz answer is listed here with its source, the day it was last checked and the day it is due for review. A review date that passes is flagged automatically.</p>
+  <div class="fr-sum" id="frSum" aria-live="polite"></div>
+  <div class="fr-filt" role="group" aria-label="Filter by status" id="frFilt"></div>
+  <ul class="fr-list" id="frList"><li class="muted">Loading the register…</li></ul>
+  <p class="src" id="frNote">The register is a separate data file (data/sources.json): updating a fact means changing one row, and this list and the quiz notes follow.</p>
 </div></section>
 
 <section class="band" id="library" data-view="library" aria-labelledby="l-h"><div class="wrap">
@@ -1366,7 +1395,7 @@ function quiz(){
    <div id="fb"></div><div class="qnav"><span></span><button class="b2" id="next" disabled>${qi==QR.length-1?'See result':'Next question'}</button></div>`;
   el.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(answered)return;answered=true;const i=+b.dataset.i,ok=i==x.a;if(ok)score++;
     el.querySelectorAll('.opt').forEach(o=>{o.disabled=true;if(+o.dataset.i==x.a)o.classList.add('right')});if(!ok)b.classList.add('wrong');
-    $('#fb').innerHTML=`<div class="fb"><strong>${ok?'Correct.':'Not quite. The answer is '+'ABCD'[x.a]+'.'}</strong>${x.e}<div class="src">Source: ${x.s}</div></div>`;
+    $('#fb').innerHTML=`<div class="fb"><strong>${ok?'Correct.':'Not quite. The answer is '+'ABCD'[x.a]+'.'}</strong>${x.e}<div class="src">Source: ${x.s}</div>${window.__frFor?__frFor(x.q):''}</div>`;
     const n=$('#next');n.disabled=false;n.focus()});
   $('#next').onclick=()=>{qi++;quiz()};
 }
@@ -1502,7 +1531,7 @@ const norm=t=>String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u03
 const IDX=[];
 const add=(o)=>{o.n=norm(o.title);o.k=norm(o.title+' '+(o.sub||'')+' '+(o.kw||''));IDX.push(o)};
 [['Programme','The interactive two-week calendar','#programme'],['Albums','Photos and clips, day by day','#days'],['SIMEX replay','Five steps through the simulated deployment','#simex'],['Inside the OSOCC','The four functions and their cells','#osocc'],
- ['Knowledge check','Ten questions from the handbook','#refresh','quiz'],['Key concepts','Six cards to revise','#refresh','cards'],['Learning pathways','Two routes and the pathway into the UNDAC Refresher','#refresh','paths'],['Acronyms','Search and drill the handbook acronyms','#refresh','gl'],['Partners','The UNDAC operational partners','#partners'],['Session library','What each session taught, by mission phase','#library'],['Practise','Eleven habits, seven drills and the field card','#practise'],['How it worked','Course sessions, DTX and SIMEX','#structure'],['Course poster','The official poster, animated and print','#poster']]
+ ['Knowledge check','Ten questions from the handbook','#refresh','quiz'],['Key concepts','Six cards to revise','#refresh','cards'],['Learning pathways','Two routes and the pathway into the UNDAC Refresher','#refresh','paths'],['Acronyms','Search and drill the handbook acronyms','#refresh','gl'],['Partners','The UNDAC operational partners','#partners'],['Session library','What each session taught, by mission phase','#library'],['Practise','Eleven habits, seven drills and the field card','#practise'],['How it worked','Course sessions, DTX and SIMEX','#structure'],['Course poster','The official poster, animated and print','#poster'],['Sources and freshness','When each fact was last checked, and its source','#sources']]
  .forEach(([t,sub,h,tab])=>add({ty:'Section',title:t,sub,ic:'§',run:()=>{if(tab)$('#tb-'+tab).click();go(h)}}));
 for(let d=15;d<=27;d++){const ss=PROG.filter(p=>p.d==d&&p.ty!='meal'),n=PH.filter(x=>x.d==d).length;
   add({ty:'Day',title:`${wd(d)} ${d} November`,sub:`Day ${d-14} · Week ${d<22?1:2} · ${n?n+' photos and clips':'no photos'}`,kw:ss.map(p=>p.name).join(' ')+` day ${d-14} ${d} nov`,ic:String(d-14),run:()=>goDay(d)})}
@@ -2202,6 +2231,34 @@ let kb='';document.addEventListener('keydown',e=>{if(/INPUT|TEXTAREA/.test(docum
     const href=a.getAttribute('href'),name=a.getAttribute('download')||href.split('/').pop();
     try{const r=await fetch(href);if(!r.ok)throw {code:'unavailable'};await dl.save({filename:name,data:await r.blob()})}
     catch(err){if(!err||err.code!=='declined'){a.textContent='Download unavailable here';setTimeout(()=>a.textContent=t,4000)}}});
+})();
+</script>
+<script>
+/* sources and freshness register */
+(function(){
+  const ST={current:['Current','\u2713'],changing:['Changing','\u25B2'],confirm:['To confirm','?'],course:['Course data','\u25CF']};
+  const L=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const fmt=d=>{const p=d.split('-');return (+p[2])+' '+L[+p[1]-1]+' '+p[0]};
+  const e=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const today=new Date().toISOString().slice(0,10);
+  let R=null,filt='all';
+  const over=r=>r.review<today;
+  const chip=r=>`<span class="fr-chip st-${r.status}"><span aria-hidden="true">${ST[r.status][1]}</span>${ST[r.status][0]}</span>${over(r)?' <span class="fr-chip over"><span aria-hidden="true">!</span>Review overdue</span>':''}`;
+  function draw(){
+    const list=document.getElementById('frList');if(!list||!R)return;
+    const rows=R.rows.filter(r=>filt==='all'||(filt==='overdue'?over(r):r.status===filt));
+    const n=k=>R.rows.filter(r=>r.status===k).length,o=R.rows.filter(over).length;
+    const next=R.rows.map(r=>r.review).filter(d=>d>=today).sort()[0];
+    document.getElementById('frSum').innerHTML=`<div><b>${fmt(R.checked)}</b><span>last full check</span></div><div><b>${n('current')} of ${R.rows.length}</b><span>facts current</span></div><div><b>${n('changing')+n('confirm')}</b><span>changing or to confirm</span></div><div><b>${o?o:(next?fmt(next):'—')}</b><span>${o?'reviews overdue':'next review due'}</span></div>`;
+    const F=[['all','All'],['changing','Changing'],['confirm','To confirm'],['current','Current'],['course','Course data']].concat(o?[['overdue','Review overdue']]:[]);
+    document.getElementById('frFilt').innerHTML=F.map(([k,t])=>`<button type="button" data-f="${k}" aria-pressed="${k===filt}">${t}</button>`).join('');
+    list.innerHTML=rows.map(r=>`<li class="st-${r.status}" id="fr-${e(r.id)}">${chip(r)}<h3>${e(r.claim)}</h3><p>${e(r.finding)}</p><div class="fr-meta">Where: ${e(r.where)} · Source: ${r.url&&/^https:\/\//.test(r.url)?`<a href="${e(r.url)}" target="_blank" rel="noopener">${e(r.source)}<span class="sr"> (opens in a new tab)</span></a>`:e(r.source)} · Checked ${fmt(r.verified)} · Review by ${fmt(r.review)} · Owner: ${e(r.owner)}</div></li>`).join('')||'<li class="muted">Nothing in this group.</li>';
+  }
+  document.addEventListener('click',ev=>{const b=ev.target.closest('#frFilt button');if(b){filt=b.dataset.f;draw()}});
+  window.__frFor=q=>{if(!R)return '';const r=R.rows.find(r=>(r.q||[]).some(p=>q.startsWith(p)));if(!r)return '';
+    return `<div class="fr-q">${chip(r)} Checked ${fmt(r.verified)}${r.status==='changing'||r.status==='confirm'?': '+e(r.finding):''} <a href="#fr-${e(r.id)}">Sources and freshness</a></div>`};
+  fetch('data/sources.json',{cache:'no-cache'}).then(x=>x.ok?x.json():Promise.reject()).then(j=>{R=j;draw()})
+    .catch(()=>{const l=document.getElementById('frList');if(l)l.innerHTML='<li class="muted">The register could not be loaded here.</li>'});
 })();
 </script>
 </body>
