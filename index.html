@@ -695,7 +695,7 @@ var BURN = function (box, pts, vb, o) {
 <script>
 /* Kelley coins. Every 11 seconds the sun lets a coin go, chosen at random from Kelley's 22.
    Three of them are keys: TAL (M) in gold opens /matthieu/, GED (G/J) in silver opens Juan Montes Enterprises,
-   and FAM (S), burning, opens S.O.G — Shadows of Governance at /sog/. Add ?coins=sog to release the burning coin at once.
+   and FAM (S), burning and struck with the map of Haiti, opens S.O.G — Shadows of Governance at /sog/. Add ?coins=sog to release the burning coin at once.
    Each key shows up at random, and never stays away longer than 44 seconds.
    Touching any other coin only whispers its name. Add ?coins=now to the address to release both keys at once. */
 (() => {
@@ -707,7 +707,7 @@ var BURN = function (box, pts, vb, o) {
   const SRC = f => '/assets/kelley/' + f + '.webp';
   const GOLD = { file: 'k11-M', name: 'TAL', num: 'XI', href: '/matthieu/', label: 'Gold coin' };
   const SILVER = { file: 'k07-GJ-silver', name: 'GED', num: 'VII', href: 'https://juanmontesenterprises.com/#contact', ext: true, silver: true, label: 'Silver coin' };
-  const BURN = { file: 'k17-S-burn', name: 'FAM', num: 'XVII', href: '/sog/', burn: true, label: 'Burning coin: S.O.G, Shadows of Governance' };
+  const BURN = { file: 'k17-haiti-burn', name: 'FAM', num: 'XVII', href: '/sog/', burn: true, label: 'Burning coin with the map of Haiti: S.O.G, Shadows of Governance' };
   const DECOYS = K.filter(k => k[0] !== 'k11-M' && k[0] !== 'k07-GJ' && k[0] !== 'k17-S').map(k => ({ file: k[0], name: k[2], num: k[3], label: 'Coin ' + k[2] }));
   [GOLD, SILVER, BURN].forEach(c => { const i = new Image(); i.src = SRC(c.file); });
 
