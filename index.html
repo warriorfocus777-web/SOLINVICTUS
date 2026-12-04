@@ -247,7 +247,7 @@ footer .shell>:last-child{text-align:right}
 .wm-sun{width:26px;height:26px;display:block;transition:transform 1.2s var(--ease),filter .6s}
 .wordmark:hover .wm-sun{transform:rotate(30deg);filter:drop-shadow(0 0 8px rgba(227,181,47,.55))}
 .emblem{--e:clamp(150px,19vw,232px);position:relative;width:var(--e);height:var(--e);margin:0 auto 30px;perspective:900px;transform-style:preserve-3d;
-  transform:rotateX(var(--tx,0deg)) rotateY(var(--ty,0deg));transition:transform 1.6s var(--ease)}
+  transform:rotateX(var(--tx,0deg)) rotateY(var(--ty,0deg))}
 .emblem>*{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
 .e-halo{inset:-38%!important;width:auto!important;height:auto!important;border-radius:50%;
   background:radial-gradient(circle,rgba(255,214,120,.22) 0%,rgba(227,181,47,.10) 26%,rgba(201,168,108,.04) 44%,transparent 64%);
@@ -262,12 +262,14 @@ footer .shell>:last-child{text-align:right}
 .e-core{inset:34%!important;width:auto!important;height:auto!important;border-radius:50%;
   background:radial-gradient(circle,rgba(255,244,210,.95) 0%,rgba(255,214,120,.75) 20%,rgba(227,181,47,.35) 45%,rgba(160,110,30,.08) 66%,transparent 72%);
   mix-blend-mode:screen;animation:core 5.5s ease-in-out infinite}
-.emblem.flare .e-core{animation:coreflare 1.6s var(--ease)}
-.emblem.flare .e-halo{animation:haloflare 1.6s var(--ease)}
+.e-flare{inset:22%!important;width:auto!important;height:auto!important;border-radius:50%;opacity:0;mix-blend-mode:screen;
+  background:radial-gradient(circle,rgba(255,248,220,.95),rgba(255,214,120,.5) 35%,transparent 70%)}
+.emblem.flare .e-flare{animation:flare 1.4s var(--ease)}
+@keyframes flare{0%{opacity:0;transform:scale(.6)}20%{opacity:.9;transform:scale(1.1)}100%{opacity:0;transform:scale(1.25)}}
 @keyframes rays{to{transform:rotate(360deg)}}
-@keyframes core{0%,100%{opacity:.5;transform:scale(.9)}50%{opacity:.85;transform:scale(1.04)}}
+@keyframes core{0%,100%{opacity:.6;transform:scale(1)}50%{opacity:.85;transform:scale(1.06)}}
 @keyframes coreflare{0%{opacity:.6;transform:scale(.9)}25%{opacity:1;transform:scale(1.35)}100%{opacity:.55;transform:scale(.92)}}
-@keyframes halo{0%,100%{opacity:.75;transform:scale(.96)}50%{opacity:1;transform:scale(1.04)}}
+@keyframes halo{0%,100%{opacity:.6;transform:scale(1)}50%{opacity:.95;transform:scale(1.06)}}
 @keyframes haloflare{0%{opacity:.8}25%{opacity:1;transform:scale(1.18)}100%{opacity:.8;transform:scale(1)}}
 /* entrance: the ring closes, the rays unfurl, the core ignites */
 .js .e-ring{animation:ringIn 1.6s var(--ease) both}
@@ -285,12 +287,18 @@ footer .shell>:last-child{text-align:right}
 .coinlayer canvas{position:absolute;inset:0;width:100%;height:100%}
 .kc{position:absolute;left:0;top:0;width:var(--s);height:var(--s);margin:calc(var(--s) / -2) 0 0 calc(var(--s) / -2);pointer-events:auto;
   border-radius:50%;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;will-change:transform,opacity}
-.kc::before{content:"";position:absolute;inset:-16px;border-radius:50%}
+.kc::before{content:"";position:absolute;inset:-18px;border-radius:50%}
+.kc.key{z-index:2}
+.kc.key::before{inset:-34px}
+.kc .face{display:block;width:100%;height:100%;will-change:transform}
+.kc.key.near img{filter:drop-shadow(0 8px 16px rgba(0,0,0,.7)) drop-shadow(0 0 34px var(--glow)) brightness(1.12)}
+.kc.key .ring{position:absolute;inset:-12px;border-radius:50%;border:1px solid var(--glow);opacity:.55;animation:keyring 2.4s ease-out infinite;pointer-events:none}
+@keyframes keyring{0%{transform:scale(.85);opacity:.6}100%{transform:scale(1.35);opacity:0}}
 .kc img{display:block;width:100%;height:100%;border-radius:50%;pointer-events:none;
   filter:drop-shadow(0 8px 16px rgba(0,0,0,.7)) drop-shadow(0 0 var(--aura,14px) var(--glow,rgba(227,181,47,.4)))}
 .kc.far img{filter:blur(1.2px) drop-shadow(0 6px 10px rgba(0,0,0,.6)) drop-shadow(0 0 10px rgba(227,181,47,.25))}
 .kc.silver{--glow:rgba(220,228,240,.45)}
-.kc.key{--aura:26px}
+.kc.key{--aura:28px}
 .kc:focus-visible{outline:1px solid var(--accent);outline-offset:8px}
 .whisper{position:absolute;left:0;top:0;transform:translate(-50%,-50%);pointer-events:none;white-space:nowrap;
   font:500 11px/1 var(--ui);letter-spacing:.32em;text-transform:uppercase;color:#f3dfa8;text-shadow:0 0 12px rgba(227,181,47,.8);
@@ -339,6 +347,7 @@ footer .shell>:last-child{text-align:right}
         <img class="e-ring" src="/assets/sun/sun-ring.webp" alt="" width="640" height="640">
         <span class="e-sheen"></span>
         <span class="e-core"></span>
+        <span class="e-flare"></span>
       </div>
       <p class="eyebrow rise" style="--d:.05s">The unconquered sun</p>
       <h1 data-text="Sol Invictus" aria-label="Sol Invictus"><span class="ch" aria-hidden="true" style="--i:0">S</span><span class="ch" aria-hidden="true" style="--i:1">o</span><span class="ch" aria-hidden="true" style="--i:2">l</span><span class="ch" aria-hidden="true" style="--i:3"> </span><span class="ch" aria-hidden="true" style="--i:4">I</span><span class="ch" aria-hidden="true" style="--i:5">n</span><span class="ch" aria-hidden="true" style="--i:6">v</span><span class="ch" aria-hidden="true" style="--i:7">i</span><span class="ch" aria-hidden="true" style="--i:8">c</span><span class="ch" aria-hidden="true" style="--i:9">t</span><span class="ch" aria-hidden="true" style="--i:10">u</span><span class="ch" aria-hidden="true" style="--i:11">s</span></h1>
@@ -692,7 +701,9 @@ var BURN = function (box, pts, vb, o) {
   const size = () => { dpr = Math.min(2, devicePixelRatio || 1); W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; };
   size(); addEventListener('resize', size);
   const small = () => W < 640;
-  const coins = [], sparks = [];
+  const coins = [], sparks = [], ptr = { x: -1e4, y: -1e4 };
+  addEventListener('pointermove', e => { ptr.x = e.clientX; ptr.y = e.clientY; }, { passive: true });
+  addEventListener('pointerdown', e => { ptr.x = e.clientX; ptr.y = e.clientY; }, { passive: true });
   let running = false, last = 0, sinceGold = 0, sinceSilver = 0;
 
   function origin() {
@@ -710,7 +721,7 @@ var BURN = function (box, pts, vb, o) {
   function release(c, opts = {}) {
     const o = origin(), key = c === GOLD || c === SILVER;
     const far = !key && Math.random() < .45;
-    const s = key ? (small() ? 68 : 84) : (far ? 34 + Math.random() * 16 : 50 + Math.random() * 22) * (small() ? .85 : 1);
+    const s = key ? (small() ? 84 : 100) : (far ? 34 + Math.random() * 16 : 50 + Math.random() * 22) * (small() ? .85 : 1);
     const el = document.createElement('a');
     el.className = 'kc' + (key ? ' key' : '') + (c.silver ? ' silver' : '') + (far ? ' far' : '');
     el.href = c.href || '#';
@@ -718,13 +729,13 @@ var BURN = function (box, pts, vb, o) {
     if (!key) el.tabIndex = -1;
     if (c.ext) { el.target = '_blank'; el.rel = 'noopener'; }
     el.style.setProperty('--s', s + 'px');
-    el.innerHTML = '<img src="' + SRC(c.file) + '" alt="" draggable="false">';
+    el.innerHTML = (key ? '<span class="ring"></span>' : '') + '<span class="face"><img src="' + SRC(c.file) + '" alt="" draggable="false"></span>';
     const dir = opts.dir != null ? opts.dir : (Math.random() < .5 ? -1 : 1);
     const coin = {
       el, c, key, s, x: o.x, y: o.y, born: performance.now(), fromSun: o.sun,
-      vx: o.sun ? dir * (40 + Math.random() * 70) : (Math.random() - .5) * 30,
+      vx: o.sun ? dir * (key ? 30 + Math.random() * 30 : 40 + Math.random() * 70) : (Math.random() - .5) * 30,
       vy: o.sun ? -(30 + Math.random() * 40) : 20 + Math.random() * 20,
-      term: (far ? 46 : 64) + Math.random() * (key ? 22 : 40),
+      term: key ? 34 + Math.random() * 10 : (far ? 46 : 64) + Math.random() * 40,
       sw: 14 + Math.random() * 22, sf: .55 + Math.random() * .7, sp: Math.random() * 6.28,
       spin: (key ? 140 : 90) + Math.random() * 120, ang: Math.random() * 360, op: far ? .62 : 1, taken: false
     };
@@ -742,8 +753,10 @@ var BURN = function (box, pts, vb, o) {
       }
     };
     el.addEventListener('pointerdown', take);
+    if (key) { el.addEventListener('pointerenter', () => coin.hold = true); el.addEventListener('pointerleave', () => coin.hold = false);
+      el.addEventListener('focus', () => coin.hold = true); el.addEventListener('blur', () => coin.hold = false); }
     el.addEventListener('click', e => { if (e.detail === 0) take(e); else e.preventDefault(); });
-    layer.appendChild(el); coins.push(coin);
+    layer.appendChild(el); coin.face = el.querySelector('.face'); coins.push(coin);
     if (o.sun && emblem) { emblem.classList.remove('flare'); void emblem.offsetWidth; emblem.classList.add('flare'); burst(o.x, o.y, 22, c.silver, 50); }
     wake();
   }
@@ -777,15 +790,23 @@ var BURN = function (box, pts, vb, o) {
         if (age > 9) remove(k); continue;
       }
       if (k.taken) continue;
+      let slow = 1;
+      if (k.key) {                                                // a key lingers near a seeking hand
+        const d = Math.hypot(ptr.x - k.x, ptr.y - k.y);
+        slow = k.hold ? 0 : d < 160 ? .2 + .8 * (d / 160) : 1;
+        k.el.classList.toggle('near', d < 160 || k.hold);
+        if (k.x < k.s) k.vx += 40 * dt; if (k.x > W - k.s) k.vx -= 40 * dt;   // stay on screen
+      }
       k.vy += (k.vy < k.term ? 46 : -8) * dt;                    // a slow, weighted fall
       k.vx *= Math.pow(.55, dt);
-      k.x += k.vx * dt; k.y += k.vy * dt;
-      const sway = Math.sin(age * k.sf * 2.2 + k.sp) * k.sw * Math.min(1, age / 1.5);
-      k.ang += k.spin * dt * (0.6 + .4 * Math.sin(age * .9 + k.sp));
+      k.x += k.vx * dt * slow; k.y += k.vy * dt * slow; k.life = (k.life || 0) + dt * slow;
+      const ag = k.life || age, sway = Math.sin(ag * k.sf * 2.2 + k.sp) * k.sw * Math.min(1, ag / 1.5);
+      k.ang += k.spin * dt * (k.key ? (k.hold ? .15 : .45) : (0.6 + .4 * Math.sin(age * .9 + k.sp)));
       const grow = k.fromSun ? Math.min(1, .18 + age / .9) : 1;
       const fadeIn = Math.min(1, age / (k.fromSun ? .5 : 1.2)), fadeOut = Math.max(0, Math.min(1, (H + 40 - k.y) / 140));
       k.el.style.opacity = (k.op * fadeIn * fadeOut).toFixed(3);
-      k.el.style.transform = 'translate3d(' + (k.x + sway).toFixed(1) + 'px,' + k.y.toFixed(1) + 'px,0) rotateY(' + k.ang.toFixed(1) + 'deg) scale(' + grow.toFixed(3) + ')';
+      k.el.style.transform = 'translate3d(' + (k.x + sway).toFixed(1) + 'px,' + k.y.toFixed(1) + 'px,0) scale(' + grow.toFixed(3) + ')';
+      if (k.face) k.face.style.transform = 'rotateY(' + (k.key ? 32 * Math.sin(k.ang * Math.PI / 180) : k.ang).toFixed(1) + 'deg)';
       if (Math.random() < (k.key ? .9 : .45)) sparks.push({ x: k.x + sway + (Math.random() - .5) * k.s * .5, y: k.y - k.s * .3, vx: (Math.random() - .5) * 8, vy: -6 - Math.random() * 10, life: 0, max: .8 + Math.random() * 1.2, r: .5 + Math.random() * (k.key ? 1.5 : 1), silver: k.c.silver, trail: true });
       if (k.y > H + k.s) remove(k);
     }
@@ -795,7 +816,7 @@ var BURN = function (box, pts, vb, o) {
       const p = sparks[i]; p.life += dt; if (p.life > p.max) { sparks.splice(i, 1); continue; }
       p.vx *= Math.pow(.4, dt); p.vy = p.vy * Math.pow(.5, dt) + (p.trail ? -4 : 30) * dt; p.x += p.vx * dt; p.y += p.vy * dt;
       const a = (1 - p.life / p.max) * (p.trail ? .55 : .9);
-      cx.fillStyle = p.silver ? 'rgba(225,232,245,' + a.toFixed(3) + ')' : 'rgba(255,' + (200 + (Math.random() * 30 | 0)) + ',110,' + a.toFixed(3) + ')';
+      cx.fillStyle = p.silver ? 'rgba(225,232,245,' + a.toFixed(3) + ')' : 'rgba(255,' + (p.g || (p.g = 200 + (Math.random() * 30 | 0))) + ',110,' + a.toFixed(3) + ')';
       cx.beginPath(); cx.arc(p.x, p.y, p.r, 0, 6.283); cx.fill();
     }
     cx.globalCompositeOperation = 'source-over';
@@ -803,6 +824,7 @@ var BURN = function (box, pts, vb, o) {
   }
 
   if (/[?&]coins=now/.test(location.search)) { setTimeout(() => release(GOLD, { dir: -1 }), 900); setTimeout(() => release(SILVER, { dir: 1 }), 1900); }
+  setTimeout(() => { if (!/[?&]coins=now/.test(location.search)) { const f = Math.random() < .5 ? GOLD : SILVER; if (f === GOLD) sinceGold = 0; else sinceSilver = 0; release(f); } }, 5000);
   setInterval(drop, EVERY);
 
   /* the emblem leans gently toward the pointer */
