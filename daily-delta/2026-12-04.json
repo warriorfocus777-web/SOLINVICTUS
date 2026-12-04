@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-04",
+  "candidates": [
+    {
+      "title": "Salvadoran Troops Enter Haiti Gang Town (Carrefour: power plant and Coast Guard HQ secured)",
+      "originator": "Nayib Bukele (X/Twitter statement, 03.12.2026); Haiti National Police (PNH) statement; PM Alix Didier Fils-Aimé statement; Reuters and France 24/AFP as cited by the outlet",
+      "publisher": "Rio Times (riotimesonline.com) — automated AI newsroom byline (Mateo Cruz / Matthias Camenzind, editorial responsibility), drawing on Reuters, France 24/AFP and Haitian police statements",
+      "date": "03.12.2026",
+      "url": "https://riotimesonline.com/salvadoran-troops-enter-carrefour-haiti-gang-town",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre7", "cadre509"],
+      "cell_hint": ["foreign_force_role", "command"],
+      "why_new": "Not in known-URL set; follow-on to the already-staged Dec 1-3 Carrefour operation-launch story with new concrete facts: Salvadoran soldiers landed by sea in Carrefour on 02.12.2026; on 03.12.2026 Bukele said joint forces took a power facility and the Coast Guard HQ (Reuters named it the Admiral Killick naval base); Bukele claims 'all threats' were neutralized (his claim alone, unconfirmed by Reuters/AFP). PNH said it 'ensured the transport' of Salvadoran soldiers to a Carrefour base (ambiguous command-relationship framing). PM Fils-Aimé's own statement explicitly lists 'foreign mercenaries' alongside police, army and Salvadoran soldiers as involved in the Carrefour operation — neither Reuters nor AFP identified who these mercenaries are, which bears directly on cadre22 foreign-force-role and cadre7/509 command-clarity tracking. No casualty or arrest figures published; article explicitly treats this Salvadoran deployment as separate from the UN-backed GSF."
+    },
+    {
+      "title": "Révision Constitutionnelle : Le P.M. rencontre des candidats déclarés à la présidence",
+      "originator": "Not confirmed — likely PM Alix Didier Fils-Aimé's office; could not independently fetch body text",
+      "publisher": "HaitiLibre.com",
+      "date": "~02-04.12.2026 (exact date unconfirmed; article number 49023 sequentially close to other early-December HaitiLibre items)",
+      "url": "https://www.haitilibre.com/article-49023-haiti-revision-constitutionnelle-le-pm-rencontre-des-candidats-declares-a-la-presidence.html",
+      "lang": "fr",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["election", null],
+      "why_new": "Not in known-URL set. Headline indicates the PM met with declared presidential candidates in the context of ongoing constitutional revision — a distinct political-process development from the CEP calendar-deadline news already staged Dec 2-3, bearing on cadre509's election-condition and political-authority-instruments tracking. CAVEAT: WebFetch returned a client_error on this URL (and on a second HaitiLibre article found in the same sweep, an official CEP calendar-modification notice at article-49021, which looks like it may duplicate the already-staged Caribbean National Weekly/Rio Times CEP deadline story and was not staged for that reason) — content below the headline is unverified and needs a human read of the actual page before any use."
+    }
+  ]
+}
