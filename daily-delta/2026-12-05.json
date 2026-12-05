@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-05",
+  "candidates": [
+    {
+      "title": "Salvadoran Troops Land by Sea and Retake Haiti Coast Guard Base From Gangs",
+      "originator": "Nayib Bukele (X/Creole-language post, 04.12.2026); Haitian National Police (PNH) statement on transport; El Salvador presidency (released video footage)",
+      "publisher": "The Tico Times",
+      "date": "04.12.2026",
+      "url": "https://ticotimes.net/2026/12/04/salvadoran-troops-haiti-carrefour-coast-guard-base",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre7", "cadre509"],
+      "cell_hint": ["foreign_force_role", "command"],
+      "why_new": "Not in known-URL set. Follow-on to the already-staged Dec 1-4 Carrefour operation with new specifics beyond the already-staged Rio Times piece: names the base taken (Admiral Killick coast guard HQ, reachable only by sea, described as the 'last clear state outpost' in Carrefour) and the Sylvio Cator national stadium as an earlier-secured Salvadoran operational base; names the gang leader (Krisla/Christ-Roi Chery) and his group (Ti Bwa, described as Viv Ansanm-affiliated) controlling Carrefour; and — most notably for cadre22 foreign-force-role tracking — reports that Bukele explicitly listed Vectus Global (the private military company founded by Erik Prince, previously reported operating in Haiti as a government-contracted 'Task Force' since mid-2025) among the parties in the 'joint effort' at Carrefour, without specifying its role. No commander/chain-of-command named for the operation overall; still no casualty or arrest figures as of this report."
+    },
+    {
+      "title": "Haiti deploys Salvadoran soldiers in push to retake gang-controlled territory",
+      "originator": "France 24 (wire-style report, citing Haitian government/PNH statements)",
+      "publisher": "France 24",
+      "date": "03.12.2026",
+      "url": "https://www.france24.com/en/americas/20261203-haiti-deploys-salvadoran-soldiers-in-push-to-retake-gang-controlled-territory",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre7", "cadre509"],
+      "cell_hint": ["foreign_force_role", null],
+      "why_new": "Not in known-URL set. An earlier (03.12.2026), independent-outlet wire report on the same Carrefour deployment already staged via AFP/Jamaica Observer (02.12.2026) and Rio Times (03.12.2026) — distinct URL from a major outlet not yet captured. CAVEAT: automated fetch of the page body was blocked by the site's robots.txt, so this entry is staged on the search-result headline/date alone; a human will need to read the page directly to confirm whether it adds facts beyond the already-staged versions."
+    },
+    {
+      "title": "Haiti Gives Election Candidates More Time (CEP filing deadline extended to Dec. 10)",
+      "originator": "Haiti's Provisional Electoral Council (CEP), per its 26 Nov and 30 Nov 2026 notes and October 2026 calendar",
+      "publisher": "The Rio Times",
+      "date": "01.12.2026",
+      "url": "https://www.riotimesonline.com/haiti-extends-candidate-filing-deadline-10-december/",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["election", null],
+      "why_new": "Not in known-URL set. Reports the same underlying CEP deadline extension (presidential/Senate/deputy candidate filing moved from Nov 30 to Dec 10; local-candidate online registration/BEC filing to Dec 30) already staged on 02-03.12.2026 via Caribbean National Weekly — but explicitly states the CEP's own 30 Nov note does NOT say whether later calendar dates, including 'the publication of the list of approved candidates,' move as a result. This appears to contradict/unsource the 'preliminary candidate list expected Dec 26' detail already staged in the 2026-12-03 entry, which a human reviewer may want to re-check against a primary CEP source. Also confirms the first-round vote date (18 July 2027, moved from 13 Dec 2026) comes from the CEP's October calendar, not from this deadline note. Flagged slightly outside the usual 36-48h freshness window (published 01.12.2026) because it surfaced only in this sweep and bears on an already-staged claim."
+    }
+  ]
+}
