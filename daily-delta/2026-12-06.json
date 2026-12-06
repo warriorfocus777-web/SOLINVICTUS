@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-06",
+  "candidates": [
+    {
+      "title": "Forces snatch critical territory back from Haitian gangs as many celebrate",
+      "originator": "Associated Press (wire), citing Nayib Bukele (X post/video), Haitian National Police (PNH) statement, and a UN-backed gang suppression force statement",
+      "publisher": "WCAX (Gray TV, republishing AP)",
+      "date": "03.12.2026",
+      "url": "https://www.wcax.com/2026/12/03/forces-snatch-critical-territory-back-haitian-gangs-many-celebrate/",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre509", "cadre22"],
+      "cell_hint": ["command", null],
+      "why_new": "Not in known-URL set. Covers the already-staged Carrefour power-plant/Coast Guard HQ seizure (Bukele via X, naming PNH, Coast Guard, Salvadoran forces and Vectus Global, plus a robot dog clip) but also reports a SEPARATE, not-yet-staged operation: a UN-backed gang suppression force action in Sarthe (just north of the Port-au-Prince airport) on 02.12.2026, described as 'successful,' with 40 suspected gang members arrested and one minor handed to child-protection authorities. No location overlap with Carrefour in prior staged entries; no casualty figure given for either operation. Names gang leader Krisla/'Chrisla' (Ti Bois, EU-sanctioned) as controlling Carrefour."
+    },
+    {
+      "title": "Bukele Says Troops Seized Haiti Power Plant",
+      "originator": "Nayib Bukele (X post/video, 03.12.2026); Haitian National Police (PNH) statement (02.12.2026); Sophie Rutenbar, Global Initiative Against Transnational Organized Crime",
+      "publisher": "The Rio Times",
+      "date": "03.12.2026",
+      "url": "https://riotimesonline.com/bukele-says-troops-seized-haiti-power-plant",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre7", "cadre509"],
+      "cell_hint": ["foreign_force_role", "command"],
+      "why_new": "Not in known-URL set. Names a specific facility (a power plant in Carrefour) seized alongside the already-staged Coast Guard HQ/stadium -- a distinct target not previously staged. Bukele is quoted saying 'We're just getting started,' read by the outlet as signaling further operations with no date set. Neither the PNH nor Bukele give a troop count or named commander; no casualties reported by either side. CAVEAT: the outlet discloses the piece was produced by an automated AI newsroom (Rio Times); treat sourcing accordingly and check against a primary PNH or wire source."
+    },
+    {
+      "title": "Haïti : nouvelle opération des autorités dans une localité contrôlée par les gangs",
+      "originator": "AFP (wire), citing PM Alix Didier Fils-Aimé (X post), Haitian National Police (PNH) communiqué, Haitian Ministry of Health",
+      "publisher": "DHnet (Belgium, AFP wire)",
+      "date": "03.12.2026",
+      "url": "https://www.dhnet.be/dernieres-depeches/2026/12/03/haiti-nouvelle-operation-des-autorites-dans-une-localite-controlee-par-les-gangs-WDYGMVPJOFCNDI2NHY6UMSWR3M/",
+      "lang": "fr",
+      "desk_hint": ["cadre22", "cadre7"],
+      "cell_hint": ["pnh_fadh_role", null],
+      "why_new": "Not in known-URL set. Mostly re-covers the already-staged Carrefour deployment, but adds two specifics not yet staged: (1) a precise date for the reopening of Port-au-Prince's general hospital (HUEH) -- 30.11.2026, under heavy police protection, following a failed 2024 reopening attempt that was derailed by gang violence that killed two journalists and a police officer (the hospital's 'retaking' was already staged generically on 27.11, but not this reopening date/detail); (2) states Carrefour controls national road N2, the route to Haiti's southwest, as the strategic rationale for the operation. No gang name or casualty figures given for the current operation."
+    },
+    {
+      "title": "Bukele's Robot Dogs in Haiti Are a Test Run for Latin America's Next Security Playbook",
+      "originator": "Latin Times reporting, citing Amnesty International, UN spokesperson Stéphane Dujarric (via Al Jazeera), ACLED, Haitian Justice Minister Patrick Pelissier, Axios, Reuters",
+      "publisher": "Latin Times",
+      "date": "30.11.2026",
+      "url": "https://www.latintimes.com/bukele-haiti-deployment-armed-robot-dogs-oversight-601987",
+      "lang": "en",
+      "desk_hint": ["cadre509", "cadre22"],
+      "cell_hint": ["casualty", "foreign_force_role"],
+      "why_new": "Not in known-URL set. Brings two items relevant to cadre509's casualty-count and accountability tracking not previously staged under this framing: ACLED's figure that gang clashes/drone strikes rose 46% in the 21 days after the Salvadoran surge began versus the 21 days before, with 100+ deaths including at least 26 civilians -- set directly against Haitian Justice Minister Patrick Pelissier's statement that officials have received no civilian-casualty reports from the latest operations (a direct, unresolved conflict between figures). Also: Amnesty International has formally asked both governments who has oversight of the ~2,500 Salvadoran troops (most outside GSF/UN monitoring), what rules govern use of force, and how civilians can report abuse -- no answer reported. Confirms Vectus Global (Erik Prince) working alongside Salvadoran/Haitian/UN-backed forces per Al Jazeera, with no chain-of-command or legal framework described for the robot-dog units specifically. FLAGGED SLIGHTLY OUTSIDE the usual 36-48h window (published 30.11.2026) because the casualty-figure conflict bears directly on cadre509's casualty cell and did not surface in this form in prior sweeps."
+    }
+  ]
+}
