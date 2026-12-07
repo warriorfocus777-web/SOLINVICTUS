@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-07",
+  "candidates": [
+    {
+      "title": "Salvadoran troops in Haiti seize critical infrastructure from gangs",
+      "originator": "Al Jazeera Staff, Reuters and The Associated Press (wire), citing Nayib Bukele (X), Haitian National Police, Haitian army statement, PM Alix Didier Fils-Aime, Sophie Rutenbar (Global Initiative Against Transnational Organized Crime)",
+      "publisher": "Al Jazeera",
+      "date": "04.12.2026",
+      "url": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre7", "cadre509"],
+      "cell_hint": ["foreign_force_role", "casualty"],
+      "why_new": "Not in known-URL set. Mostly recaps the already-staged Carrefour power-plant/Admiral Killick Coast Guard base seizure, but adds two items not previously staged: (1) the Haitian army said it retook the National Penitentiary (central Port-au-Prince's largest prison) on Wednesday 03.12.2026, a separate site from Carrefour and from the already-staged Sarthe/airport-area GSF arrests; (2) cumulative stats attributed to Reuters -- gangs control more than 80% of the capital region, nearly 1.5 million people displaced, and more than 22,000 killed in gang-related violence since 2022 -- relevant to cadre509's casualty tracking. No casualty/arrest figures given for the Carrefour or penitentiary operations themselves."
+    },
+    {
+      "title": "Haiti Army Retakes Its Biggest Prison",
+      "originator": "Haitian army statement (03.12.2026); Justice Minister Patrick Pelissier; PM Alix Didier Fils-Aime; citing UNSC Resolution 2793 and US State Dept FTO designation of Viv Ansanm/Gran Grif",
+      "publisher": "The Rio Times",
+      "date": "03.12.2026",
+      "url": "https://riotimesonline.com/haiti-army-retakes-largest-prison-port-au-prince",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre22", "cadre509"],
+      "cell_hint": ["command", "pnh_fadh_role"],
+      "why_new": "Not in known-URL set. Standalone detail on the National Penitentiary retaking first reported alongside the Carrefour operation (see companion Al Jazeera entry staged same day): the army says it will use the prison, empty of inmates since the Viv Ansanm-led 2024 jailbreak, as an 'advance post,' with troops remaining for security work; no inmate-return decision announced. Gives specific figures not elsewhere staged: UNSC Res 2793 (30.09.2025) authorized a Gang Suppression Force ceiling of 5,550 (5,500 uniformed/50 civilian) with an initial 12-month mandate; Viv Ansanm and Gran Grif were designated Foreign Terrorist Organizations by the US State Dept on 02.05.2025. Also notes PM Fils-Aime reopened the State University Hospital of Haiti (HUEH) on 02.12.2026 -- a firmer date than previously staged reporting on the same reopening. CAVEAT: outlet discloses the piece was produced by Rio Times' automated AI newsroom; treat sourcing accordingly and check against a primary army/PNH statement."
+    }
+  ]
+}
