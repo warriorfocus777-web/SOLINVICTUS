@@ -23,7 +23,7 @@
   document.documentElement.classList.add('js');
 </script>
 <!-- the doors open instantly: each instrument is fetched as the pointer moves toward it -->
-<script type="speculationrules">{"prefetch":[{"source":"document","where":{"href_matches":["/sol/","/cadres/","/finance/","/matthieu/"]},"eagerness":"moderate"}]}</script>
+<script type="speculationrules">{"prefetch":[{"source":"document","where":{"href_matches":["/sol/","/cadres/","/finance/","/matthieu/","/socosig/"]},"eagerness":"moderate"}]}</script>
 <style>
 @font-face{font-family:"Outfit";font-weight:300;font-display:swap;src:url(/matthieu/fonts/outfit-latin-300-normal.woff2) format("woff2")}
 @font-face{font-family:"Outfit";font-weight:400;font-display:swap;src:url(/matthieu/fonts/outfit-latin-400-normal.woff2) format("woff2")}
@@ -232,6 +232,10 @@ footer .shell>:last-child{text-align:right}
 .iasc-btn small{display:flex;align-items:center;gap:7px;color:var(--muted);font:500 10px/1.4 var(--ui);letter-spacing:.18em;text-transform:uppercase;transition:color .3s}
 .iasc-btn:hover small,.iasc-btn:focus-visible small{color:var(--accent)}
 .iasc-btn .lk{width:10px;height:10px;opacity:.75;flex:none}
+/* Client work: one sub-logo under the seal, in the same gold as IASC and UNDAC */
+.works{display:flex;justify-content:center;margin:18px 0 6px}
+.socosig-mark{width:46px;height:48px;-webkit-mask:url(/assets/images/socosig-mark.png) center/contain no-repeat;mask:url(/assets/images/socosig-mark.png) center/contain no-repeat}
+.works .work-btn{flex:0 0 auto;min-width:150px}
 @media (max-width:520px){.coord{margin-top:34px}.iasc-door{gap:10px;width:100%}.iasc-btn{min-width:0;flex:1 1 140px;padding:18px 10px 12px}.iasc-btn small{font-size:9px;letter-spacing:.12em}}
 @media (prefers-reduced-motion:reduce){.seal svg,.s-gl circle,.s-prg{transition:none!important}.seal.holding .s-prg{transition:stroke-dashoffset var(--hold,.75s) linear!important}.iasc-door.open .iasc-btn,.seal.nudge svg{animation:none}}
 :focus-visible{outline:2px solid var(--accent);outline-offset:4px}
@@ -417,6 +421,13 @@ footer .shell>:last-child{text-align:right}
         </a>
       </div>
     </section>
+
+    <nav class="works rise" style="--d:1.6s" aria-label="Client work">
+      <a class="iasc-btn work-btn" href="/socosig/" aria-label="SOCOSIG website, preview">
+        <span class="gold-mark socosig-mark" aria-hidden="true"></span>
+        <small>SOCOSIG</small>
+      </a>
+    </nav>
 
   </div>
 </main>
