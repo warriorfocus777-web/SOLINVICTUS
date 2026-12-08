@@ -114,6 +114,9 @@
     Motion.sync();
   }
 
+  /* ---------- preview copies: the version switch keeps the section you are reading ---------- */
+  $$("[data-alt]").forEach(a => a.addEventListener("click", () => { a.href = a.href.split("#")[0] + location.hash; }));
+
   /* ---------- verification console: plays once, holds the verified state, replays on request ---------- */
   function initConsole(root) {
     $$(".console", root).forEach(c => {

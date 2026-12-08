@@ -3,7 +3,7 @@
    Assets (CSS, JS, fonts, images): cache first, refreshed in the background.
    The cache name changes with every release, and old caches are deleted on activation.
    To retire it, deploy a sw.js that only calls self.registration.unregister(). */
-const VERSION = "socosig-ae31fe85f4";
+const VERSION = "socosig-9836b6d36f";
 const CORE = ["./", "en/", "ht/", "offline.html", "assets/site.css", "assets/site.js", "assets/img/logo.webp", "assets/fonts/manrope-latin-wght-normal.woff2", "assets/fonts/ibm-plex-mono-latin-400-normal.woff2"];
 const scope = self.registration.scope;
 

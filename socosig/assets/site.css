@@ -935,3 +935,9 @@ html.menu-open{overflow:hidden}
 .hero--light .path .ico,.hero--light .path .code{color:var(--teal-700)}
 .hero--light .path small{color:var(--text-muted)}
 .hero--light .console{box-shadow:0 30px 70px -36px rgba(10,30,43,.55)}
+
+/* ---------- Preview copies: switch between the dark and light versions ---------- */
+.util .theme-alt{flex:none;gap:8px;padding:0 14px;min-height:34px;border:1px solid var(--navy-line);border-radius:var(--r-pill);font-weight:700;font-size:.8rem;color:#D3E3EA}
+.util .theme-alt:hover{background:var(--navy-800);color:var(--white);text-decoration:none;border-color:var(--teal-300)}
+@media(max-width:600px){.util .theme-alt{padding:0;width:38px;justify-content:center}.util .theme-alt span{display:none}}
+@media(max-width:600px){.util .wrap{gap:var(--s3)}.util .u-wa{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}}
