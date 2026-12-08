@@ -1,0 +1,115 @@
+/* Roboto Flex (SIL Open Font License, see assets/fonts/OFL.txt), self-hosted: no third-party font requests. */
+@font-face { font-family: 'Roboto Flex'; font-style: normal; font-display: swap; font-weight: 100 1000; font-stretch: 25% 151%; src: url('../fonts/roboto-flex-latin.woff2') format('woff2'); }
+
+/*
+ * RB/ERS Knowledge Gateway — design tokens ("OCHA Editorial Intelligence", provisional).
+ *
+ * PROVISIONAL: these values come from the build-pack design specification and are NOT official
+ * OCHA brand specifications. Verify against the current OCHA Brand Portal (brand.unocha.org)
+ * before production. See docs/APPROVALS_REGISTER.md, item B-1/B-2.
+ */
+:root {
+  /* Colour — surfaces */
+  --color-paper: #ffffff;
+  --color-surface: #f2f4f5;
+  --color-surface-2: #e7ebee;
+  --color-rule: #d3dae0;
+  --color-rule-strong: #182b3a;
+
+  /* Colour — text (contrast on #fff: ink 14.6:1, ink-2 8.9:1, ink-3 5.6:1) */
+  --color-ink: #182b3a;
+  --color-ink-2: #3a4c59;
+  --color-ink-3: #56666f;
+  --color-on-accent: #ffffff;
+
+  /* Colour — accent (institutional blue proposal; 5.7:1 on white) */
+  --color-accent: #1769aa;
+  --color-accent-strong: #0f4f84;
+  --color-accent-tint: #e9f2f9;
+
+  /* Colour — status (meaningful distinctions only; always paired with label + glyph) */
+  --status-current-fg: #1c6641;      --status-current-bg: #e5f2eb;
+  --status-forthcoming-fg: #1660a0;  --status-forthcoming-bg: #e9f2f9;
+  --status-superseded-fg: #8a4708;   --status-superseded-bg: #fbefe2;
+  --status-archival-fg: #4b5862;     --status-archival-bg: #eceff1;
+  --status-pending-fg: #6f4c00;      --status-pending-bg: #fff6dc;
+  --status-restricted-fg: #9a1c1c;   --status-restricted-bg: #fbe8e8;
+
+  /* Capability identities (v2 visual concept). Text-safe on white: UNDAC 5.4:1, INSARAG 5.2:1, CMCS 6.0:1, EER 5.4:1.
+     Always paired with the capability's name; never colour alone. Provisional — brand review B-2. */
+  --cap-undac: #1b6fb5;   --cap-undac-tint: #e8f1f9;   --cap-undac-bright: #6fb4f0;
+  --cap-insarag: #c2410c; --cap-insarag-tint: #fcede4; --cap-insarag-bright: #ff9a5c;
+  --cap-cmcs: #5f6a24;    --cap-cmcs-tint: #f0f2e2;    --cap-cmcs-bright: #c6d36a;
+  --cap-eer: #0b7a65;     --cap-eer-tint: #e1f3ee;     --cap-eer-bright: #5fd6b8;
+
+  /* Deep surface for imagery and footer (not a dark UI theme) */
+  --color-deep: #0c1522;
+  --color-deep-2: #142133;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --shadow-lift: 0 30px 60px -30px rgba(12, 21, 34, 0.45), 0 8px 20px -12px rgba(12, 21, 34, 0.25);
+
+  /* Focus — 3px ring, >= 3:1 against paper and surface */
+  --focus-color: #1769aa;
+  --focus-ring: 0 0 0 2px var(--color-paper), 0 0 0 5px var(--focus-color);
+
+  /* Typography — Roboto is a provisional recommendation only */
+  --font-sans: "Roboto Flex", "Roboto", system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Roboto Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --text-xs: 0.8125rem;   /* 13px — metadata labels */
+  --text-sm: 0.875rem;    /* 14px */
+  --text-base: 1.0625rem; /* 17px — body */
+  --text-md: 1.1875rem;   /* 19px */
+  --text-lg: 1.375rem;    /* 22px */
+  --text-xl: 1.75rem;     /* 28px */
+  --text-2xl: 2.25rem;    /* 36px */
+  --text-3xl: clamp(2.375rem, 1.6rem + 3.2vw, 4rem); /* editorial display */
+
+  --leading-tight: 1.15;
+  --leading-snug: 1.3;
+  --leading-body: 1.6;
+  --tracking-label: 0.08em;
+
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-bold: 700;
+
+  /* Spacing — 4px base */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+
+  /* Borders — square, editorial; minimal radius */
+  --radius-0: 0;
+  --radius-1: 2px;
+  --border-hair: 1px solid var(--color-rule);
+  --border-strong: 2px solid var(--color-rule-strong);
+
+  /* Layout */
+  --measure: 68ch;
+  --container: 76rem;
+  --gutter: clamp(1rem, 0.5rem + 2.4vw, 2.5rem);
+  --header-h: 4.25rem;
+
+  /* Motion */
+  --dur-fast: 120ms;
+  --dur-base: 180ms;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* Breakpoints (reference — CSS custom properties cannot be used in media queries):
+ *   --bp-sm: 36rem (576px)   --bp-md: 48rem (768px)
+ *   --bp-lg: 64rem (1024px)  --bp-xl: 80rem (1280px)
+ */
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-fast: 0ms; --dur-base: 0ms; }
+}

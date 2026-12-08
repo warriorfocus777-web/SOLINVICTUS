@@ -23,7 +23,7 @@
   document.documentElement.classList.add('js');
 </script>
 <!-- the doors open instantly: each instrument is fetched as the pointer moves toward it -->
-<script type="speculationrules">{"prefetch":[{"source":"document","where":{"href_matches":["/sol/","/cadres/","/finance/","/matthieu/","/socosig/"]},"eagerness":"moderate"}]}</script>
+<script type="speculationrules">{"prefetch":[{"source":"document","where":{"href_matches":["/sol/","/cadres/","/finance/","/matthieu/","/socosig/","/sol/undac/"]},"eagerness":"moderate"}]}</script>
 <style>
 @font-face{font-family:"Outfit";font-weight:300;font-display:swap;src:url(/matthieu/fonts/outfit-latin-300-normal.woff2) format("woff2")}
 @font-face{font-family:"Outfit";font-weight:400;font-display:swap;src:url(/matthieu/fonts/outfit-latin-400-normal.woff2) format("woff2")}
@@ -190,7 +190,7 @@ footer .shell>:last-child{text-align:right}
   .door::before,.go span,.emb,.emb-sol .rays,.author .mono{transition:none}
 }
 
-/* IASC and UNDAC — a sealed pair: press and hold the seal to open the two doors */
+/* IASC, UNDAC and SOCOSIG behind one seal: press and hold to open the doors */
 .coord{display:flex;flex-direction:column;align-items:center;margin:46px 0 8px;min-height:150px}
 .seal{position:relative;display:none;flex-direction:column;align-items:center;gap:8px;padding:6px 18px 4px;border:0;background:none;color:var(--accent);cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 .js .seal{display:flex}
@@ -220,7 +220,7 @@ footer .shell>:last-child{text-align:right}
 .js .iasc-door{display:none}
 .js .iasc-door.open{display:flex}
 .iasc-door.open .iasc-btn{animation:doorIn 1s var(--ease) both}
-.iasc-door.open .iasc-btn:nth-child(2){animation-delay:.12s}
+.iasc-door.open .iasc-btn:nth-child(2){animation-delay:.12s}.iasc-door.open .iasc-btn:nth-child(3){animation-delay:.24s}
 .iasc-door.still .iasc-btn{animation:none}
 @keyframes doorIn{from{opacity:0;transform:translateY(12px) scale(.97);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
 .iasc-btn{display:inline-flex;flex-direction:column;align-items:center;justify-content:space-between;gap:12px;min-width:178px;padding:20px 20px 13px;border:1px solid var(--line);background:rgba(0,0,0,.22);text-decoration:none;transition:border-color .3s,background .3s,transform .5s var(--ease)}
@@ -232,12 +232,18 @@ footer .shell>:last-child{text-align:right}
 .iasc-btn small{display:flex;align-items:center;gap:7px;color:var(--muted);font:500 10px/1.4 var(--ui);letter-spacing:.18em;text-transform:uppercase;transition:color .3s}
 .iasc-btn:hover small,.iasc-btn:focus-visible small{color:var(--accent)}
 .iasc-btn .lk{width:10px;height:10px;opacity:.75;flex:none}
-/* Client work: one sub-logo under the seal, in the same gold as IASC and UNDAC */
-.works{display:flex;justify-content:center;margin:18px 0 6px}
+/* UNDAC: one door holding the UNDAC sites */
+.undac-group{justify-content:flex-start;min-width:236px;cursor:default}
+.undac-group:hover,.undac-group:focus-within{transform:none}
+.undac-group:focus-within{border-color:var(--line-strong)}
+.u-links{list-style:none;margin:2px 0 0;padding:10px 0 0;border-top:1px solid var(--line);width:100%;display:grid;gap:2px}
+.u-links a{display:block;padding:8px 6px;color:var(--text);opacity:.86;text-decoration:none;font:500 12px/1.35 var(--ui);letter-spacing:.06em;text-align:center;transition:color .3s,opacity .3s,background .3s}
+.u-links a:hover,.u-links a:focus-visible{color:var(--accent);opacity:1;background:rgba(201,168,108,.06)}
+/* Client work: SOCOSIG sits behind the same seal, in the same gold as IASC and UNDAC */
 .socosig-mark{width:56px;height:58px;-webkit-mask:url(/assets/images/socosig-mark-hd.png) center/contain no-repeat;mask:url(/assets/images/socosig-mark-hd.png) center/contain no-repeat}
-.works .work-btn{flex:0 0 auto;min-width:150px;background:rgba(8,6,4,.72)}
-.works .work-btn:hover,.works .work-btn:focus-visible{background:rgba(24,19,10,.82)}
-@media (max-width:520px){.coord{margin-top:34px}.iasc-door{gap:10px;width:100%}.iasc-btn{min-width:0;flex:1 1 140px;padding:18px 10px 12px}.iasc-btn small{font-size:9px;letter-spacing:.12em}}
+.iasc-door .work-btn{background:rgba(8,6,4,.72)}
+.iasc-door .work-btn:hover,.iasc-door .work-btn:focus-visible{background:rgba(24,19,10,.82)}
+@media (max-width:520px){.coord{margin-top:34px}.iasc-door{gap:10px;width:100%}.iasc-btn{min-width:0;flex:1 1 140px;padding:18px 10px 12px}.iasc-btn small{font-size:9px;letter-spacing:.12em}.undac-group{order:-1;flex:1 1 100%}.u-links a{font-size:13px;padding:10px 6px}}
 @media (prefers-reduced-motion:reduce){.seal svg,.s-gl circle,.s-prg{transition:none!important}.seal.holding .s-prg{transition:stroke-dashoffset var(--hold,.75s) linear!important}.iasc-door.open .iasc-btn,.seal.nudge svg{animation:none}}
 :focus-visible{outline:2px solid var(--accent);outline-offset:4px}
 
@@ -400,7 +406,7 @@ footer .shell>:last-child{text-align:right}
       </li>
     </ul>
 
-    <section class="coord rise" style="--d:1.48s" aria-label="Humanitarian coordination: IASC and UNDAC">
+    <section class="coord rise" style="--d:1.48s" aria-label="Coordination and client work: IASC, UNDAC and SOCOSIG">
       <button class="seal" id="seal" type="button" aria-expanded="false" aria-controls="coordDoors" aria-describedby="sealHint">
         <svg viewBox="0 0 120 120" aria-hidden="true">
           <circle class="s-out" cx="60" cy="60" r="57"/>
@@ -416,19 +422,22 @@ footer .shell>:last-child{text-align:right}
           <span class="gold-mark iasc-mark" aria-hidden="true"></span>
           <small><svg class="lk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="1"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>IASC</small>
         </a>
-        <a class="iasc-btn" href="/sol/undac/kenya-2026/" aria-label="UNDAC (password required)">
+        <div class="iasc-btn undac-group" role="group" aria-labelledby="undacGroupLbl">
           <span class="gold-mark undac-mark" aria-hidden="true"></span>
-          <small><svg class="lk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="1"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>UNDAC</small>
+          <small id="undacGroupLbl"><svg class="lk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="1"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>UNDAC</small>
+          <ul class="u-links">
+            <li><a href="/sol/undac/kenya-2026/" aria-label="UNDAC Induction Course, Kenya 2026 (password required)">Induction Course · Kenya 2026</a></li>
+            <li><a href="/sol/undac/gateway/" aria-label="UNDAC Knowledge Gateway (password required)">Knowledge Gateway</a></li>
+            <li><a href="/sol/undac/gateway-eer/" aria-label="UNDAC and EER Knowledge Gateway (password required)">Gateway with EER</a></li>
+            <li><a href="/sol/undac/partners/" aria-label="UNDAC operational partners (password required)">Operational partners</a></li>
+          </ul>
+        </div>
+        <a class="iasc-btn work-btn" href="/socosig/" aria-label="SOCOSIG website, preview">
+          <span class="gold-mark socosig-mark" aria-hidden="true"></span>
+          <small>SOCOSIG</small>
         </a>
       </div>
     </section>
-
-    <nav class="works rise" style="--d:1.6s" aria-label="Client work">
-      <a class="iasc-btn work-btn" href="/socosig/" aria-label="SOCOSIG website, preview">
-        <span class="gold-mark socosig-mark" aria-hidden="true"></span>
-        <small>SOCOSIG</small>
-      </a>
-    </nav>
 
   </div>
 </main>

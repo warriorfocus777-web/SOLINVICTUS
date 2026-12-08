@@ -1,0 +1,349 @@
+{
+  "generated": "2026-12-08",
+  "mode": "review",
+  "count": 11,
+  "records": [
+    {
+      "id": "jeu-response-factsheet-2019",
+      "title": "Environmental emergency response: JEU factsheet (November 2019)",
+      "description": "How affected governments request environmental emergency assistance from the Joint UNEP/OCHA Environment Unit, what it costs (nothing), how fast experts mobilise, and how they deploy: within UNDAC teams or on standalone missions.",
+      "keywords": [
+        "request assistance",
+        "JEU",
+        "UNDAC",
+        "48 hours",
+        "environmental experts",
+        "roster",
+        "factsheet"
+      ],
+      "issuer": "Joint UNEP/OCHA Environment Unit (JEU)",
+      "edition": "November 2019",
+      "date": "2019-11",
+      "capability": [
+        "EER",
+        "UNDAC"
+      ],
+      "type": "technical-reference",
+      "language": [
+        "en"
+      ],
+      "authority": "supplementary",
+      "status": "pending-verification",
+      "topics": [
+        "international-assistance",
+        "environmental-assessment",
+        "deployment-readiness"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bahamas-dorian-2019",
+      "title": "The Bahamas: rapid assessment of acute environmental risks after Hurricane Dorian (2019)",
+      "description": "Report of the environmental response after Hurricane Dorian, during the UNDAC deployment of 8 to 28 September 2019: disaster waste, oil spill risks and damaged hazardous facilities on Abaco and Grand Bahama, with recommendations to the authorities.",
+      "keywords": [
+        "Bahamas",
+        "Hurricane Dorian",
+        "2019",
+        "UNDAC",
+        "oil spill",
+        "mission report"
+      ],
+      "issuer": "Not stated on the page (JEU is the likely source)",
+      "edition": "",
+      "date": "2019",
+      "capability": [
+        "EER",
+        "UNDAC"
+      ],
+      "type": "case-study",
+      "language": [
+        "en"
+      ],
+      "authority": "supplementary",
+      "status": "pending-verification",
+      "topics": [
+        "environmental-assessment",
+        "hazardous-materials",
+        "disaster-waste"
+      ],
+      "featured": false
+    },
+    {
+      "id": "insarag-guidance-notes",
+      "title": "INSARAG Guidance Notes",
+      "description": "Issuer section that groups INSARAG-endorsed checklists, guideline annexes, forms and manuals, including UNDAC, OSOCC, VOSOCC, UC and ICMS handbooks.",
+      "keywords": [
+        "guidance notes",
+        "checklists",
+        "forms",
+        "manuals",
+        "annexes",
+        "OSOCC",
+        "VOSOCC",
+        "ICMS",
+        "IRNAP"
+      ],
+      "issuer": "INSARAG Secretariat (OCHA)",
+      "edition": "",
+      "date": "",
+      "capability": [
+        "INSARAG",
+        "UNDAC"
+      ],
+      "type": "collection",
+      "language": [
+        "en"
+      ],
+      "authority": "endorsed-guidance",
+      "status": "pending-verification",
+      "topics": [
+        "usar",
+        "classification",
+        "osocc",
+        "coordination"
+      ],
+      "featured": false
+    },
+    {
+      "id": "undac-handbook-8e",
+      "title": "UNDAC Handbook, 8th Edition",
+      "description": "Reference guide for UNDAC team members before and during missions to disasters and emergencies. The 8th edition was published online in 2024; the issuer describes this as the extensive online version.",
+      "keywords": [
+        "UNDAC",
+        "handbook",
+        "mission",
+        "field guide",
+        "OSOCC",
+        "assessment and analysis",
+        "8th edition"
+      ],
+      "issuer": "OCHA — Emergency Response Section (ERS)",
+      "edition": "8th edition, Version 2 (June 2024)",
+      "date": "2024-06",
+      "capability": [
+        "UNDAC"
+      ],
+      "type": "handbook",
+      "language": [
+        "en"
+      ],
+      "authority": "official-handbook",
+      "status": "pending-verification",
+      "topics": [
+        "coordination",
+        "assessment",
+        "osocc",
+        "deployment-readiness"
+      ],
+      "featured": true
+    },
+    {
+      "id": "undac-handbook-8e-short",
+      "title": "UNDAC Handbook, 8th Edition — Short Version",
+      "description": "Condensed edition of the UNDAC Handbook that highlights the material the issuer considers most essential for a generic UNDAC mission.",
+      "keywords": [
+        "UNDAC",
+        "handbook",
+        "short version",
+        "pocket",
+        "mission essentials"
+      ],
+      "issuer": "OCHA — Emergency Response Section (ERS)",
+      "edition": "8th edition, short version",
+      "date": "",
+      "capability": [
+        "UNDAC"
+      ],
+      "type": "handbook",
+      "language": [
+        "en"
+      ],
+      "authority": "official-handbook",
+      "status": "pending-verification",
+      "topics": [
+        "coordination",
+        "deployment-readiness"
+      ],
+      "featured": false
+    },
+    {
+      "id": "undac-resources",
+      "title": "UNDAC Resources — training and useful links",
+      "description": "Issuer resource page that lists mandatory and recommended training for UNDAC members, a course catalogue and useful reference links.",
+      "keywords": [
+        "UNDAC",
+        "mandatory training",
+        "course catalogue",
+        "BSAFE",
+        "recommended trainings"
+      ],
+      "issuer": "OCHA — UNDAC website",
+      "edition": "",
+      "date": "",
+      "capability": [
+        "UNDAC"
+      ],
+      "type": "collection",
+      "language": [
+        "en"
+      ],
+      "authority": "supplementary",
+      "status": "pending-verification",
+      "topics": [
+        "deployment-readiness"
+      ],
+      "featured": false
+    },
+    {
+      "id": "undac-knowledge-base",
+      "title": "UNDAC Knowledge Base",
+      "description": "Knowledge-base space for UNDAC hosted on OCHA's knowledge platform. Listed in the initial authoritative source register; access conditions are not yet confirmed.",
+      "keywords": [
+        "UNDAC",
+        "knowledge base",
+        "wiki",
+        "toolbox"
+      ],
+      "issuer": "OCHA",
+      "edition": "",
+      "date": "",
+      "capability": [
+        "UNDAC"
+      ],
+      "type": "collection",
+      "language": [
+        "en"
+      ],
+      "authority": "supplementary",
+      "status": "pending-verification",
+      "topics": [
+        "coordination",
+        "deployment-readiness"
+      ],
+      "featured": false
+    },
+    {
+      "id": "undac-induction-course",
+      "title": "UNDAC Induction Course",
+      "description": "Course page on OCHA's operational-partners learning site that describes the UNDAC Induction Course, which prepares national experts, OCHA staff and humanitarian staff to deploy on UNDAC missions.",
+      "keywords": [
+        "UNDAC",
+        "induction",
+        "course",
+        "certification",
+        "training"
+      ],
+      "issuer": "OCHA — operational partners learning site (dialoguing.org)",
+      "edition": "",
+      "date": "",
+      "capability": [
+        "UNDAC"
+      ],
+      "type": "training",
+      "language": [
+        "en"
+      ],
+      "authority": "training-material",
+      "status": "pending-verification",
+      "topics": [
+        "deployment-readiness",
+        "coordination"
+      ],
+      "featured": false
+    },
+    {
+      "id": "welcome-to-ocha",
+      "title": "Welcome to OCHA — online course",
+      "description": "Self-paced online course about OCHA, offered to OCHA partners through the DisasterReady platform. ReliefWeb's training listing recommends it for UNDAC members and other operational partners.",
+      "keywords": [
+        "OCHA",
+        "induction",
+        "e-learning",
+        "DisasterReady",
+        "orientation"
+      ],
+      "issuer": "OCHA (via DisasterReady)",
+      "edition": "",
+      "date": "",
+      "capability": [
+        "UNDAC"
+      ],
+      "type": "training",
+      "language": [
+        "en",
+        "ar"
+      ],
+      "authority": "training-material",
+      "status": "pending-verification",
+      "topics": [
+        "coordination",
+        "deployment-readiness"
+      ],
+      "featured": false
+    },
+    {
+      "id": "prep-course",
+      "title": "Preparedness and Response Effectiveness Programme (PREP+) Course",
+      "description": "Course page describing a training programme centred on OCHA Surge, UNDAC, INSARAG and UN-CMCoord, for responders from OCHA, the wider UN and partner organisations.",
+      "keywords": [
+        "PREP",
+        "PREP+",
+        "preparedness",
+        "response effectiveness",
+        "surge",
+        "course"
+      ],
+      "issuer": "OCHA — operational partners learning site (dialoguing.org)",
+      "edition": "",
+      "date": "",
+      "capability": [
+        "UNDAC",
+        "INSARAG",
+        "CMCS"
+      ],
+      "type": "training",
+      "language": [
+        "en"
+      ],
+      "authority": "training-material",
+      "status": "pending-verification",
+      "topics": [
+        "coordination",
+        "civil-military",
+        "deployment-readiness"
+      ],
+      "featured": false
+    },
+    {
+      "id": "osocc-operations-course",
+      "title": "OSOCC Operations Course",
+      "description": "Course page for on-site operations coordination training. It names target groups from strategic users to OSOCC generalists (such as UNDAC members) and operations specialists (such as USAR and UN-CMCoord coordinators).",
+      "keywords": [
+        "OSOCC",
+        "on-site operations coordination centre",
+        "course",
+        "USAR coordination"
+      ],
+      "issuer": "OCHA — operational partners learning site (dialoguing.org)",
+      "edition": "",
+      "date": "",
+      "capability": [
+        "UNDAC",
+        "INSARAG",
+        "CMCS"
+      ],
+      "type": "training",
+      "language": [
+        "en"
+      ],
+      "authority": "training-material",
+      "status": "pending-verification",
+      "topics": [
+        "osocc",
+        "coordination",
+        "usar"
+      ],
+      "featured": false
+    }
+  ]
+}
