@@ -43,7 +43,29 @@
       "lang": "en",
       "desk_hint": ["cadre509", "cadre22"],
       "cell_hint": ["casualty", null],
-      "why_new": "Not in known-URL set. Headline (search-indexed, page not directly readable) describes a civilian-harm angle not yet staged under this operation: gangs allegedly preventing Carrefour residents from fleeing and seizing their properties as security forces advance -- a reprisal/retaliation dynamic against civilians distinct from the force-on-force casualty and infrastructure-seizure reporting already staged, and potentially relevant to cadre509's casualty/accountability tracking. CAVEAT: automated fetch was refused by the site's robots.txt (same block as the companion Haitian Times entry above); staged on headline alone pending a human reading the full piece -- no figures, dates for the reprisals, or named sources can be confirmed from this entry."
+      "why_new": "Not in known-URL set. Headline (search-indexed, page not directly readable) describes a civilian-harm angle not yet staged under this operation: gangs allegedly preventing Carrefour residents from fleeing and taking over their properties as security forces advance. CAVEAT: automated fetch was refused by the site's robots.txt (same block as the companion Haitian Times entry above), so this is staged on headline alone. UPDATE: the same core 'residents trapped in Carrefour' story was independently confirmed via two other outlets this run (see the two entries directly below) -- those two DO NOT corroborate this headline's specific 'take over properties' claim; treat that detail as unverified pending a human reading this page directly."
+    },
+    {
+      "title": "Carrefour Residents Trapped Amid Gang Battle",
+      "originator": "Mateo Cruz / The Rio Times, citing Rezonodwes, WTOP, Al Jazeera, Le Nouvelliste, AlterPresse, UN News; Nayib Bukele; PM Alix Didier Fils-Aime; El Salvador VP Felix Ulloa; Sophie Rutenbar (GI-TOC); IOM Haiti chief Gregoire Goodstein",
+      "publisher": "The Rio Times",
+      "date": "07.12.2026",
+      "url": "https://www.riotimesonline.com/carrefour-haiti-residents-trapped-gang-offensive/",
+      "lang": "en",
+      "desk_hint": ["cadre509", "cadre22", "cadre7"],
+      "cell_hint": ["casualty", "foreign_force_role"],
+      "why_new": "Not in known-URL set; independently fetched (not robots-blocked), giving verified detail on the civilian-trapped angle flagged by the blocked Haitian Times headline above. New, not-previously-staged specifics: (1) residents (per Rezonodwes) say provisions are running out as of 07.12.2026 and accuse gangs of blocking them from leaving Carrefour -- the article flags this accusation as unconfirmed; no property-seizure claim appears here. (2) El Salvador VP Felix Ulloa says the Dominican Republic approved a donation of five armoured vehicles for the Salvadoran contingent (no delivery date). (3) Names the private military contractor Vectus Global (Erik Prince) as explicitly stated by Bukele to have joined the Carrefour assault alongside Haitian/Salvadoran forces -- GSF is notably NOT named by Bukele in this account. (4) Names the gang (Ti Bois, led by 'Krisla') controlling Carrefour per Sophie Rutenbar (GI-TOC), who says 'this is not something that we want to see longer term.' (5) IOM Haiti chief Gregoire Goodstein, quoted pre-assault: 'numbers alone do not capture the human cost of this crisis' -- relevant to cadre509 accountability framing. (6) Repeats the 1.5M displaced / 283,000 forced-returns figures (already staged via the companion Rio Times entry above) plus a new one: 171,000+ returned to home communities as of September. CAVEAT: same Rio Times 'automated AI newsroom' disclosure footer as the companion entry; casualty/departure totals for Carrefour itself are explicitly described by the outlet as unclear."
+    },
+    {
+      "title": "Haiti - Insecurite: les habitants de Carrefour pris au piege entre la menace des gangs et les operations securitaires",
+      "originator": "Yves Cajuste / YPM, InfoHaiti.net",
+      "publisher": "InfoHaiti.net",
+      "date": "07.12.2026",
+      "url": "https://www.infohaiti.net/haiti-insecurite-les-habitants-de-carrefour-pris-au-piege-entre-la-menace-des-gangs-et-les-operations-securitaires/",
+      "lang": "fr",
+      "desk_hint": ["cadre509", "cadre22"],
+      "cell_hint": ["casualty", null],
+      "why_new": "Not in known-URL set; independently fetched (not robots-blocked). Short, locally-sourced (Carrefour dateline) French-language item not previously staged, corroborating the residents-trapped picture above and adding one detail neither English-language source gives: per unattributed 'informations disponibles,' gang members in Carrefour are reported seeking to use residents as human shields to complicate security operations -- flagged by the outlet itself as unconfirmed. No gang name, casualty/arrest/displacement figures, or named officials/quotes given. Confirms only that Salvadoran troops are deployed in Carrefour 'aux cotes' of Haitian police to retake gang-held areas; no FAdH or GSF mention."
     }
   ]
 }
