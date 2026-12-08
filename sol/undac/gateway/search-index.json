@@ -5,8 +5,8 @@
   "records": [
     {
       "id": "jeu-response-factsheet-2019",
-      "title": "Environmental emergency response: JEU factsheet (November 2019)",
-      "description": "How affected governments request environmental emergency assistance from the Joint UNEP/OCHA Environment Unit, what it costs (nothing), how fast experts mobilise, and how they deploy: within UNDAC teams or on standalone missions.",
+      "title": "Emergency response services: JEU factsheet (November 2019)",
+      "description": "How affected governments request environmental emergency assistance from the JEU, the five-step deployment process from request to handover, costs (none to the requesting country), timings, the expertise available, and how experts deploy: within UNDAC teams or on standalone missions.",
       "keywords": [
         "request assistance",
         "JEU",
@@ -25,7 +25,9 @@
       ],
       "type": "technical-reference",
       "language": [
-        "en"
+        "en",
+        "fr",
+        "es"
       ],
       "authority": "supplementary",
       "status": "pending-verification",

@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-08",
   "mode": "review",
-  "count": 20,
+  "count": 21,
   "records": [
     {
       "id": "ee-guidelines-2e",
@@ -182,7 +182,7 @@
     {
       "id": "unep-eer-overview",
       "title": "Readiness and response to environmental emergencies (UNEP topic page)",
-      "description": "UNEP's overview of how the Joint UNEP/OCHA Environment Unit supports readiness and response to environmental emergencies, with links to its tools, networks and training.",
+      "description": "UNEP's overview of environmental emergency readiness and response: the JEU's work at global, regional and national levels, its 15+ networks, tools (FEAT, Disaster Waste Management Guidelines, NEAT+), the Environmental Emergencies Guidelines and training.",
       "keywords": [
         "UNEP",
         "JEU",
@@ -240,8 +240,8 @@
     },
     {
       "id": "jeu-response-factsheet-2019",
-      "title": "Environmental emergency response: JEU factsheet (November 2019)",
-      "description": "How affected governments request environmental emergency assistance from the Joint UNEP/OCHA Environment Unit, what it costs (nothing), how fast experts mobilise, and how they deploy: within UNDAC teams or on standalone missions.",
+      "title": "Emergency response services: JEU factsheet (November 2019)",
+      "description": "How affected governments request environmental emergency assistance from the JEU, the five-step deployment process from request to handover, costs (none to the requesting country), timings, the expertise available, and how experts deploy: within UNDAC teams or on standalone missions.",
       "keywords": [
         "request assistance",
         "JEU",
@@ -260,7 +260,9 @@
       ],
       "type": "technical-reference",
       "language": [
-        "en"
+        "en",
+        "fr",
+        "es"
       ],
       "authority": "supplementary",
       "status": "pending-verification",
@@ -329,6 +331,37 @@
       "topics": [
         "deployment-readiness",
         "environmental-assessment"
+      ],
+      "featured": false
+    },
+    {
+      "id": "jeu-factsheet-current",
+      "title": "Joint UNEP/OCHA Environment Unit: factsheet",
+      "description": "Overview of the JEU's services: 48-hour deployment of environmental experts at no cost to affected countries, remote assessment, expert training, online learning, tools such as FEAT, NEAT+ and the Disaster Waste Management Guidelines, and coordination through the Environment and Humanitarian Action Network.",
+      "keywords": [
+        "JEU",
+        "factsheet",
+        "services",
+        "EHAN",
+        "EEC",
+        "EHA Connect"
+      ],
+      "issuer": "Joint UNEP/OCHA Environment Unit (JEU)",
+      "edition": "",
+      "date": "",
+      "capability": [
+        "EER"
+      ],
+      "type": "technical-reference",
+      "language": [
+        "en"
+      ],
+      "authority": "supplementary",
+      "status": "pending-verification",
+      "topics": [
+        "environmental-assessment",
+        "deployment-readiness",
+        "international-assistance"
       ],
       "featured": false
     },

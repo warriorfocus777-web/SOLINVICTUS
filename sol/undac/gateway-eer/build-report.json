@@ -2,11 +2,11 @@
   "generated": "2026-12-08",
   "mode": "review",
   "out": "dist-undac-eer",
-  "pages": 29,
-  "published_records": 20,
+  "pages": 30,
+  "published_records": 21,
   "excluded_records": [],
   "status_counts": {
-    "pending-verification": 20
+    "pending-verification": 21
   },
   "warnings": [
     "[oslo-guidelines] No content owner assigned (required before production).",
@@ -33,6 +33,7 @@
     "[jeu-response-factsheet-2019] No content owner assigned (required before production).",
     "[bahamas-dorian-2019] No content owner assigned (required before production).",
     "[eet-training] No content owner assigned (required before production).",
+    "[jeu-factsheet-current] No content owner assigned (required before production).",
     "[insarag-guidelines-2020] No content owner assigned (required before production).",
     "[insarag-2020-vol1] No content owner assigned (required before production).",
     "[insarag-2020-vol2a] No content owner assigned (required before production).",
