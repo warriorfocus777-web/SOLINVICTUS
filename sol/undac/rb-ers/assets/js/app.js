@@ -443,8 +443,12 @@
       items.forEach(function (li) { var ok = (!year || li.getAttribute('data-year') === year) && (!kind || li.getAttribute('data-kind') === kind); li.hidden = !ok; if (ok) n++; });
       bars.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-year') === year)); });
       kinds.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-kind') === kind)); });
+      if ((year || kind) && list) { list.classList.remove('is-collapsed'); if (more) more.hidden = true; }
       count.textContent = (year || kind) ? 'Showing ' + n + ' of ' + items.length + ' missions' : items.length + ' missions';
     };
+    // On small screens the full list is long: show the first eight until the reader asks for all.
+    var list = $('.kb-mlist', sec), more = $('.kb-mmore', sec);
+    if (more) { more.hidden = false; more.addEventListener('click', function () { list.classList.remove('is-collapsed'); more.setAttribute('aria-expanded', 'true'); more.hidden = true; }); }
     bars.forEach(function (b) { b.addEventListener('click', function () { var y = b.getAttribute('data-year'); year = year === y ? '' : y; apply(); }); });
     kinds.forEach(function (b) { b.addEventListener('click', function () { kind = b.getAttribute('data-kind'); apply(); }); });
     apply();
