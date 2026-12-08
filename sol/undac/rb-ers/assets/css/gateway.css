@@ -1322,3 +1322,40 @@ a.cap-tag:hover { color: var(--color-paper); background: var(--cap); }
   .kb-mlist.is-collapsed > li:nth-child(n+9) { display: none; }
   .kb-mlist.is-collapsed ~ .kb-mmore:not([hidden]) { display: inline-flex; }
 }
+
+/* ---------- Spacing and presentation fixes (Dec 2026) ---------- */
+/* Source notes: the draft flag sits on its own line so the citation reads cleanly. */
+.src-note { margin-top: var(--space-4); line-height: 1.6; }
+.src-note .draft-flag { display: flex; width: fit-content; margin-bottom: var(--space-2); }
+/* Headings that directly precede body text get a consistent gap. */
+.course-banner h2 + p, .kb-temple__title + .kb-temple__cols { margin-top: var(--space-2); }
+.kb-temple__cols { padding-top: var(--space-7); }
+/* Mission legend: keep each swatch with its label. */
+.kb-legend__i { display: inline-flex; align-items: center; gap: var(--space-2); white-space: nowrap; }
+.kb-legend .kb-key { flex: none; }
+@media (max-width: 30rem) { .kb-legend__i { white-space: normal; } }
+.kb-mcount { margin-left: auto; }
+@media (max-width: 30rem) { .kb-mcount { flex-basis: 100%; margin-left: 0; } }
+/* Plain bulleted lists in prose: room between multi-line items. */
+main .prose li + li, main section ul:not([class]) > li + li, main section ol:not([class]) > li + li { margin-top: var(--space-2); }
+/* Pathway steps when the status is said once above. */
+.list-status--sm { font-size: var(--text-xs); margin: var(--space-3) 0 var(--space-2); gap: var(--space-2); }
+.steps--plain li { grid-template-columns: 2rem 1fr; }
+@media (max-width: 40rem) {
+  .steps li { grid-template-columns: 1.5rem 1fr; }
+  .steps li > .status { grid-column: 2; justify-self: start; margin-top: var(--space-1); }
+}
+/* Partner notice: keep the reading measure. */
+.pnotice p { max-width: 75ch; }
+/* Hero: align copy with the page grid on wide screens, and keep it legible over bright photos. */
+.panel.is-open .panel__scrim, .panel__scrim { background:
+  linear-gradient(90deg, rgba(8,14,24,0.72) 0%, rgba(8,14,24,0.35) 42%, rgba(8,14,24,0) 70%),
+  linear-gradient(180deg, rgba(8,14,24,0.1) 0%, rgba(8,14,24,0) 28%, rgba(8,14,24,0.55) 58%, rgba(8,14,24,0.93) 100%); }
+@media (min-width: 64rem) {
+  .js .panel__body { max-width: none; padding-left: max(var(--space-7), calc((100vw - var(--container)) / 2 + var(--gutter))); }
+  .js .panel__body > * { max-width: 46rem; }
+}
+@media (max-width: 48rem) {
+  .panel__scrim { background: linear-gradient(180deg, rgba(8,14,24,0.4) 0%, rgba(8,14,24,0.62) 30%, rgba(8,14,24,0.92) 70%, rgba(8,14,24,0.96) 100%); }
+  .panel__name { text-shadow: 0 1px 2px rgba(0,0,0,.5); }
+}
