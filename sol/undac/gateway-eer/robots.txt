@@ -1,3 +1,0 @@
-# Review build: not approved for indexing.
-User-agent: *
-Disallow: /
