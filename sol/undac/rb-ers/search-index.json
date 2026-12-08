@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-08",
   "mode": "review",
-  "count": 21,
+  "count": 27,
   "records": [
     {
       "id": "ee-guidelines-2e",
@@ -494,7 +494,7 @@
     {
       "id": "undac-knowledge-base",
       "title": "UNDAC Knowledge Base",
-      "description": "Knowledge-base space for UNDAC hosted on OCHA's knowledge platform. Listed in the initial authoritative source register; access conditions are not yet confirmed.",
+      "description": "OCHA's public knowledge base for the UNDAC system: about UNDAC and its network, the Advisory Board, news, resources and guidance notes, the Handbook chapter by chapter, and an Environment and Emergencies section.",
       "keywords": [
         "UNDAC",
         "knowledge base",
@@ -639,6 +639,174 @@
         "osocc",
         "coordination",
         "usar"
+      ],
+      "featured": false
+    },
+    {
+      "id": "undac-policy-guidance-notes",
+      "title": "UNDAC Policy and Guidance Notes",
+      "description": "Concise notes on the foundations of the UNDAC system: the concept note, terms of reference for national and operational focal points, responsibilities of organisations and of governments, selection and induction criteria for national members, and the Advisory Board terms of reference. Most are also in French.",
+      "keywords": [
+        "concept note",
+        "focal points",
+        "terms of reference",
+        "selection criteria",
+        "Advisory Board"
+      ],
+      "issuer": "OCHA Emergency Response Section (UNDAC)",
+      "edition": "May 2025",
+      "date": "2025-05",
+      "capability": [
+        "UNDAC"
+      ],
+      "type": "collection",
+      "language": [
+        "en",
+        "fr"
+      ],
+      "authority": "official-handbook",
+      "status": "pending-verification",
+      "topics": [
+        "coordination",
+        "deployment-readiness",
+        "policy-framework"
+      ],
+      "featured": false
+    },
+    {
+      "id": "this-is-undac-2025",
+      "title": "This is UNDAC: the UN Disaster Assessment and Coordination system (2025)",
+      "description": "OCHA's 2025 overview brochure on what UNDAC is, how and when it deploys, and who is part of the network.",
+      "keywords": [
+        "brochure",
+        "overview",
+        "This is UNDAC"
+      ],
+      "issuer": "OCHA Emergency Response Section (UNDAC)",
+      "edition": "2025",
+      "date": "2025",
+      "capability": [
+        "UNDAC"
+      ],
+      "type": "technical-reference",
+      "language": [
+        "en"
+      ],
+      "authority": "official-handbook",
+      "status": "pending-verification",
+      "topics": [
+        "coordination"
+      ],
+      "featured": false
+    },
+    {
+      "id": "undac-insarag-course-catalogue",
+      "title": "UNDAC and INSARAG Course Catalogue (2023)",
+      "description": "The courses OCHA runs to strengthen its network of partners in disaster response, with a focus on humanitarian coordination: UNDAC, INSARAG and related training.",
+      "keywords": [
+        "course catalogue",
+        "training",
+        "induction",
+        "refresher"
+      ],
+      "issuer": "OCHA Emergency Response Section (UNDAC)",
+      "edition": "2023",
+      "date": "2023",
+      "capability": [
+        "UNDAC",
+        "INSARAG"
+      ],
+      "type": "training",
+      "language": [
+        "en"
+      ],
+      "authority": "official-handbook",
+      "status": "pending-verification",
+      "topics": [
+        "deployment-readiness",
+        "coordination"
+      ],
+      "featured": false
+    },
+    {
+      "id": "undac-missions-2022",
+      "title": "UNDAC missions in 2022 (overview)",
+      "description": "OCHA's overview of the UNDAC missions deployed during 2022, to 31 December 2022.",
+      "keywords": [
+        "missions",
+        "2022",
+        "overview",
+        "deployments"
+      ],
+      "issuer": "OCHA Emergency Response Section (UNDAC)",
+      "edition": "",
+      "date": "2022-12",
+      "capability": [
+        "UNDAC"
+      ],
+      "type": "case-study",
+      "language": [
+        "en"
+      ],
+      "authority": "official-handbook",
+      "status": "pending-verification",
+      "topics": [
+        "coordination"
+      ],
+      "featured": false
+    },
+    {
+      "id": "undac-mission-reports",
+      "title": "UNDAC mission reports on ReliefWeb",
+      "description": "Public UNDAC mission reports, which give an overview of each mission and capture its lessons.",
+      "keywords": [
+        "mission reports",
+        "lessons learned",
+        "ReliefWeb"
+      ],
+      "issuer": "OCHA Emergency Response Section (UNDAC)",
+      "edition": "",
+      "date": "",
+      "capability": [
+        "UNDAC"
+      ],
+      "type": "collection",
+      "language": [
+        "en"
+      ],
+      "authority": "official-handbook",
+      "status": "pending-verification",
+      "topics": [
+        "coordination"
+      ],
+      "featured": false
+    },
+    {
+      "id": "undac-operational-partners-brochure",
+      "title": "UNDAC Operational Partners (brochure)",
+      "description": "Profiles of the operational partners that support UNDAC teams with logistics, ICT, assessment and analysis, mapping and technical expertise.",
+      "keywords": [
+        "operational partners",
+        "brochure",
+        "IHP",
+        "MapAction",
+        "TSF"
+      ],
+      "issuer": "OCHA Emergency Response Section (UNDAC)",
+      "edition": "",
+      "date": "",
+      "capability": [
+        "UNDAC"
+      ],
+      "type": "technical-reference",
+      "language": [
+        "en"
+      ],
+      "authority": "official-handbook",
+      "status": "pending-verification",
+      "topics": [
+        "coordination",
+        "international-assistance"
       ],
       "featured": false
     }

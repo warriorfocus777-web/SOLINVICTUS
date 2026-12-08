@@ -434,6 +434,22 @@
     });
   }
 
+  /* ---------- Knowledge-base missions: filter by year (bars) and by type ---------- */
+  $all('[data-kb-missions]').forEach(function (sec) {
+    var items = $all('.kb-m', sec), bars = $all('.kb-mbar', sec), kinds = $all('[data-kind]', $('.kb-mfilter', sec));
+    var count = $('[data-kb-count]', sec), year = '', kind = '';
+    var apply = function () {
+      var n = 0;
+      items.forEach(function (li) { var ok = (!year || li.getAttribute('data-year') === year) && (!kind || li.getAttribute('data-kind') === kind); li.hidden = !ok; if (ok) n++; });
+      bars.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-year') === year)); });
+      kinds.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-kind') === kind)); });
+      count.textContent = (year || kind) ? 'Showing ' + n + ' of ' + items.length + ' missions' : items.length + ' missions';
+    };
+    bars.forEach(function (b) { b.addEventListener('click', function () { var y = b.getAttribute('data-year'); year = year === y ? '' : y; apply(); }); });
+    kinds.forEach(function (b) { b.addEventListener('click', function () { kind = b.getAttribute('data-kind'); apply(); }); });
+    apply();
+  });
+
   /* ---------- Partner directory: service filter over the matrix and the profiles ---------- */
   $all('[data-pfilter]').forEach(function (fs) {
     var page = fs.closest('main') || doc;

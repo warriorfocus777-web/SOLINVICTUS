@@ -2,11 +2,11 @@
   "generated": "2026-12-08",
   "mode": "review",
   "out": "dist-undac-eer-gateway",
-  "pages": 32,
-  "published_records": 21,
+  "pages": 38,
+  "published_records": 27,
   "excluded_records": [],
   "status_counts": {
-    "pending-verification": 21
+    "pending-verification": 27
   },
   "warnings": [
     "[oslo-guidelines] No content owner assigned (required before production).",
@@ -54,6 +54,12 @@
     "[undac-induction-course] No content owner assigned (required before production).",
     "[welcome-to-ocha] No content owner assigned (required before production).",
     "[prep-course] No content owner assigned (required before production).",
-    "[osocc-operations-course] No content owner assigned (required before production)."
+    "[osocc-operations-course] No content owner assigned (required before production).",
+    "[undac-policy-guidance-notes] No content owner assigned (required before production).",
+    "[this-is-undac-2025] No content owner assigned (required before production).",
+    "[undac-insarag-course-catalogue] No content owner assigned (required before production).",
+    "[undac-missions-2022] No content owner assigned (required before production).",
+    "[undac-mission-reports] No content owner assigned (required before production).",
+    "[undac-operational-partners-brochure] No content owner assigned (required before production)."
   ]
 }
