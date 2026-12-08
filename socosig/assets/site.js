@@ -79,8 +79,12 @@
 
   /* ---------- shared visibility watcher ---------- */
   const watchers = new Map();
-  const vio = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(en => { const f = watchers.get(en.target); if (f) f(en.isIntersecting); }), {threshold: 0.2}) : null;
-  function watch(el, fn) { if (vio) { watchers.set(el, fn); vio.observe(el); } else fn(true); }
+  const vio = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(en => { (watchers.get(en.target) || []).forEach(f => f(en.isIntersecting)); }), {threshold: 0.2}) : null;
+  function watch(el, fn) {
+    if (!vio) { fn(true); return; }
+    const list = watchers.get(el);
+    if (list) list.push(fn); else { watchers.set(el, [fn]); vio.observe(el); }
+  }
 
   /* ---------- motion preference: one switch pauses every loop (WCAG 2.2.2) ---------- */
   const Motion = {
@@ -110,14 +114,13 @@
     Motion.sync();
   }
 
-  /* ---------- verification console: a live loop through fictitious specimens ---------- */
+  /* ---------- verification console: plays once, holds the verified state, replays on request ---------- */
   function initConsole(root) {
     $$(".console", root).forEach(c => {
       const U = dataOf(root).ui || {}, people = U.people || [];
       if (reduced || people.length < 3) return;
-      const rows = $$(".reg-list .reg-r", c), fresh = $(".reg-r.is-new", c), end = $(".flip .after", c);
-      let i = 2, count = 3, hold = 0, phase = "idle", visible = false;
-      const paused = () => Motion.off || !visible || doc.hidden;
+      const rows = $$(".reg-list .reg-r", c), fresh = $(".reg-r.is-new", c), end = $(".flip .after", c), btn = $("[data-replay]", c);
+      let i = 2, count = 3, phase = "idle", visible = false, endedAt = 0;
       const P = k => people[(i + k + people.length * 2) % people.length];
       const fill = (row, p) => { $('[data-f="av"]', row).textContent = p.av; $('[data-f="n"]', row).textContent = p.n; $('[data-f="s"]', row).textContent = p.s; };
       function next() {
@@ -132,24 +135,39 @@
       const showCount = n => { $('[data-f="count"]', c).textContent = n + " / 312"; };
       function run(first) {
         if (!first) next();
+        if (Motion.off) { c.classList.remove("is-playing"); showCount(count); phase = "hold"; return; }
         c.classList.remove("is-playing");
         void c.offsetWidth;
         c.classList.add("is-playing");
         showCount(count - 1);
         phase = "play";
       }
-      function schedule() { clearTimeout(hold); if (!paused()) hold = setTimeout(() => run(false), 2600); }
-      if (end) end.addEventListener("animationend", () => { showCount(count); phase = "hold"; schedule(); });
+      if (end) end.addEventListener("animationend", () => { showCount(count); phase = "hold"; endedAt = Date.now(); });
+      if (btn) {
+        btn.hidden = false;
+        btn.addEventListener("click", () => { if (phase !== "play") { run(false); track("console_replay"); } });
+      }
+      if (window.matchMedia && matchMedia("(hover: hover) and (pointer: fine)").matches) {
+        c.addEventListener("pointerenter", () => { if (phase === "hold" && Date.now() - endedAt > 3000) run(false); });
+      }
       function apply() {
-        const p = paused();
-        c.classList.toggle("is-paused", p);
-        if (p) { clearTimeout(hold); return; }
-        if (phase === "idle") run(true);
-        else if (phase === "hold") schedule();
+        c.classList.toggle("is-paused", Motion.off || doc.hidden);
+        if (phase === "idle" && visible && !Motion.off && !doc.hidden) run(true);
       }
       watch(c, v => { visible = v; apply(); });
       Motion.on(apply);
       doc.addEventListener("visibilitychange", apply);
+    });
+  }
+
+  /* ---------- looping figures stop when they leave the screen or when motion is off ---------- */
+  function initLoops(root) {
+    $$("[data-loop], .arch", root).forEach(el => {
+      let visible = false;
+      const apply = () => el.classList.toggle("is-off", Motion.off || !visible);
+      apply();
+      watch(el, v => { visible = v; apply(); });
+      Motion.on(apply);
     });
   }
 
@@ -195,12 +213,16 @@
   const Chrome = {upd: null};
   function initChrome() {
     const tops = $$(".top"), fabs = $$(".wa-float");
-    let blocked = 0, ticking = false;
+    let blocked = 0, ticking = false, lastY = window.scrollY || 0, down = false;
+    const phone = window.matchMedia ? matchMedia("(max-width: 600px)") : {matches: false};
     fabs.forEach(f => f.classList.add("is-hidden"));
     const upd = () => {
       ticking = false;
       const y = window.scrollY || 0;
-      const show = y > innerHeight * 0.5 && !blocked && !doc.documentElement.classList.contains("menu-open");
+      if (Math.abs(y - lastY) > 6) { down = y > lastY; lastY = y; }
+      const hero = $(".hero, .page-hero");
+      const pastHero = hero ? hero.getBoundingClientRect().bottom < innerHeight * 0.6 : y > innerHeight * 0.5;
+      const show = pastHero && !blocked && !(phone.matches && down) && !doc.documentElement.classList.contains("menu-open");
       tops.forEach(t => t.classList.toggle("is-stuck", y > 8));
       fabs.forEach(f => f.classList.toggle("is-hidden", !show));
     };
@@ -671,7 +693,7 @@
   langEntry();
   $$("svg[data-guil]").forEach(guil);
   const roots = SPA ? $$("[data-view]") : [doc];
-  roots.forEach(r => { initMenu(r); initTabs(r); initFilters(r); initTimeline(r); initCalc(r); initForms(r); initReveal(r); initConsole(r); initFlows(r); initTilt(r); });
+  roots.forEach(r => { initMenu(r); initTabs(r); initFilters(r); initTimeline(r); initCalc(r); initForms(r); initReveal(r); initConsole(r); initFlows(r); initLoops(r); initTilt(r); });
   initMotion();
   initChrome();
   initOffline();
