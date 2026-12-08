@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-08",
+  "candidates": [
+    {
+      "title": "El Salvador action against Haitian gangs spurs hope, raises questions",
+      "originator": "AFP (wire); Romain Le Cour Grandmaison (Global Initiative Against Transnational Organized Crime); Jake Johnston (Center for Economic and Policy Research)",
+      "publisher": "Jamaica Observer (AFP wire)",
+      "date": "06.12.2026",
+      "url": "https://www.jamaicaobserver.com/2026/12/06/el-salvador-action-haitian-gangs-spurs-hope-raises-questions/",
+      "lang": "en",
+      "desk_hint": ["cadre509", "cadre22", "cadre7"],
+      "cell_hint": ["casualty", "foreign_force_role"],
+      "why_new": "Not in known-URL set. AFP wire synthesis (06.12.2026) of the Salvadoran deployment's first ~7 weeks, with two items not previously staged in this framing: (1) Haitian police reported 'the deaths of dozens of gang members' from the recent 'large-scale offensive in the south-west of Port-au-Prince' -- an unquantified but explicit wire-sourced casualty claim for the ongoing Carrefour-area push, distinct from the specific-site figures already staged; (2) on-record accountability commentary not yet captured: Jake Johnston (CEPR) frames civilian harm from the operations as 'a huge ongoing question,' and Le Cour Grandmaison (GI-TOC) says the escalation is 'unprecedented within the past three years' while warning gangs have already returned to some northern PAP neighborhoods after ground operations and airstrikes, and that sustained security is 'unlikely' absent changes to underlying conditions. Also notes a 18.11.2026 pro-Bukele demonstration in PAP. No official Salvadoran/Haitian statement on civilian casualties or legal oversight framework is cited by either expert."
+    },
+    {
+      "title": "Haiti Anti-Gang Push Widens to Three Fronts",
+      "originator": "Mateo Cruz / The Rio Times, synthesizing AlterPresse, Juno7, Rhinews, Jamaica Observer and UN News reporting; PM Alix Didier Fils-Aime; Romain Le Cour Grandmaison (GI-TOC); CEP member Jacques Desrosiers",
+      "publisher": "The Rio Times",
+      "date": "07.12.2026",
+      "url": "https://www.riotimesonline.com/haiti-anti-gang-operations-three-fronts-candidate-deadline/",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre22", "cadre509"],
+      "cell_hint": ["foreign_force_role", "casualty"],
+      "why_new": "Not in known-URL set. Rounds up concurrent operations on three fronts, two not previously staged: (1) a Cul-de-Sac plain front (north of the capital), named only as 'AlterPresse reported operations there,' no force or casualty detail; (2) a Gros-Morne operation around 04.12.2026 (citing AlterPresse) distinct from the Nov Gros-Morne incident already staged -- 5 suspected gang members killed, 6 illegal checkpoints removed, and ~22km (14mi) of national highway reopened, credited to the GSF/police. Also adds under-the-radar GSF infrastructure detail: a forward base at Pont-Sonde (Artibonite) and a second base at Sarthe, both inspected by the (unnamed) GSF commander on 01.12.2026 -- ties the Sarthe arrests already staged (2026-12-06 entry) to a named forward-operating-base structure. Separately cites IOM/UN News (01.12.2026) for a not-previously-staged figure: more than 283,000 Haitians forcibly returned from neighboring countries so far this year, relevant to cadre509's displacement/humanitarian context. Reaffirms (does not newly establish) the CEP's 10.12.2026 filing deadline and the 18.07.2027 first-round date, both already staged. CAVEAT: outlet's own footer discloses the piece was produced by Rio Times' 'automated AI newsroom' despite carrying a human byline (Mateo Cruz) -- treat secondhand figures (casualty/checkpoint/km counts) as needing primary-source confirmation (AlterPresse original, not yet independently fetched)."
+    },
+    {
+      "title": "Haiti Forces Reclaim Gang-Controlled Territory in Carrefour",
+      "originator": "The Haitian Times staff (unconfirmed by direct read)",
+      "publisher": "The Haitian Times",
+      "date": "07.12.2026",
+      "url": "https://haitiantimes.com/2026/12/07/haiti-forces-reclaim-gang-territory-carrefour/",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre7"],
+      "cell_hint": [null],
+      "why_new": "Not in known-URL set; distinct Carrefour-focused angle dated 07.12.2026 from an outlet (Haitian Times) not otherwise represented among already-staged Carrefour coverage (AFP/Jamaica Observer, Rio Times, Tico Times, France 24, Al Jazeera). CAVEAT: automated fetch was refused by the site's robots.txt, so this entry is staged on the search-result headline alone -- a human will need to open the page directly to confirm what, if anything, it adds beyond the already-staged Carrefour power-plant/Coast Guard HQ/penitentiary reporting."
+    },
+    {
+      "title": "Gangs in Carrefour bar residents from fleeing, take over properties as special forces advance",
+      "originator": "The Haitian Times staff (unconfirmed by direct read)",
+      "publisher": "The Haitian Times",
+      "date": "07.12.2026",
+      "url": "https://haitiantimes.com/2026/12/07/carrefour-residents-face-gang-reprisals-as-security-forces-advance/",
+      "lang": "en",
+      "desk_hint": ["cadre509", "cadre22"],
+      "cell_hint": ["casualty", null],
+      "why_new": "Not in known-URL set. Headline (search-indexed, page not directly readable) describes a civilian-harm angle not yet staged under this operation: gangs allegedly preventing Carrefour residents from fleeing and seizing their properties as security forces advance -- a reprisal/retaliation dynamic against civilians distinct from the force-on-force casualty and infrastructure-seizure reporting already staged, and potentially relevant to cadre509's casualty/accountability tracking. CAVEAT: automated fetch was refused by the site's robots.txt (same block as the companion Haitian Times entry above); staged on headline alone pending a human reading the full piece -- no figures, dates for the reprisals, or named sources can be confirmed from this entry."
+    }
+  ]
+}
