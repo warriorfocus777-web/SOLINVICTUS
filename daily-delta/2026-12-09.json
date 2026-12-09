@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-09",
+  "candidates": [
+    {
+      "title": "Americas Body Chief Warns on Haiti Election",
+      "originator": "Iolanda Fonseca / The Rio Times, citing OAS Secretary General Albert Ramdin",
+      "publisher": "The Rio Times",
+      "date": "08.12.2026",
+      "url": "https://riotimesonline.com/haiti-election-oas-chief-march-security-warning",
+      "lang": "en",
+      "desk_hint": ["cadre509", "cadre7"],
+      "cell_hint": ["election", "endstate"],
+      "why_new": "Not in known-URL set. New, dated (08.12.2026) on-record condition not previously staged: OAS Secretary General Albert Ramdin told journalists in Washington that the 18.07.2027 first round will be hard to hold unless there is 'a sufficient decline in the level of security threats' by early March 2027 -- he did not call for a further postponement, but the article ties that March window to the GSF's mandate, which expires then after its late-September six-month extension. Other figures in the piece (1,563 of 5,550 authorized GSF personnel; 1,167 killed July-September; 759,257 of ~6.5M voters registered; ~1.5M displaced) are restated from already-known UN material (19.10/12.11), not new themselves. CAVEAT: outlet discloses an 'automated AI newsroom' production process; Ramdin's quote is reported as translated from Spanish-language coverage, not an English-language primary transcript -- worth checking against OAS's own statement if one exists."
+    },
+    {
+      "title": "AP videographer joins foot patrol into Haitian gang territory where mother is buried",
+      "originator": "Associated Press (Dánica Coto, Port-au-Prince); videographer Pierre-Richard Luxama; photos by Patrice Noel",
+      "publisher": "Associated Press (via News4JAX/WJXT)",
+      "date": "08.12.2026",
+      "url": "https://www.news4jax.com/news/world/2026/12/08/ap-videographer-joins-foot-patrol-into-haitian-gang-territory-where-mother-is-buried/",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre509"],
+      "cell_hint": ["foreign_force_role", "endstate"],
+      "why_new": "Not in known-URL set. First-hand AP ground reporting (08.12.2026) from Torcelle, which the article says gangs have held since 2022 and which AP says it had not reached since then -- the piece centers on a GSF foot patrol conducted by Chadian soldiers sweeping the area, offering a rare direct, dated (not official-statement-sourced) data point on territorial control/GSF operational reach distinct from prior press-release-style Torcelle/Artibonite coverage already staged. Describes burned/demolished businesses, one reopened shop with little foot traffic, and a resident (identified only as 'Camsuze') unable to work because of the violence; repeats the general '70% of Port-au-Prince under gang control' estimate (not new). No casualty or arrest figures given for this patrol."
+    },
+    {
+      "title": "Haitian Prime Minister visits Sri Lankan troops deployed in Haiti",
+      "originator": "Newswire Editorial, citing a Sri Lankan Ministry of Defence statement",
+      "publisher": "Newswire.lk",
+      "date": "09.12.2026",
+      "url": "https://www.newswire.lk/2026/12/09/haitian-prime-minister-visits-sri-lankan-troops-deployed-in-haiti/",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre7"],
+      "cell_hint": ["foreign_force_role", "command"],
+      "why_new": "Not in known-URL set. Reports (published 09.12.2026, describing a 03.12.2026 visit) PM Alix Didier Fils-Aime visiting the Sri Lankan Contingent (SRICON) of the GSF at its Forward Operating Base in Pont-Sonde, Artibonite -- accompanied by GSF Force Commander Maj. Gen. Erdenebat Batsuuri (named here; the live desks currently reference the Force Commander role but not this name) and UN BINUH-adjacent official Daniela Kroslak. Cites a 15.11.2026 SRICON operation in Artibonite that the article says reopened National Route No. 5 to civilian movement -- a specific claim/route not previously staged alongside the already-known Pont-Sonde FOB reference. Single-source (foreign Ministry of Defence statement only); no Haitian government, GSF, or wire-service corroboration found for the Route No. 5 reopening claim or its date."
+    },
+    {
+      "title": "El Salvador can't afford its war in Haiti, so who's paying?",
+      "originator": "W.T. Whitney Jr.; citing analyst Martin Aguilar",
+      "publisher": "People's World",
+      "date": "07.12.2026",
+      "url": "https://peoplesworld.org/article/el-salvador-cant-afford-its-war-in-haiti-so-whos-paying",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre7"],
+      "cell_hint": ["foreign_force_role", null],
+      "why_new": "Not in known-URL set. Opinion/analysis piece (07.12.2026) raising a financing angle on the Salvadoran deployment not previously staged in this form: cites analyst Martin Aguilar's estimate that the Haiti campaign costs El Salvador roughly $150 million/month, said to exceed El Salvador's entire military budget, with no funding source identified in the piece. Repeats already-known context (the 18.10 disappearance of four GSF-linked Salvadoran aviation technicians; the postponement of the first round to 18.07.2027) without new detail on those points. Also states drones operated by Vectus Global (Erik Prince) have been linked to over 1,200 deaths -- a casualty figure not sourced to an official tally in the visible text and significantly higher than previously-staged ACLED-sourced figures; treat as unverified pending a primary source. CAVEAT: this is a labeled opinion/analysis piece (byline W.T. Whitney Jr.), not straight wire reporting."
+    }
+  ]
+}
