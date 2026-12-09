@@ -700,7 +700,10 @@
         "secretariat",
         "support",
         "connect",
-        "follow through"
+        "follow through",
+        "role of the secretariat",
+        "secretariat role",
+        "what the secretariat does"
       ],
       "plain": "The Secretariat is the support team. It doesn't make policy; it helps make sure the Principals' decisions get acted on and keeps the different groups linked up.",
       "detail": "The IASC Secretariat supports the Principals' deliberations, helps ensure decisions are followed through and builds connectivity across the IASC's formal structures and associated entities. It does not replace the mandates or accountability of participating organizations.",
@@ -733,7 +736,10 @@
         "hc",
         "humanitarian coordinator",
         "field",
-        "national"
+        "national",
+        "country level",
+        "at country level",
+        "field level"
       ],
       "plain": "The Overview page explains global coordination (the IASC and its bodies). Country-level coordination is led by Humanitarian Coordinators and Humanitarian Country Teams, which the Reset page refers to but neither page describes in detail.",
       "detail": "Global: the IASC Principals and their subsidiary bodies agree policy and priorities (Overview page). Country: the Reset page refers to Humanitarian Coordinators (HCs), Humanitarian Country Teams (HCTs), ERC–HC compacts, clusters and HNRPs — for example, 100% ERC–HC compacts (from 70% in 2024) and 79% of operations starting or completing cluster simplification. Neither page sets out the formal country-level architecture or how HCs are appointed.",
@@ -799,7 +805,11 @@
         "stocktake",
         "summary",
         "adopted",
-        "2025"
+        "2025",
+        "launched",
+        "when was the reset",
+        "summarise",
+        "summarize"
       ],
       "plain": "The Humanitarian Reset is the IASC's reform effort, adopted in February 2025. A draft stocktake from October 2026 says progress is real but uneven, and that results for people's lives have not yet been assessed.",
       "detail": "Adopted in February 2025. The Reset page notes funding fell from $37bn (2024) to $28bn (2025, −24%). It is organized around four Ds: Define (prioritize the most severe needs), Deliver (simplify coordination and expand pooled funding), Devolve (shift participation, resources and decisions toward local actors), Defend (stand by principles and frontline colleagues). The October 2026 Stocktake (draft) reports, for example, 66M of 148M targeted people reached and 62% of people assisted in severity 4–5 areas. Its own conclusion: progress is real but uneven, and 'the IASC is yet to assess outcomes of the Humanitarian Reset for the lives of vulnerable people.'",
@@ -1094,7 +1104,10 @@
         "read with care",
         "limitations",
         "limits",
-        "warning"
+        "warning",
+        "weaknesses",
+        "official",
+        "draft status"
       ],
       "plain": "Read every figure with its date, its base and its definition — and remember the documents are drafts.",
       "detail": "1) Both source documents are drafts pending clearance. 2) Where they differ, the page follows the Stocktake; differences stay visible (62%/55%, $4.53bn/$4.49bn, 55%/53%, transition series, area-based coordination, 100M/66M). 3) Outputs and reach are not outcomes or proof of causality. 4) The Perception Survey is preliminary and not representative. 5) Defend is qualitative. 6) 2026 local-share data await verification in H1 2027. 7) Partial-year figures (e.g. WLO 5%) are not comparable with full years. 8) Milestones dated in the past need a current status check.",
@@ -1231,7 +1244,9 @@
       "title": "People reached in locations with the most severe needs",
       "aliases": [
         "most severe locations",
-        "41m"
+        "41m",
+        "41 million",
+        "most severe needs"
       ],
       "value": "41M",
       "denominator": "66M reached (62%)",
@@ -1415,7 +1430,11 @@
       "title": "Local and national share of 2026 pooled-fund allocations",
       "aliases": [
         "local share",
-        "local and national share"
+        "local and national share",
+        "local organizations",
+        "local organisations",
+        "local actors",
+        "local and national organizations"
       ],
       "value": "55% | 20%",
       "denominator": "Excluding | including US Award Tranche I",
@@ -1475,7 +1494,10 @@
       "kind": "process",
       "title": "HNRP countries where HCTs regularly discuss feedback trends",
       "aliases": [
-        "feedback"
+        "feedback",
+        "accountability to affected people",
+        "community feedback",
+        "feedback trends"
       ],
       "value": "52%",
       "denominator": "HNRP countries",
@@ -1495,7 +1517,11 @@
       "title": "Respondents who see coordination as more inclusive of local actors",
       "aliases": [
         "perception survey",
-        "inclusive"
+        "inclusive",
+        "what affected people think",
+        "perception",
+        "perceptions",
+        "satisfaction"
       ],
       "value": "56%",
       "denominator": "HCT Perception Survey respondents",
@@ -1574,7 +1600,10 @@
         "75",
         "transition",
         "series",
-        "trend"
+        "trend",
+        "one series",
+        "same series",
+        "continuous"
       ],
       "values": [
         {
@@ -1605,7 +1634,12 @@
         "local",
         "tranche",
         "direct",
-        "indirect"
+        "indirect",
+        "us award",
+        "excluding",
+        "excluded",
+        "without the us award",
+        "local actors"
       ],
       "values": [
         {

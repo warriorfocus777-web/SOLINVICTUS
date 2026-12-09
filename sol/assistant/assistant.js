@@ -1,5 +1,5 @@
 /*!
- * IASC Humanitarian Reset & Coordination Intelligence Assistant — v2
+ * IASC Humanitarian Reset & Coordination Intelligence Assistant — v3 (ranked retrieval, milestone answers, follow-up memory in live mode)
  * Contextual, source-aware learning companion for /sol/reset/overview/, /sol/reset/ and
  * /sol/reset/four-ds/.
  *
@@ -97,39 +97,153 @@
     if (/\b(vs|versus|differ|difference|discrepanc|conflict|disagree|why .*\d)/.test(q)) s += 3;
     return s;
   }
+  /* ---------------- retrieval v3: ranked search over the whole registry ----------------
+   * Every topic, figure, source conflict, glossary term and milestone becomes a document.
+   * Questions and documents are normalised (accents, dashes), acronyms are expanded, words are
+   * lightly stemmed, and documents are ranked with BM25 (titles and keywords weighted up).
+   * A few intent rules adjust the ranking; below a confidence floor the answer is "no evidence",
+   * with the closest entries offered as suggestions instead of a guess. */
+  var SYN = {
+    erc: "emergency relief coordinator", cbpf: "country-based pooled fund", cbpfs: "country-based pooled fund",
+    cerf: "central emergency response fund", hct: "humanitarian country team", hcts: "humanitarian country team",
+    hc: "humanitarian coordinator", hnrp: "humanitarian needs response plan", hnrps: "humanitarian needs response plan",
+    gho: "global humanitarian overview", hpc: "humanitarian programme cycle", jiaf: "severity", edg: "emergency directors group",
+    opag: "operational policy advocacy group", wlo: "women-led organizations", wlos: "women-led organizations",
+    ohchr: "human rights member", cva: "cash voucher assistance", aap: "accountability affected people feedback",
+    pseah: "sexual exploitation abuse harassment", ihl: "international humanitarian law", ai: "artificial intelligence framework",
+    localization: "local national localisation", localisation: "local national localization", locally: "local",
+    ngo: "local national organizations", ngos: "local national organizations", money: "funding funds", cash: "cash voucher cva",
+    chair: "chairs erc", chaired: "chairs erc", leads: "chairs erc", lead: "chairs erc", head: "chairs erc", heads: "chairs erc", runs: "chairs erc", members: "membership member invitee",
+    member: "membership invitee", reached: "reach reached", reach: "reached", targeted: "target targeted", target: "targeted",
+    weaknesses: "caveats limits", weakness: "caveats limits", limitations: "caveats limits", risks: "caveats limits",
+    donor: "donor engagement principals", donors: "donor engagement principals", impact: "outcomes", results: "outcomes collective results",
+    endorsed: "endorsement", approved: "endorsement", principles: "humanity neutrality impartiality independence",
+    country: "country-level country", global: "global", timeline: "milestones", deadlines: "milestones", deadline: "milestones",
+    stocktake: "stocktake reset", worst: "most severe", "worst-affected": "most severe", hardest: "most severe", help: "assistance reached", helped: "reached assistance", aid: "assistance", places: "locations", areas: "locations", people: "people", numbers: "figures", stats: "figures", organisations: "organizations", organisation: "organization", groups: "organizations", structured: "structure", work: "works", fund: "funds", funds: "fund", launch: "launched adopted", launched: "adopted", started: "adopted launched", began: "adopted launched", when: "adopted"
+  };
+  var STOP3 = STOP.concat("please could would should will has have had there their them they our we us any some much many".split(" "));
+  function norm(s) {
+    s = String(s || "").toLowerCase().replace(/(\d+(?:\.\d+)?)\s*(million|m\b)/g, "$1m $1 million").replace(/\$\s*(\d)/g, "$1");
+    if (s.normalize) s = s.normalize("NFD").replace(/[̀-ͯ]/g, "");
+    return s.replace(/[–—]/g, "-");
+  }
+  function stem(w) {
+    if (/^\d/.test(w) || w.length < 5) return w;
+    return w.replace(/ies$/, "y").replace(/(ing|ed|es|s)$/, "").replace(/(isation|ization)$/, "iz");
+  }
+  function words(s, expand) {
+    var out = [];
+    norm(s).replace(/[^a-z0-9%$.\-\s]/g, " ").split(/\s+/).forEach(function (w) {
+      w = w.replace(/^[.\-]+|[.\-]+$/g, "");
+      if (!w || STOP3.indexOf(w) > -1) return;
+      out.push(stem(w));
+      if (w.indexOf("-") > 0) w.split("-").forEach(function (x) { if (x.length > 1) out.push(stem(x)); });
+      if (expand && SYN[w]) SYN[w].split(" ").forEach(function (x) { out.push(stem(x)); });
+    });
+    return out;
+  }
+  var IDX = null;
+  function buildIndex() {
+    var docs = [];
+    function add(ref, data, ctx, title, strong, body, phrases) {
+      var tf = {}, len = 0;
+      function put(text, wgt) { words(text, true).forEach(function (w) { tf[w] = (tf[w] || 0) + wgt; len += wgt; }); }
+      put(title, 3); put((strong || []).join(" "), 3); put(body, 1);
+      docs.push({ ref: ref, data: data, ctx: ctx, title: title, tf: tf, len: len,
+        phrases: (phrases || []).map(norm).filter(function (p) { return p.length > 3; }) });
+    }
+    R.topics.forEach(function (t) {
+      add("topic:" + t.id, t, t.context, t.title, t.keywords, [t.plain, t.detail, (t.points || []).join(" ")].join(" "), t.keywords);
+    });
+    R.indicators.forEach(function (i) {
+      add("indicator:" + i.id, i, "reset", i.title, (i.aliases || []).concat([i.value]), [i.definition, i.pillar, i.kind].join(" "), i.aliases);
+    });
+    R.discrepancies.forEach(function (d) {
+      add("disc:" + d.id, d, "reset", d.label, d.keywords, d.explanation, d.keywords.filter(function (k) { return isNaN(+k); }));
+    });
+    R.glossary.forEach(function (g) {
+      var full = g.def.split(/ — | – |: |; |\.(?:\s|$)/)[0];
+      add("glossary:" + g.term, g, null, g.term, [g.term, full], g.def, [g.term.toLowerCase(), full]);
+    });
+    R.milestones.forEach(function (m) {
+      add("milestone:" + m.id, m, "reset", m.what, [m.label], m.note || "", []);
+    });
+    var df = {}, total = 0;
+    docs.forEach(function (d) { total += d.len; Object.keys(d.tf).forEach(function (w) { df[w] = (df[w] || 0) + 1; }); });
+    IDX = { docs: docs, df: df, N: docs.length, avg: total / docs.length };
+  }
+  function bm25(qw, d) {
+    var k1 = 1.4, b = 0.6, s = 0, seen = {};
+    qw.forEach(function (w) {
+      if (seen[w] || !d.tf[w]) return; seen[w] = 1;
+      var idf = Math.log(1 + (IDX.N - IDX.df[w] + 0.5) / (IDX.df[w] + 0.5)), f = d.tf[w];
+      s += idf * (f * (k1 + 1)) / (f + k1 * (1 - b + b * d.len / IDX.avg));
+    });
+    return s;
+  }
   function glossaryHit(q) {
-    var m = q.match(/^(?:what (?:is|are|does)|define|meaning of|who (?:is|are))\s+(?:an?\s+|the\s+)?([a-z0-9 \-–]+?)\??$/);
-    var term = (m ? m[1] : q.replace(/\?$/, "")).trim();
+    var m = q.match(/^(?:what(?:'s| is| are| does)|define|meaning of|who(?:'s| is| are))\s+(?:an?\s+|the\s+)?([a-z0-9 \-]+?)(?:\s+(?:mean|stand for))?\??$/);
+    var term = norm(m ? m[1] : q.replace(/\?$/, "")).trim();
     for (var i = 0; i < R.glossary.length; i++) {
-      var g = R.glossary[i], gt = g.term.toLowerCase();
-      if (term === gt || term === gt + "s" || (term.length <= 6 && term === gt.split(" ")[0])) return g;
+      var g = R.glossary[i], gt = g.term.toLowerCase(), full = norm(g.def.split(/ — | – |: |; |\.(?:\s|$)/)[0]);
+      if (term === gt || term === gt + "s" || term === full || (term.length <= 6 && term === gt.split(" ")[0])) return g;
     }
     return null;
   }
   function route(query) {
-    var q = query.toLowerCase().replace(/[–—]/g, "-"), qt = toks(q);
-    var gl = glossaryHit(q); if (gl && gl.term.length <= 16 && q.length < 40) return { type: "glossary", data: gl };
-    if (/milestone|deadline|timeline|due|next steps|upcoming/.test(q)) return { type: "milestones" };
-    var best = null, bs = 0;
-    R.topics.forEach(function (t) { var s = scoreTopic(q, qt, t); if (s > bs) { bs = s; best = { type: "topic", data: t }; } });
-    var bd = null, bds = 0;
-    R.discrepancies.forEach(function (d) { var s = scoreDisc(q, qt, d); if (s > bds) { bds = s; bd = d; } });
-    if (bd && bds >= 5 && bds >= bs) return { type: "discrepancy", data: bd };
-    if (/source differences|where .* differ|documents differ/.test(q)) return { type: "discrepancies" };
-    var bi = null, bis = 0;
-    R.indicators.forEach(function (i) {
-      var s = 0; toks(i.title + " " + i.value + " " + i.definition).forEach(function (w) { if (w.length > 2 && qt.indexOf(w) > -1) s += 1; });
-      if (q.indexOf(i.value.toLowerCase().split(" ")[0]) > -1) s += 3;
-      (i.aliases || []).forEach(function (a) { if (q.indexOf(a) > -1) s += 4; });
-      if (s >= 4 && /how (many|much)|what (was|is) the|total|figure|number|share|percent|rate|funded/.test(q)) s += 3;
-      if (s > bis) { bis = s; bi = i; }
-    });
-    if (bi && bis >= 4 && bis > bs) return { type: "indicator", data: bi };
-    if (best && bs >= 3) return best;
-    if (gl) return { type: "glossary", data: gl };
-    if (bd && bds >= 4) return { type: "discrepancy", data: bd };
-    if (bi && bis >= 3) return { type: "indicator", data: bi };
-    return { type: "none" };
+    if (!IDX) buildIndex();
+    var q = norm(query).trim(), qw = words(q, true);
+    var gl = glossaryHit(q);
+    if (gl && gl.term.length <= 16 && q.length < 48) return { type: "glossary", data: gl, ref: "glossary:" + gl.term, related: [] };
+    if (/\b(milestones?|deadlines?|timeline|due dates?)\b/.test(q) && !/\b(ai|donor|pooled|verif|hpc|160)\b/.test(q))
+      return { type: "milestones", ref: "milestones", related: [] };
+    if (/source differences|where .*(documents|sources) differ|documents differ|all (the )?(conflicts|discrepancies)/.test(q))
+      return { type: "discrepancies", ref: "discrepancies", related: [] };
+    var wantsCompare = /\b(vs|versus|differ|difference|different|discrepanc|conflict|disagree|same as|match|inconsisten|one series|same series|continuous|excluded|excluding|without the|two\b.{0,30}\b(numbers|figures|values)|both (numbers|figures)|\d+%?\s+or\s+\d+|which (one|figure|number) is (right|correct))/.test(q);
+    var wantsNumber = /how (many|much)|what (share|percentage|percent|proportion)|\bfigures?\b|\bnumbers?\b|\bstats?\b|\btotal\b|\bfunded\b|\bpercent|\bshare\b|\bproportion\b|\btarget\b|\bgoal\b|\bmedian\b|\bbaseline\b|\bgrow|\bincrease/.test(q);
+    var wantsNext = /\b(next|ahead|future|upcoming|coming|plan(ned)? for|what happens now)\b/.test(q);
+    var wantsCaveat = /\b(weakness|limitation|criticis|shortcoming|caveat|risk|careful|reliab|trust|biggest problem|gaps?|uncertain|unclear|unknown|doubt|open questions?|confiden)/.test(q);
+    var wantsStatus = /\b(official|cleared|clearance|draft|authoritative|published)\b/.test(q) && !/\b(ai|framework|donor)\b/.test(q);
+    var wantsMilestone = /\b(endorse|endorsement|happen|held|took place|outcome of the|agreed|decided|verif|confirmed|completed|done yet|status of)/.test(q);
+    var pillarsNamed = ["define", "deliver", "devolve", "defend"].filter(function (p) { return new RegExp("\\b" + p).test(q); });
+    var onePillar = pillarsNamed.length === 1 && !/four|4 ?ds|pillars\b/.test(q) ? pillarsNamed[0] : null;
+    var GENERIC = "give find source sourc figure number data information info mean about tell show get need know want".split(" ");
+    var raw = words(q, false).filter(function (w) { return GENERIC.indexOf(w) < 0; });
+    var scored = IDX.docs.map(function (d) {
+      var s = bm25(qw, d), kind = d.ref.split(":")[0], id = d.ref.split(":")[1];
+      if (!s) return { d: d, s: 0 };
+      d.phrases.forEach(function (p) { if (p.indexOf(" ") > -1 && q.indexOf(p) > -1) s += 2.5; });
+      if (d.ctx && d.ctx === S.context) s *= 1.08;
+      if (kind === "disc") s *= wantsCompare ? 1.7 : 0.8;
+      if (kind === "indicator") s *= wantsNumber ? 1.45 : 0.95;
+      if (kind === "milestone") s *= wantsMilestone || wantsNext ? 1.5 : 0.75;
+      if (kind === "glossary") s *= d.phrases.some(function (p) { return new RegExp("\\b" + p.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b").test(q); }) ? 1.1 : 0.45;
+      if (onePillar && kind === "topic") s = id === onePillar ? s * 1.5 + 4 : (id === "four-ds" ? s * 0.6 : s);
+      if (wantsNext && id === "next-phase") s = s * 1.6 + 3;
+      if (wantsCaveat && id === "caveats") s = s * 1.6 + 3;
+      if (wantsStatus && (id === "caveats" || id === "find-original" || id === "verify")) s = s * 1.4 + 2.5;
+      return { d: d, s: s };
+    }).filter(function (x) { return x.s > 0; }).sort(function (a, b) { return b.s - a.s; });
+    var FLOOR = 2.2;
+    var near = scored.slice(0, 4).map(function (x) { return x.d; });
+    // coverage: share of the question's own words found in the best document (ignores synonym expansion)
+    var cover = 0;
+    if (scored.length) { var tdoc = scored[0].d; raw.forEach(function (w) { if (tdoc.tf[w]) cover++; }); cover = raw.length ? cover / raw.length : 0; }
+    if (scored.length && cover < 0.34 && scored[0].s < 7) scored[0].s = 0;
+    if (!scored.length || scored[0].s < FLOOR) return { type: "none", near: scored[0] && scored[0].s > 0.8 ? near.slice(0, 3) : [] };
+    var top = scored[0].d, kind = top.ref.split(":")[0];
+    var related = scored.slice(1).filter(function (x) { return x.s > scored[0].s * 0.55; }).slice(0, 2).map(function (x) { return x.d; });
+    var type = { topic: "topic", indicator: "indicator", disc: "discrepancy", glossary: "glossary", milestone: "milestone" }[kind];
+    return { type: type, data: top.data, ref: top.ref, related: related };
+  }
+  function openDoc(d) {
+    var kind = d.ref.split(":")[0];
+    S.ref = d.ref;
+    if (kind === "topic") answerTopic(d.data);
+    else if (kind === "indicator") answerIndicator(d.data);
+    else if (kind === "disc") answerDiscrepancy(d.data);
+    else if (kind === "glossary") answerGlossary(d.data);
+    else if (kind === "milestone") answerMilestone(d.data);
   }
 
   /* ---------------- milestone date logic ---------------- */
@@ -192,7 +306,9 @@
   /* A card is built from a plain "answer" object so the same object drives copy/export. */
   function card(a) {
     S.cards++;
-    var c = h("article", { class: "ia-card", "aria-label": a.title || "Answer" });
+    var c = h("article", { class: "ia-card", "aria-label": a.title || "Answer", "data-ref": S.ref || null });
+    S.ref = null;
+    var rel = S.related || []; S.related = [];
     c.appendChild(h("span", { class: "ia-kind" + (a.fiction ? " ia-fiction" : ""), text: a.kind || "Answer" }));
     if (a.title) c.appendChild(h("h4", { text: a.title }));
     var bodyWrap = h("div");
@@ -238,6 +354,12 @@
     }
     var drawer = sourcesDrawer(a.sources, a.openSources);
     if (drawer) c.appendChild(drawer);
+    if (rel.length) {
+      c.appendChild(h("div", { class: "ia-label", text: "Also relevant" }));
+      c.appendChild(h("div", { class: "ia-chips ia-row" }, rel.map(function (d) {
+        return h("button", { type: "button", class: "ia-chip", text: d.title, onclick: function () { addUser(d.title); openDoc(d); } });
+      })));
+    }
     if (a.followups && a.followups.length) {
       c.appendChild(h("div", { class: "ia-label", text: "Next exploration" }));
       c.appendChild(h("div", { class: "ia-chips ia-row" }, a.followups.map(function (f) {
@@ -341,7 +463,7 @@
     card({ kind: "Glossary", title: g.term, text: g.def, sources: g.sources, followups: ["Explore how the IASC works.", "Explain the Humanitarian Reset and its four Ds."] });
   }
   function answerMilestones() {
-    var now = today();
+    var now = today(); S.ref = S.ref && S.ref !== "none" ? S.ref : "milestones";
     card({ kind: "Milestones · status computed for today", title: "Milestones as of " + fmtDate(now),
       text: "Statuses are recalculated from each milestone's due date and the evidence on file — past-due items are never repeated in the future tense.",
       table: { headers: ["Due", "Milestone", "Status today", "Note"], caption: "Milestones with computed status",
@@ -350,8 +472,16 @@
       sources: uniq([].concat.apply([], R.milestones.map(function (m) { return m.sources.concat(m.completed_evidence ? [m.completed_evidence] : []); }))),
       followups: ["What's underway and what's next?", "Outcomes vs implementation — what's the evidence?"] });
   }
-  function noEvidence(q) {
-    var sug = CONTEXT_STARTERS[S.context].slice(0, 4);
+  function answerMilestone(m) {
+    var st = milestoneStatus(m);
+    card({ kind: "Milestone · status computed for " + fmtDate(today()), title: m.what,
+      kv: [["Due", m.label], ["Status today", st.label], ["Evidence", st.why || "None on file."], ["Note", m.note || "—"]],
+      caveat: m.completed_evidence ? "Held according to the evidence cited; agreed actions and follow-up are not verified against an IASC record." : "Not confirmed by any IASC record on file. Check with the IASC Secretariat before stating its status.",
+      sources: uniq(m.sources.concat(m.completed_evidence ? [m.completed_evidence] : [])),
+      followups: ["Show next milestones.", "What's underway and what's next?"] });
+  }
+  function noEvidence(q, near) {
+    var sug = (near && near.length) ? near.map(function (d) { return { label: "Closest: " + d.title, onClick: function () { openDoc(d); } }; }) : CONTEXT_STARTERS[S.context].slice(0, 4);
     card({ kind: "No evidence found", title: "Not covered by the sources on file",
       text: "I can't find this in the registry of sources behind these pages, so I won't guess. In demo mode I can only answer from that registry.",
       caveat: "Absence here means the sources on file don't cover it — not that the answer is 'no'.",
@@ -532,13 +662,17 @@
     if (S.mode === "compare") return answerCompare(q);
     if (S.mode === "brief") return answerBrief(q);
     var r = route(q);
+    S.ref = r.ref || "none";
+    S.related = (r.related || []).filter(function (d) { return d.ref !== r.ref; });
     if (r.type === "topic") return answerTopic(r.data);
     if (r.type === "discrepancy") return answerDiscrepancy(r.data);
     if (r.type === "discrepancies") return answerAllDiscrepancies();
     if (r.type === "indicator") return answerIndicator(r.data);
     if (r.type === "glossary") return answerGlossary(r.data);
     if (r.type === "milestones") return answerMilestones();
-    noEvidence(q);
+    if (r.type === "milestone") return answerMilestone(r.data);
+    S.related = [];
+    noEvidence(q, r.near);
   }
 
   /* Optional live backend: only when registry.backend.enabled. Unknown citation ids are dropped. */
@@ -546,7 +680,7 @@
     var ctrl = window.AbortController ? new AbortController() : null;
     var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, 25000);
     return fetch(R.backend.endpoint, { method: "POST", credentials: "omit", headers: { "content-type": "application/json" }, signal: ctrl && ctrl.signal,
-      body: JSON.stringify({ query: q, mode: S.mode, context: S.context }) })
+      body: JSON.stringify({ query: q, mode: S.mode, context: S.context, history: (S.history || []).slice(-6) }) })
       .then(function (r) {
         clearTimeout(timer);
         if (r.status === 429) throw { rate: true };
@@ -556,6 +690,7 @@
       .then(function (j) {
         var ids = uniq(j.citations).filter(src), dropped = (j.citations || []).length - ids.length;
         if (j.no_evidence) return noEvidence(q);
+        S.history = (S.history || []).concat([{ role: "user", content: q }, { role: "assistant", content: String(j.answer || "").slice(0, 1200) }]).slice(-6);
         card({ kind: "Live AI answer · " + S.context, liveAnswer: true, text: String(j.answer || ""),
           caveat: [j.caveat, dropped > 0 ? dropped + " citation(s) not in the registry were removed." : null, !ids.length ? "No registry source supports this answer — treat it as Tier 4 (unsupported)." : null].filter(Boolean).join(" ") || null,
           sources: ids, followups: CONTEXT_STARTERS[S.context].slice(0, 3) });
@@ -630,7 +765,7 @@
     (launcherEl || lastFocus).focus();
   }
   function onKey(e) { if (e.key === "Escape" && !panelEl.hidden) { e.preventDefault(); closePanel(); } }
-  function restart() { logEl.textContent = ""; S.sim = null; welcome(); inputEl.focus(); }
+  function restart() { logEl.textContent = ""; S.sim = null; S.history = []; welcome(); inputEl.focus(); }
   function resetAll() { setMode("ask"); setContext(PAGE_CONTEXT, false); restart(); }
 
   function welcome() {
