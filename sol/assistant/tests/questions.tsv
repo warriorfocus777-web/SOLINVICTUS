@@ -1,0 +1,136 @@
+# question<TAB>acceptable answer refs (|-separated). 'Q1 || Q2' tests Q2 as a follow-up to Q1. 'none' = must refuse.
+What is the IASC?	glossary:IASC|topic:iasc-what
+Who chairs the IASC?	glossary:ERC|topic:iasc-what|topic:iasc-structure
+Who is the Emergency Relief Coordinator?	glossary:ERC
+How many members does the IASC have?	topic:iasc-community
+Is OHCHR a member?	topic:iasc-community
+What is the Deputies Group?	glossary:Deputies Group
+What are the four humanitarian principles?	topic:iasc-principles
+What is the Humanitarian Reset?	topic:reset-2min|glossary:Humanitarian Reset
+When was the Reset launched?	topic:reset-2min
+What are the four Ds?	topic:four-ds
+How many people were reached?	indicator:reached
+How many people were targeted?	indicator:targeted
+What does 41 million mean?	indicator:severe41|disc:reach-framing
+Is the 100 million the same as the 66 million?	disc:reach-framing
+What share of people assisted were in severity 4-5 areas?	indicator:severity45
+Why do the Stocktake and presentation give different severity figures?	disc:severity-45
+How much money is in pooled funds?	indicator:cbpf
+How much of the GHO 2026 is funded?	indicator:gho
+What percentage goes to local organizations?	indicator:local|disc:local-share
+How much funding went to women-led organizations?	indicator:wlo
+What is localization?	topic:devolve
+What is a CBPF?	glossary:CBPF
+What is CERF?	glossary:CERF
+What happened at the donor engagement on 27 October?	milestone:donor-engagement|milestone:*donor*
+Was the AI framework endorsed?	milestone:ai-framework
+What comes next for the Reset?	topic:next-phase|milestones
+What are the main weaknesses of the Reset?	topic:caveats
+Has the Reset improved outcomes for affected people?	topic:outcomes
+What does Defend mean?	topic:defend
+What is the HPC median?	indicator:hpc
+Tell me about cluster simplification	indicator:clusters|topic:deliver
+What is area-based coordination?	disc:area-based
+How does the IASC work at country level?	topic:global-country
+What is an HCT?	glossary:HCT
+Can you give me sources for the 62% figure?	indicator:severity45|disc:severity-45
+Summarise the Stocktake in three sentences	topic:reset-2min
+What is the role of the Secretariat?	topic:iasc-secretariat
+What does Devolve measure?	topic:devolve
+Is the Stocktake official?	topic:caveats|topic:find-original|topic:verify
+How is accountability to affected people doing?	indicator:feedback|topic:devolve|indicator:perception
+62 vs 55	disc:severity-45
+Why is the pooled fund figure different in the presentation?	disc:cbpf-date
+Are the transition plan figures one series?	disc:transition-series
+How much do local actors get when the US award is excluded?	disc:local-share|indicator:local
+What does the Define pillar show?	topic:define
+What does Deliver prove?	topic:deliver
+What is OPAG?	glossary:OPAG
+What does EDG stand for?	glossary:EDG
+What is the difference between members and standing invitees?	topic:iasc-community|glossary:Standing invitee
+Where can I verify these facts?	topic:verify
+Where can I find the original Stocktake?	topic:find-original
+What are the key caveats?	topic:caveats
+How many ERC-HC compacts are there?	indicator:compacts
+How many operations use cash and voucher assistance?	indicator:cva
+What do affected people think of the response?	indicator:perception|indicator:feedback
+Show next milestones	milestones
+Tell me about global versus country coordination	topic:global-country
+What is JIAF severity?	glossary:JIAF severity
+What is the weather in Geneva?	none
+Who won the World Cup?	none
+Who heads the Inter-Agency Standing Committee?	glossary:ERC|topic:iasc-what|topic:iasc-structure|topic:iasc-community
+Which organisations sit on the IASC?	topic:iasc-community
+Does the IASC deliver aid itself?	topic:iasc-does
+Explain humanity, neutrality, impartiality and independence	topic:iasc-principles
+How is the IASC structured?	topic:iasc-structure
+What's the point of the Humanitarian Reset?	topic:reset-2min|glossary:Humanitarian Reset
+Give me the reach numbers	indicator:reached|disc:reach-framing|topic:deliver
+How many people got help in the worst-affected places?	indicator:severe41
+What proportion of the appeal has been funded?	indicator:gho
+How big are country-based pooled funds now?	indicator:cbpf
+Why are there two pooled fund numbers?	disc:cbpf-date
+How much went to local and national actors?	indicator:local|disc:local-share
+Is funding to women-led groups on track?	indicator:wlo
+Did the donor meeting happen?	milestone:donor-engagement
+Status of the AI framework?	milestone:ai-framework
+What deadlines are coming up?	milestones|topic:next-phase
+Are outcomes for people measured?	topic:outcomes
+Is the 62% confirmed?	disc:severity-45|indicator:severity45
+What is the HPC?	glossary:HPC
+What is a Humanitarian Country Team?	glossary:HCT
+Tell me about Defend	topic:defend
+What has changed in coordination at country level?	topic:global-country|indicator:clusters|topic:deliver
+What should I be careful about with these figures?	topic:caveats
+Recommend a good pizza place	none
+What is the capital of France?	none
+What does the Emergency Directors Group do?	glossary:EDG|topic:iasc-structure
+Is the World Bank part of the IASC?	topic:iasc-community|glossary:Standing invitee
+What principles guide humanitarian action?	topic:iasc-principles
+What exactly does the Secretariat support?	topic:iasc-secretariat
+How many people were in need of help but not reached?	indicator:reached|indicator:targeted|disc:reach-framing
+What was the 2024 severity share?	indicator:severity45|disc:severity-45
+How much did pooled funds grow since 2024?	indicator:cbpf
+Is the localization figure 20% or 55%?	disc:local-share
+What share of HNRPs plan for transition?	indicator:transition|disc:transition-series
+What is the target for the humanitarian programme cycle?	indicator:hpc
+Explain Deliver simply	topic:deliver
+Has anything been verified about pooled fund data?	milestone:cbpf-verify|milestones
+What is still uncertain in the Stocktake?	topic:caveats
+Where is the original presentation?	topic:find-original
+How do I bake bread?	none
+Qu'est-ce que le CERF ?	glossary:CERF
+Qui préside l'IASC ?	glossary:ERC|topic:iasc-what|topic:iasc-structure
+Combien de personnes ont été atteintes ?	indicator:reached
+Quels sont les principes humanitaires ?	topic:iasc-principles
+Pourquoi le Stocktake et la présentation donnent-ils des chiffres de sévérité différents ?	disc:severity-45
+Combien d'argent dans les fonds communs de pays ?	indicator:cbpf
+Le cadre sur l'IA a-t-il été approuvé ?	milestone:ai-framework
+Quelles sont les prochaines étapes du Reset ?	topic:next-phase|milestones
+Quelles sont les faiblesses du Stocktake ?	topic:caveats
+Que fait le secrétariat ?	topic:iasc-secretariat
+Quelle part va aux organisations dirigées par des femmes ?	indicator:wlo
+Qu'est-ce que la localisation ?	topic:devolve
+What share of people assisted were in severity 4-5 areas? || Why is the presentation different?	disc:severity-45
+How much money is in pooled funds? || why two numbers?	disc:cbpf-date
+What does Deliver prove? || and Devolve?	topic:devolve
+Was the AI framework endorsed? || what about the donor meeting?	milestone:donor-engagement
+How many people were reached? || and targeted?	indicator:targeted
+What is the Deputies Group? || What is CERF?	glossary:CERF
+How many people were reached? || Who won the World Cup?	none
+Who are the Principals?	glossary:Principals|topic:iasc-community
+What is the IASC not responsible for?	topic:iasc-does
+How did the severity share change since 2024?	indicator:severity45|disc:severity-45|topic:define
+What proportion of people targeted were reached?	indicator:reached|disc:reach-framing
+Tell me about compacts between the ERC and HCs	indicator:compacts
+Are pooled fund allocations the same as money spent?	indicator:cbpf|disc:cbpf-date|topic:caveats|topic:deliver
+What is the HWG?	glossary:HWG
+What happens in 2027?	milestones|topic:next-phase|milestone:hpc-160|milestone:mutual-acc
+How should I cite these figures?	topic:caveats|topic:verify|topic:find-original
+Qu'est-ce que l'OPAG ?	glossary:OPAG
+Combien d'argent a été levé pour le GHO 2026 ?	indicator:gho
+Quelles organisations sont membres de l'IASC ?	topic:iasc-community
+How many people were reached? || and in the most severe locations?	indicator:severe41|disc:reach-framing
+What does Defend mean? || sources?	topic:defend
+What is the four Ds? || what about Define?	topic:define
+What is the population of Brazil?	none

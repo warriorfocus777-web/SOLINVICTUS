@@ -503,7 +503,12 @@
         "operations",
         "deliver aid",
         "policy",
-        "priorities"
+        "priorities",
+        "not responsible",
+        "responsible for",
+        "does not do",
+        "doesn't do",
+        "what it does not"
       ],
       "plain": "It helps organizations agree on rules, priorities and joint responses. It does not hand out aid itself; its members do that.",
       "detail": "The Overview page sets out four functions: (1) formulate humanitarian policy and guidance; (2) agree strategic priorities for the sector; (3) coordinate collective response to crises; (4) advance protection, accountability and principled action. What it does not do: run field operations or deliver aid directly. The Secretariat does not set policy either; it follows through on the Principals' decisions.",
@@ -770,7 +775,12 @@
         "check",
         "source",
         "official",
-        "primary"
+        "primary",
+        "cite",
+        "citing",
+        "quote",
+        "reference these figures",
+        "how to cite"
       ],
       "plain": "Go to the IASC Secretariat's own website for membership and structure. The two pages here are independent summaries.",
       "detail": "Membership and establishment: IASC Secretariat membership page. Structure: IASC Secretariat structure page. Principles: OCHA's standard formulation. Reset figures: the IASC Stocktake and presentation — both drafts pending clearance and not publicly available, so the Reset page is currently the only reproduction available here.",
@@ -1224,7 +1234,11 @@
       "title": "People reached with some form of assistance and protection",
       "aliases": [
         "reached",
-        "people reached"
+        "people reached",
+        "proportion reached",
+        "share reached",
+        "targeted were reached",
+        "reached of 148m"
       ],
       "value": "66M",
       "denominator": "148M targeted (45%)",
@@ -1571,7 +1585,10 @@
         "4.53",
         "4.49",
         "cbpf",
-        "pooled"
+        "pooled",
+        "pooled funds",
+        "pooled fund",
+        "pooled fund figure"
       ],
       "values": [
         {
@@ -1639,7 +1656,10 @@
         "excluding",
         "excluded",
         "without the us award",
-        "local actors"
+        "local actors",
+        "localization",
+        "localisation",
+        "local share"
       ],
       "values": [
         {

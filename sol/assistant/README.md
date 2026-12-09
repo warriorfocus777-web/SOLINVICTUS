@@ -1,4 +1,4 @@
-# IASC Humanitarian Reset & Coordination Intelligence Assistant — v2
+# IASC Humanitarian Reset & Coordination Intelligence Assistant — v3.1
 
 A contextual, source-aware learning companion on three pages:
 
@@ -12,9 +12,17 @@ Independent. **Not** an official IASC spokesperson, policy authority, operationa
 
 ## What is actually running
 
-**Demo mode (default, live today).** No language model. `assistant.js` routes each question to an entry in `registry.json` and renders a cited answer. The footer badge reads "Demo mode · no AI connected" and every answer card says "registry answer, no AI". Off-registry questions get an explicit *No evidence found* card, never a guess.
+**Demo mode (default, live today).** No language model. `assistant.js` ranks every registry entry (topics, figures, source conflicts, glossary, milestones) against the question with BM25, after expanding acronyms and everyday words, and renders the best one as a cited answer. Intent rules handle comparisons, figures, next steps, caveats and status; short follow-ups ("and Devolve?", "why two numbers?") reuse the previous question; common French questions are understood (answers stay in English, with a note). "Show on this page" scrolls to and outlines the passage on the host page. The footer badge reads "Demo mode · no AI connected" and every answer card says "registry answer, no AI". Off-registry questions get an explicit *No evidence found* card, never a guess.
 
 **Live mode (optional, built but off).** `functions/api/assistant.js` is a Cloudflare Pages Function that retrieves from the same registry, calls the Claude API server-side, and strips any citation id that isn't in the registry before returning. The browser only calls it when `registry.json → backend.enabled` is `true`; if it fails, the widget says so and falls back to the registry answer.
+
+## Testing
+
+`python3 sol/assistant/tests/test_answers.py` runs the real widget in headless Chromium against `tests/questions.tsv` (135 questions: English, French, follow-ups and must-refuse cases) and checks which registry entry answers each one. It fails below 93% accuracy, on any wrongly answered "must refuse" question, or on any page error. It runs in GitHub Actions on every change to `sol/assistant/` or `sol/reset/`.
+
+Honest numbers (December 2026): 135/135 on the suite, which was used for tuning. On 16 questions written afterwards and run once without changes, 13/16 (81%). The previous engine scored 69/100 on the first 100 questions.
+
+When you add registry content, add two or three plain-language questions for it to `questions.tsv`.
 
 ## Files
 

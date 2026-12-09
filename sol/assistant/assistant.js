@@ -1,5 +1,5 @@
 /*!
- * IASC Humanitarian Reset & Coordination Intelligence Assistant — v3 (ranked retrieval, milestone answers, follow-up memory in live mode)
+ * IASC Humanitarian Reset & Coordination Intelligence Assistant — v3.1 (ranked retrieval, milestone answers, follow-ups, French questions, show-on-page)
  * Contextual, source-aware learning companion for /sol/reset/overview/, /sol/reset/ and
  * /sol/reset/four-ds/.
  *
@@ -142,6 +142,50 @@
     });
     return out;
   }
+  /* French questions: common phrasings are mapped to the registry's English vocabulary.
+   * Answers stay in English (the sources are English); the card says so. */
+  var FR_HINT = /\b(qu'?est|quel(le)?s?|combien|pourquoi|comment|quand|o[uù]|les?|la|des|du|une?|est-ce|c'?est|qui|sont|personnes|fonds|financement|principes|prochaines?|r[ée]sultats|jalons?|bailleurs)\b/;
+  var FR = [
+    [/\bqu'?est[- ]ce qu[e']\s*(c'?est\s*)?|\bc'?est quoi\b|\bqu'?est ce qu[e']/g, "what is "],
+    [/\bque (signifie|veut dire)\b/g, "what does mean "], [/\bquels? sont\b|\bquelles sont\b/g, "what are "],
+    [/\bqui (pr[ée]side|dirige)\b/g, "who chairs "], [/\bqui est\b/g, "who is "],
+    [/\bcombien de personnes\b/g, "how many people "], [/\bcombien\b/g, "how much "],
+    [/\bpourcentage\b|\bproportion\b|\bla part\b|\bquelle part\b/g, " share "], [/\bpourquoi\b/g, " why "],
+    [/\bdiff[ée]rences?\b|\bdiff[ée]rent(e|s)?\b|\bpas le m[êe]me\b/g, " difference "],
+    [/\bprochaines? [ée]tapes?\b|\bet ensuite\b|\bla suite\b|\b[àa] venir\b/g, " next steps "],
+    [/\bjalons?\b|\b[ée]ch[ée]ances?\b|\bcalendrier\b/g, " milestones "],
+    [/\bfonds (communs|mutualis[ée]s|de financement commun)( (de|par) pays| nationaux)?\b/g, " country-based pooled funds "],
+    [/\bpersonnes (atteintes|aid[ée]es|assist[ée]es)\b|\batteint(es|s)?\b/g, " people reached "],
+    [/\bcibl[ée]e?s?\b/g, " targeted "], [/\blocalisation\b/g, " localization "],
+    [/\borganisations? (dirig[ée]es par des femmes|de femmes)\b/g, " women-led organizations "],
+    [/\bacteurs? (locaux|nationaux)\b|\borganisations locales\b/g, " local actors "],
+    [/\bprincipes humanitaires\b/g, " humanitarian principles "], [/\bprincipes\b/g, " principles "],
+    [/\bcoordonnat(eur|rice) des secours d'?urgence\b/g, " emergency relief coordinator "],
+    [/\bsecr[ée]tariat\b/g, " secretariat "], [/\bmembres?\b/g, " members "], [/\binvit[ée]s permanents?\b/g, " standing invitees "],
+    [/\bdroit international humanitaire\b|\bdih\b/g, " international humanitarian law "], [/\bdroits (de l'?homme|humains)\b/g, " human rights "],
+    [/\bcadre (sur |pour |de )?l'?ia\b|\bintelligence artificielle\b/g, " ai framework "],
+    [/\b(approuv|adopt|ent[ée]rin|valid)[ée]e?s?\b/g, " endorsed "], [/\bbailleurs( de fonds)?\b|\bdonateurs\b/g, " donor "],
+    [/\br[ée]union\b/g, " meeting "], [/\br[ée]sultats\b|\beffets\b/g, " outcomes "],
+    [/\bfaiblesses\b|\blimites\b|\bmises en garde\b|\bprudence\b/g, " weaknesses caveats "],
+    [/\bs[ée]v[ée]rit[ée]\b/g, " severity "], [/\bplans? de r[ée]ponse\b/g, " response plans "],
+    [/\bcoordination (au niveau )?(du )?pays\b|\bniveau pays\b/g, " country level "],
+    [/\bd[ée]finir\b/g, " define "], [/\bfournir\b|\blivrer\b/g, " deliver "], [/\btransf[ée]rer\b|\bd[ée]l[ée]guer\b/g, " devolve "],
+    [/\bd[ée]fendre\b/g, " defend "], [/\bles quatre d\b|\b4 ?d\b/g, " four ds "], [/\bobjectif\b|\bcible\b/g, " target "],
+    [/\bchiffres?\b|\bdonn[ée]es\b/g, " figures "], [/\bpr[ée]side\b|\bdirige\b/g, " chairs "], [/\bfait\b|\bfont\b/g, " does "],
+    [/\bsources?\b/g, " sources "], [/\bofficiel(le)?\b/g, " official "], [/\bv[ée]rifi[ée]e?s?\b|\bv[ée]rifier\b/g, " verified "]
+  ];
+  var FR_STOP = "le la les l de des du d un une et en au aux est sont a ce cet cette ces pour par sur dans avec que qui quoi quel quelle quels quelles il elle on nous vous ils elles y se sa son ses leur leurs ou mais donc ne pas plus tres comme fait".split(" ");
+  function isFrench(q) {
+    var raw = String(q || "").toLowerCase(), n = norm(q);
+    if (/\b(the|what|how|is|are|of|who|why|does|did)\b/.test(n)) return false;
+    return /[àâçéèêëîïôûùüÿœ]/.test(raw) || /\b(qu'?|est-ce|combien|pourquoi|quel|quelle|quels|quelles|les|des|du|qui|que|le|la)\b/.test(n) && FR_HINT.test(n);
+  }
+  function frToEn(q) {
+    var t = " " + norm(q).replace(/[’`]/g, "'") + " ";
+    FR.forEach(function (r) { t = t.replace(r[0], r[1]); });
+    return t.replace(/\b(l|d|qu)'/g, " ").split(/\s+/).filter(function (w) { return w && FR_STOP.indexOf(w) < 0; }).join(" ").trim();
+  }
+
   var IDX = null;
   function buildIndex() {
     var docs = [];
@@ -193,6 +237,10 @@
   function route(query) {
     if (!IDX) buildIndex();
     var q = norm(query).trim(), qw = words(q, true);
+    if (/^who(?:'s| is| are)? (chairs|heads|leads|runs|is in charge of|presides over)\b/.test(q)) {
+      var erc = byId(R.glossary.map(function (g) { return { id: g.term, g: g }; }), "ERC");
+      if (erc) return { type: "glossary", data: erc.g, ref: "glossary:ERC", related: [] };
+    }
     var gl = glossaryHit(q);
     if (gl && gl.term.length <= 16 && q.length < 48) return { type: "glossary", data: gl, ref: "glossary:" + gl.term, related: [] };
     if (/\b(milestones?|deadlines?|timeline|due dates?)\b/.test(q) && !/\b(ai|donor|pooled|verif|hpc|160)\b/.test(q))
@@ -204,7 +252,7 @@
     var wantsNext = /\b(next|ahead|future|upcoming|coming|plan(ned)? for|what happens now)\b/.test(q);
     var wantsCaveat = /\b(weakness|limitation|criticis|shortcoming|caveat|risk|careful|reliab|trust|biggest problem|gaps?|uncertain|unclear|unknown|doubt|open questions?|confiden)/.test(q);
     var wantsStatus = /\b(official|cleared|clearance|draft|authoritative|published)\b/.test(q) && !/\b(ai|framework|donor)\b/.test(q);
-    var wantsMilestone = /\b(endorse|endorsement|happen|held|took place|outcome of the|agreed|decided|verif|confirmed|completed|done yet|status of)/.test(q);
+    var wantsMilestone = !/\d+(\.\d+)?%/.test(q) && /\b(endorse|endorsement|happen|held|took place|outcome of the|agreed|decided|verif|confirmed|completed|done yet|status of)/.test(q);
     var pillarsNamed = ["define", "deliver", "devolve", "defend"].filter(function (p) { return new RegExp("\\b" + p).test(q); });
     var onePillar = pillarsNamed.length === 1 && !/four|4 ?ds|pillars\b/.test(q) ? pillarsNamed[0] : null;
     var GENERIC = "give find source sourc figure number data information info mean about tell show get need know want".split(" ");
@@ -215,7 +263,7 @@
       d.phrases.forEach(function (p) { if (p.indexOf(" ") > -1 && q.indexOf(p) > -1) s += 2.5; });
       if (d.ctx && d.ctx === S.context) s *= 1.08;
       if (kind === "disc") s *= wantsCompare ? 1.7 : 0.8;
-      if (kind === "indicator") s *= wantsNumber ? 1.45 : 0.95;
+      if (kind === "indicator") s *= wantsCompare ? 1.0 : (wantsNumber ? 1.45 : 0.95);
       if (kind === "milestone") s *= wantsMilestone || wantsNext ? 1.5 : 0.75;
       if (kind === "glossary") s *= d.phrases.some(function (p) { return new RegExp("\\b" + p.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b").test(q); }) ? 1.1 : 0.45;
       if (onePillar && kind === "topic") s = id === onePillar ? s * 1.5 + 4 : (id === "four-ds" ? s * 0.6 : s);
@@ -340,6 +388,8 @@
       if (a.compare) depth.appendChild(h("button", { type: "button", text: "Compare", onclick: a.compare }));
       c.appendChild(depth);
     }
+    if (S.fr && !a.fiction) { c.appendChild(h("p", { class: "ia-note", lang: "fr", text: "Question comprise en français ; réponse en anglais, la langue des sources." })); }
+    if (S.followup) { c.appendChild(h("p", { class: "ia-note", text: "Read as a follow-up to your previous question." })); S.followup = false; }
     if (a.caveat) c.appendChild(caveat(a.caveat));
     if (a.choices) {
       var cw = h("div", { class: "ia-choices", role: "group", "aria-label": "Choose an option" });
@@ -368,6 +418,10 @@
       })));
     }
     var acts = h("div", { class: "ia-actions" });
+    var hit = a.locate ? findOnPage(a.locate) : null;
+    if (hit) acts.appendChild(h("button", { type: "button", class: "ia-onpage", text: "Show on this page", onclick: function () {
+      var again = findOnPage(a.locate); if (again) showOnPage(again); note(acts, again ? "Highlighted on the page." : "No longer visible on this page.");
+    } }));
     acts.appendChild(h("button", { type: "button", text: "Copy with citations", onclick: function () { copyAnswer(a, acts); } }));
     acts.appendChild(h("button", { type: "button", text: "Download .md", onclick: function () { exportAnswer(a); } }));
     acts.appendChild(h("button", { type: "button", "aria-label": "Helpful", text: "Helpful", onclick: function () { note(acts, "Thanks. Feedback stays in this browser tab; nothing is sent."); } }));
@@ -377,6 +431,45 @@
     var wrap = h("div", { class: "ia-msg" }, [c]);
     logEl.appendChild(wrap); scroll(wrap);
     return c;
+  }
+  /* Passage finder: locate an answer's key text in the host page (outside the widget), scroll to it
+   * and highlight it briefly. Returns null when the page doesn't contain it. */
+  function findOnPage(needles) {
+    var root = document.getElementById("main") || document.body;
+    var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: function (n) {
+      if (!n.nodeValue || n.nodeValue.trim().length < 2) return NodeFilter.FILTER_REJECT;
+      for (var e = n.parentNode; e && e !== root; e = e.parentNode) {
+        if (e.id === "iasc-assistant-root" || /^(SCRIPT|STYLE|NOSCRIPT|TEMPLATE)$/.test(e.nodeName) || e.hidden || e.getAttribute("aria-hidden") === "true") return NodeFilter.FILTER_REJECT;
+      }
+      return NodeFilter.FILTER_ACCEPT;
+    } });
+    // length-preserving fold (case, accents, dashes) so match offsets map back onto the raw text
+    function fold(t) { t = String(t).toLowerCase(); if (t.normalize) t = t.normalize("NFD").replace(/[\u0300-\u036f]/g, ""); return t.replace(/[–—]/g, "-").replace(/\u00a0/g, " "); }
+    function wordAt(t, at, len) {
+      var before = at === 0 ? "" : t.charAt(at - 1), after = t.charAt(at + len);
+      return !/[a-z0-9]/.test(before) && !/[a-z0-9]/.test(after);
+    }
+    var list = (needles || []).map(function (x) { return String(x || "").trim(); }).filter(function (x) { return x.length >= 2; });
+    for (var i = 0; i < list.length; i++) {
+      var nl = fold(list[i]);
+      walker.currentNode = root;
+      for (var n = walker.nextNode(); n; n = walker.nextNode()) {
+        var t = fold(n.nodeValue), at = t.indexOf(nl);
+        while (at > -1 && !wordAt(t, at, nl.length)) at = t.indexOf(nl, at + 1);
+        if (at > -1 && t.length === n.nodeValue.length && n.parentNode && n.parentNode.getClientRects().length) return { node: n, at: at, len: nl.length };
+      }
+    }
+    return null;
+  }
+  function showOnPage(hit) {
+    // highlight the whole passage (card, list item, paragraph or table row) that contains the match
+    var el = hit.node.parentNode;
+    var block = el.closest ? el.closest("li, p, tr, dd, figure, blockquote, .mcard, .kpi, .card") : null;
+    if (!block || block.getBoundingClientRect().height > window.innerHeight * 0.8) block = el;
+    var details = block.closest && block.closest("details"); if (details) details.open = true;
+    block.classList.add("ia-hl-block");
+    block.scrollIntoView({ block: "center", behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    setTimeout(function () { block.classList.remove("ia-hl-block"); }, 4500);
   }
   function note(where, text) { var old = where.querySelector(".ia-flash"); if (old) old.remove(); where.appendChild(h("span", { class: "ia-status ia-flash", role: "status", text: text })); }
 
@@ -424,7 +517,7 @@
   }
   function answerTopic(t, level) {
     var p = byId(R.pillars, t.id);
-    var a = { kind: t.context === "overview" ? "Overview · grounded answer" : "Reset · grounded answer", title: t.title,
+    var a = { locate: [t.title].concat(t.keywords.filter(function (k) { return k.length > 6; }).slice(0, 4)), kind: t.context === "overview" ? "Overview · grounded answer" : "Reset · grounded answer", title: t.title,
       levels: { plain: t.plain, detail: t.detail, technical: t.technical }, level: level || "detail",
       points: t.points, caveat: t.caveat, sources: t.sources, followups: t.followups.slice() };
     if (t.table) a.table = t.table;
@@ -439,13 +532,13 @@
   }
   function answerIndicator(x) {
     var related = R.discrepancies.filter(function (d) { return d.keywords.some(function (k) { return x.value.indexOf(k) > -1; }); });
-    card({ kind: "Figure · as reported", title: x.title,
+    card({ locate: [x.value, x.title].concat((x.aliases || []).filter(function (al) { return al.length > 10; })), kind: "Figure · as reported", title: x.title,
       text: x.value + " — " + x.period + ".", kv: [["Denominator / base", x.denominator], ["Definition", x.definition], ["Type of measure", x.kind], ["Status", x.status], ["Pillar", x.pillar]],
       caveat: x.caveat, sources: x.sources,
       followups: related.map(function (d) { return { label: "Compare: " + d.label, onClick: function () { answerDiscrepancy(d); } }; }).concat(["Outcomes vs implementation — what's the evidence?"]) });
   }
   function answerDiscrepancy(d) {
-    card({ kind: "Source conflict · preserved, not resolved", title: d.label,
+    card({ locate: [d.label].concat(d.values.map(function (v) { return v.value; })), kind: "Source conflict · preserved, not resolved", title: d.label,
       text: d.explanation,
       table: { headers: ["Source", "Reported value"], caption: "Values reported by each source", rows: d.values.map(function (v) { return [src(v.source).title + " (" + src(v.source).status + ")", v.value]; }) },
       caveat: "Do not " + d.do_not.charAt(0).toLowerCase() + d.do_not.slice(1),
@@ -460,7 +553,7 @@
       followups: R.discrepancies.map(function (d) { return { label: d.label, onClick: function () { answerDiscrepancy(d); } }; }) });
   }
   function answerGlossary(g) {
-    card({ kind: "Glossary", title: g.term, text: g.def, sources: g.sources, followups: ["Explore how the IASC works.", "Explain the Humanitarian Reset and its four Ds."] });
+    card({ locate: [g.def.split(/ — | – |: |; |\.(?:\s|$)/)[0], g.term], kind: "Glossary", title: g.term, text: g.def, sources: g.sources, followups: ["Explore how the IASC works.", "Explain the Humanitarian Reset and its four Ds."] });
   }
   function answerMilestones() {
     var now = today(); S.ref = S.ref && S.ref !== "none" ? S.ref : "milestones";
@@ -474,7 +567,7 @@
   }
   function answerMilestone(m) {
     var st = milestoneStatus(m);
-    card({ kind: "Milestone · status computed for " + fmtDate(today()), title: m.what,
+    card({ locate: [m.what, m.what.split(" of the ")[0]], kind: "Milestone · status computed for " + fmtDate(today()), title: m.what,
       kv: [["Due", m.label], ["Status today", st.label], ["Evidence", st.why || "None on file."], ["Note", m.note || "—"]],
       caveat: m.completed_evidence ? "Held according to the evidence cited; agreed actions and follow-up are not verified against an IASC record." : "Not confirmed by any IASC record on file. Check with the IASC Secretariat before stating its status.",
       sources: uniq(m.sources.concat(m.completed_evidence ? [m.completed_evidence] : [])),
@@ -661,7 +754,23 @@
     if (S.mode === "find") return answerFind(q);
     if (S.mode === "compare") return answerCompare(q);
     if (S.mode === "brief") return answerBrief(q);
-    var r = route(q);
+    S.fr = isFrench(q);
+    var qq = S.fr ? frToEn(q) : q;
+    var r = route(qq);
+    // follow-ups: "and in 2025?", "why?", "sources?", "what about Devolve?" build on the previous question
+    // A follow-up is a short question that leans on the previous one ("and Devolve?", "why two numbers?").
+    // Full, self-contained questions are never merged, and an unrelated question is never rescued by context.
+    var nw = qq.trim().split(/\s+/).length;
+    var leans = /^(and|but|so|also|what about|how about|why|sources?|source for|evidence|more|in 20\d\d|for 20\d\d|is that|is it|does that|was it|and in)\b/i.test(qq.trim());
+    if (S.lastQ && leans && nw <= 6) {
+      // "and Devolve?" names its own subject: answer it directly. "why two numbers?" doesn't: borrow context.
+      var namesSubject = r.type !== "none" && !/^(why|sources?|source for|evidence|more|is that|is it|does that|was it)\b/i.test(qq.trim());
+      if (!namesSubject) {
+        var r2 = route(S.lastQ + " " + qq);
+        if (r2.type !== "none") { r = r2; S.followup = true; }
+      }
+    }
+    if (r.type !== "none") S.lastQ = (S.followup ? S.lastQ + " " : "") + qq;
     S.ref = r.ref || "none";
     S.related = (r.related || []).filter(function (d) { return d.ref !== r.ref; });
     if (r.type === "topic") return answerTopic(r.data);
@@ -765,7 +874,7 @@
     (launcherEl || lastFocus).focus();
   }
   function onKey(e) { if (e.key === "Escape" && !panelEl.hidden) { e.preventDefault(); closePanel(); } }
-  function restart() { logEl.textContent = ""; S.sim = null; S.history = []; welcome(); inputEl.focus(); }
+  function restart() { logEl.textContent = ""; S.sim = null; S.history = []; S.lastQ = null; welcome(); inputEl.focus(); }
   function resetAll() { setMode("ask"); setContext(PAGE_CONTEXT, false); restart(); }
 
   function welcome() {

@@ -30,3 +30,9 @@ jobs:
         run: python3 sol/assistant/check_registry.py
       - name: Check extended Reset edition is generated from current data
         run: python3 sol/reset/v3/build.py --check
+      - name: Install headless browser for the answer test
+        run: |
+          python3 -m pip install --quiet playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Answer-accuracy regression test (assistant, demo mode)
+        run: python3 sol/assistant/tests/test_answers.py
