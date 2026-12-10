@@ -111,10 +111,10 @@ img,video{display:block;max-width:100%}button{font:inherit;cursor:pointer;color:
 .daycol{grid-row:2;position:relative;height:var(--h);background:repeating-linear-gradient(to bottom,var(--line) 0 1px,transparent 1px var(--hr))}
 .blk{position:absolute;left:0;right:0;border:0;text-align:left;padding:3px 6px;background:var(--cb);border-left:4px solid var(--c);color:var(--head);font-size:14.5px;line-height:1.25;overflow:hidden;border-radius:2px}
 .blk:hover{filter:brightness(.96)}.blk[aria-pressed=true]{outline:2px solid var(--c);outline-offset:1px;z-index:2}
-.blk .nn{font:700 12px var(--fc);margin-right:3px}.blk.sm{font-size:14.5px;padding:1px 6px}
+.blk .nn{font:700 12px var(--fc);margin-right:0}.blk.sm{font-size:14.5px;padding:1px 6px}
 .blk.meal{color:var(--muted);border-left-width:2px;cursor:default}
 .blk .cam{float:right;font-size:14.5px;background:var(--c);color:#fff;padding:0 4px;border-radius:2px;margin-left:4px}
-.blk.hasl{padding-right:30px}.blk.hasl2{padding-right:42px}details.slk[open]{z-index:30}.slk{position:absolute;right:3px;z-index:3}a.slk,.slk>summary{display:inline-flex;align-items:center;gap:1px;height:22px;min-width:24px;padding:0 4px;border-radius:4px;background:var(--card,#fff);border:1px solid var(--line);color:var(--blue);cursor:pointer;list-style:none;box-shadow:0 1px 2px rgba(0,0,0,.08)}.slk>summary::-webkit-details-marker{display:none}.slk>summary small{font:700 11px/1 var(--fc,inherit)}a.slk:hover,.slk>summary:hover,a.slk:focus-visible,.slk>summary:focus-visible{border-color:var(--blue);outline:none;box-shadow:0 0 0 2px var(--blue)}.slk .slm{position:absolute;right:0;top:26px;width:250px;display:flex;flex-direction:column;gap:2px;padding:8px;background:var(--card,#fff);border:1px solid var(--line);border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.18)}.slk .slm b{font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);padding:2px 6px 4px}.slk .slm a{padding:6px;border-radius:4px;font-size:14.5px;font-weight:500;color:var(--blue);text-decoration:none}.slk .slm a:hover{background:var(--sunk)}
+.blk.hasl{padding-right:30px}.blk.hasl2{padding-right:42px}.blk.hasph{padding-right:26px}.blk.hasph.hasl{padding-right:52px}.blk.hasph.hasl2{padding-right:68px}.cam-o{position:absolute;z-index:3;pointer-events:none;font-size:13px;font-weight:600;line-height:18px;min-width:18px;text-align:center;background:var(--c);color:#fff;padding:0 4px;border-radius:2px}details.slk[open]{z-index:30}.slk{position:absolute;right:3px;z-index:3}a.slk,.slk>summary{display:inline-flex;align-items:center;gap:1px;height:22px;min-width:24px;padding:0 4px;border-radius:4px;background:var(--card,#fff);border:1px solid var(--line);color:var(--blue);cursor:pointer;list-style:none;box-shadow:0 1px 2px rgba(0,0,0,.08)}.slk>summary::-webkit-details-marker{display:none}.slk>summary small{font:700 11px/1 var(--fc,inherit)}a.slk:hover,.slk>summary:hover,a.slk:focus-visible,.slk>summary:focus-visible{border-color:var(--blue);outline:none;box-shadow:0 0 0 2px var(--blue)}.slk .slm{position:absolute;right:0;top:26px;width:250px;display:flex;flex-direction:column;gap:2px;padding:8px;background:var(--card,#fff);border:1px solid var(--line);border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.18)}.slk .slm b{font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);padding:2px 6px 4px}.slk .slm a{padding:6px;border-radius:4px;font-size:14.5px;font-weight:500;color:var(--blue);text-decoration:none}.slk .slm a:hover{background:var(--sunk)}
 .hide-course .ty-course,.hide-dtx .ty-dtx,.hide-simex .ty-simex,.hide-meal .ty-meal{visibility:hidden}
 .daypick{display:none;gap:4px;overflow-x:auto;margin-bottom:8px}
 .daypick button{flex:none;min-width:58px;min-height:52px;border:1px solid var(--line);background:var(--bg);border-radius:3px;color:var(--head);padding:4px 6px}
@@ -145,7 +145,7 @@ img,video{display:block;max-width:100%}button{font:inherit;cursor:pointer;color:
 .day:first-of-type{border-top:0}
 .day header{position:sticky;top:130px;align-self:start}
 .day .dn{font:700 15px/1 var(--fc);color:var(--blue);text-transform:uppercase;letter-spacing:.06em}
-.day h4{font:700 24px/1.15 var(--fc);color:var(--head);margin:6px 0 8px}
+.day h3,.day h4{font:700 24px/1.15 var(--fc);color:var(--head);margin:6px 0 8px}
 .day p{font-size:15px}
 @media(max-width:760px){.day{grid-template-columns:1fr}.day header{position:static}}
 .album{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));grid-auto-rows:150px;grid-auto-flow:dense;gap:6px}
@@ -738,6 +738,17 @@ a.sxlink small{display:block;color:var(--muted,#555);font-size:.84rem}
 .fr-chip.over{background:#fbe8e8;color:#9a1c1c}
 .fb .fr-q{margin-top:8px;font-size:14.5px}
 
+/* v24 structure */
+.seg{display:inline-flex;flex-wrap:nowrap;max-width:100%;overflow-x:auto;scrollbar-width:none;gap:4px;padding:3px;margin:0 0 14px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+.seg a,.seg button{flex:none;white-space:nowrap;padding:6px 14px;border-radius:999px;font:500 14.5px/1.2 inherit;color:var(--head);text-decoration:none;border:0;background:none;cursor:pointer}
+.seg a[aria-current=true],.seg button[aria-pressed=true]{background:var(--acc);color:#fff}
+.seg a:hover:not([aria-current=true]),.seg button:hover:not([aria-pressed=true]){background:var(--sunk)}
+.libbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.detail .dnote{margin:8px 0 10px;padding:10px 12px;border-left:3px solid var(--acc);background:var(--card);border-radius:2px}
+.detail .dnote p{margin:0 0 6px;font-size:15px}.detail .dnote .drule{font-size:14.5px}.detail .dnote .drule b{color:var(--acc);margin-right:4px}
+.detail .dshare{margin-top:6px;padding:0;border:0;background:none;font:inherit;cursor:pointer;text-align:left}
+.detail .golib,.detail .dshare{color:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:560px){.seg a,.seg button{padding:6px 10px;font-size:14px}}
 /* v21 visual upgrade */
 :root{--acc:light-dark(#1f69b3,#6aaae8)}
 html[data-acc=learn]{--acc:light-dark(#0f7a6c,#5fd6b8)}
@@ -790,23 +801,23 @@ main .eyebrow{color:var(--acc)}.cover .eyebrow{color:#b9d4ef}
 <header class="top"><div class="wrap">
   <a class="brand" href="#top"><img src="img/logo-mark.png" width="332" height="368" alt="UNDAC"><span>Induction Course 2026<small>Nairobi, Kenya · 15–27 November</small></span></a>
   <nav class="nav" aria-label="Sections">
-    <a href="#programme" data-path="relive">Relive</a><a href="#library" data-path="learn">Learn</a><a href="#practise" data-path="practise">Practise</a><a href="#partners" data-path="people">People</a>
+    <a href="#programme" data-path="relive">Relive</a><a href="#library" data-path="learn">Learn</a><a href="#practise" data-path="practise">Practise</a>
   </nav>
   <div class="tools">
-    <button class="tool" id="findBtn" type="button" aria-label="Search the course" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K /"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>Search</span><kbd id="kbdHint">Ctrl K</kbd></button>
-    <button class="tool" id="share" type="button" aria-label="Copy the link to this page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span>Share</span></button>
-    <button class="tool dialb" id="logBtn" type="button" aria-haspopup="dialog" aria-label="Your review progress"><svg viewBox="0 0 36 36" aria-hidden="true"><circle class="d0" cx="18" cy="18" r="15"/><circle class="d1" id="dialArc" cx="18" cy="18" r="15" pathLength="100" transform="rotate(-90 18 18)"/></svg><span class="dlab">Progress</span><b id="dialPct">0%</b></button>
+    <button class="tool" id="findBtn" type="button" aria-label="Search Ctrl K" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K /"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>Search</span><kbd id="kbdHint">Ctrl K</kbd></button>
+    <button class="tool" id="share" type="button" aria-label="Share: copy the link to this page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span>Share</span></button>
+    <button class="tool dialb" id="logBtn" type="button" aria-haspopup="dialog" aria-label="Progress 0%: your review"><svg viewBox="0 0 36 36" aria-hidden="true"><circle class="d0" cx="18" cy="18" r="15"/><circle class="d1" id="dialArc" cx="18" cy="18" r="15" pathLength="100" transform="rotate(-90 18 18)"/></svg><span class="dlab">Progress</span> <b id="dialPct">0%</b></button>
   </div>
   <i class="readbar" id="readbar" aria-hidden="true"></i>
 </div></header>
 
-<main id="top"><span id="main-content" tabindex="-1"></span>
+<main id="top"><h1 class="sr" id="vh1" hidden></h1><span id="main-content" tabindex="-1"></span>
 <section class="cover" data-view="home" aria-labelledby="t"><canvas id="emblem" aria-hidden="true"></canvas><div class="etip" id="etip" hidden></div><div class="wrap">
   <div>
     <p class="eyebrow">Nairobi, Kenya · 15–27 November 2026</p>
     <h1 id="t">UNDAC Induction Course 2026</h1>
-    <p>Thirteen days of sessions, exercises and a simulated deployment. This page keeps the course together for the new members, facilitators and partners who made it: the course day by day, a replay of the SIMEX and a refresher on what was covered.</p>
-    <div class="btns"><a class="btn" href="#programme">Open the programme</a><a class="btn ghost" href="#refresh">Refresh your training</a></div>
+    <p>Everything from the Nairobi course, organised to keep you deployable. <b>Relive</b> the two weeks and the simulation, <b>learn</b> what each session taught with its slides, and <b>practise</b> until it sticks.</p>
+    <div class="btns"><a class="btn" href="#programme">Open the programme</a><a class="btn ghost" href="#library">Open the library</a></div>
     <div class="eline" id="eline">
       <div class="dayc" aria-live="polite"><b id="dayN">15–27 November 2026</b><small id="dayS">The emblem is made of the course photos</small></div>
       <label class="sr" for="dayR">Show the photos of one day</label><input type="range" id="dayR" min="0" max="13" step="1" value="13" aria-valuetext="All days">
@@ -816,14 +827,14 @@ main .eyebrow{color:var(--acc)}.cover .eyebrow{color:#b9d4ef}
   </div>
 </div></section>
 
-<div class="tiles" data-view="home" aria-label="Key figures">
-  <div class="tile"><b>13 days</b><span>15 to 27 November 2026</span></div>
-  <div class="tile"><b id="photoCount">—</b><span>photos and clips in the albums</span></div>
-  <div class="tile"><b>10</b><span>operational partners profiled</span></div>
-  <div class="tile"><b>5</b><span>steps in the SIMEX replay</span></div>
-</div>
-<div class="wrap" data-view="home"><p class="src">Facts last checked 4 December 2026 (<a href="#sources">sources and freshness</a>). Sources: dates from the <a href="#poster">course poster</a> (OCHA / UNDAC); partners from OCHA's brochure UNDAC Operational Partners (January 2019); photo and wall counts are live on this page.</p></div>
 
+
+
+<section class="band startband" data-view="home" aria-labelledby="st-h"><div class="wrap">
+  <p class="eyebrow">Start here</p>
+  <h2 id="st-h">Three ways back into the course</h2>
+  <div class="start-grid" id="startGrid"></div>
+</div></section>
 
 <section class="band sunk" id="poster" data-view="home" aria-labelledby="pst-h"><div class="wrap pst">
   <figure class="pst-frame">
@@ -844,19 +855,7 @@ main .eyebrow{color:var(--acc)}.cover .eyebrow{color:#b9d4ef}
   </div>
 </div></section>
 
-<section class="band startband" data-view="home" aria-labelledby="st-h"><div class="wrap">
-  <p class="eyebrow">Start here</p>
-  <h2 id="st-h">Three ways back into the course</h2>
-  <div class="start-grid" id="startGrid"></div>
-</div></section>
-
-<section class="band doorsband" data-view="home" aria-labelledby="dr-h"><div class="wrap">
-  <div class="sechead"><div><p class="eyebrow">Inside this page</p><h2 id="dr-h">Every section</h2></div>
-    <button type="button" class="findbig" id="findBig"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>Search sessions, photos, acronyms, partners…</span><kbd>/</kbd></button></div>
-  <a class="cont" id="cont" href="#" hidden></a>
-  <div class="doors" id="doors"></div>
-</div></section>
-<section class="band" id="course" data-view="days" aria-labelledby="c-h"><div class="wrap reel">
+<section class="band" id="course" data-view="home" aria-labelledby="c-h"><div class="wrap reel">
   <video controls preload="none" playsinline poster="img/reel-poster.jpg" aria-label="Video: a 60-second highlight reel of the course, with captions on deployment time, personal preparedness, the UNDAC Handbook methodology, a flood scenario and a simulated Reception and Departure Centre."><source src="media/reel.mp4" type="video/mp4"></video>
   <div>
     <p class="eyebrow">The course in 60 seconds</p>
@@ -872,17 +871,26 @@ main .eyebrow{color:var(--acc)}.cover .eyebrow{color:#b9d4ef}
   </div>
 </div></section>
 
-<section class="band" id="structure" data-view="programme" aria-labelledby="s-h"><div class="wrap">
-  <figure class="vband"><img src="img/d-202616-143246-1600.webp" alt="Participants gather in the courtyard of the course venue" loading="lazy" decoding="async"><figcaption>Monday 16 November, the first full day</figcaption></figure>
-  <p class="eyebrow">How the course was built</p>
-  <h2 id="s-h">Learn it, practise it, then live it</h2>
-  <p class="lede">The programme moves in three layers. Course sessions introduce each building block. A desk-top exercise (DTX) puts the blocks to work in week 1. A simulation exercise (SIMEX) in week 2 runs a full deployment, from arrival to handover, and is debriefed at length.</p>
-  <div class="phases" id="phases"></div>
-  <p class="src">Source: UNDAC Induction Course 2026 programme (OCHA / UNDAC), version of 18 November 2026. Session counts are taken from the programme.</p>
+<div class="tiles" data-view="home" aria-label="Key figures">
+  <div class="tile"><b>13 days</b><span>15 to 27 November 2026</span></div>
+  <div class="tile"><b id="photoCount">—</b><span>photos and clips in the albums</span></div>
+  <div class="tile"><b>10</b><span>operational partners profiled</span></div>
+  <div class="tile"><b>5</b><span>steps in the SIMEX replay</span></div>
+</div>
+<div class="wrap" data-view="home"><p class="src">Facts last checked 4 December 2026 (<a href="#sources">sources and freshness</a>). Sources: dates from the <a href="#poster">course poster</a> (OCHA / UNDAC); partners from OCHA's brochure UNDAC Operational Partners (January 2019); photo and wall counts are live on this page.</p></div>
+
+
+<section class="band doorsband" data-view="home" aria-labelledby="dr-h"><div class="wrap">
+  <div class="sechead"><div><p class="eyebrow">Inside this page</p><h2 id="dr-h">Every section</h2></div>
+    <button type="button" class="findbig" id="findBig"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>Search sessions, photos, acronyms, partners…</span><kbd>/</kbd></button></div>
+  <a class="cont" id="cont" href="#" hidden></a>
+  <div class="doors" id="doors"></div>
 </div></section>
 
+
 <section class="band sunk" id="programme" data-view="programme" aria-labelledby="g-h"><div class="wrap">
-  <div class="sechead"><div><p class="eyebrow">Programme</p><h2 id="g-h">The two weeks, session by session</h2></div><p class="muted small" style="margin:0;max-width:48ch">Select a session to see when it ran, the photos taken during it and where to refresh it. Select a day to open its album. Use the legend to show or hide each strand.</p></div>
+  <div class="sechead"><div><p class="eyebrow">Programme</p><h2 id="g-h">The two weeks, session by session</h2></div><p class="muted small" style="margin:0;max-width:48ch">Select a session to see its notes, slides and photos; the slides icon opens the deck directly. Select a day to open its album. Use the legend to show or hide each strand.</p></div>
+  <nav class="seg" aria-label="Programme: views"><a href="#programme" aria-current="true">Calendar</a><a href="#days">Photos by day</a><a href="#structure">How it was built</a></nav>
   <div class="tabs" role="tablist" aria-label="Programme weeks" id="calTabs">
     <button role="tab" id="ct-1" aria-controls="cal-1" aria-selected="true">Week 1 · Foundations and DTX<small>15–21 November</small></button>
     <button role="tab" id="ct-2" aria-controls="cal-2" aria-selected="false" tabindex="-1">Week 2 · Thematic sessions and SIMEX<small>22–27 November</small></button>
@@ -894,11 +902,21 @@ main .eyebrow{color:var(--acc)}.cover .eyebrow{color:#b9d4ef}
   <p class="src">Source: UNDAC Induction Course 2026 programme spreadsheet (OCHA / UNDAC, updated 18 November 2026). Times are local (Nairobi). Free time is left blank.</p>
 </div></section>
 
-<section class="band" id="days" data-view="days" aria-labelledby="d-h"><div class="wrap">
-  <div class="sechead"><div><p class="eyebrow">Albums</p><h2 id="d-h">The course, day by day</h2></div><p class="muted small" style="margin:0">Each photo is matched to the session running when it was taken. Select a photo to enlarge it; use the arrow keys to move through.</p></div>
+<section class="band" id="days" data-view="programme" aria-labelledby="d-h"><div class="wrap">
+  <nav class="seg" aria-label="Photos by day: views"><a href="#programme">Calendar</a><a href="#days" aria-current="true">Photos by day</a><a href="#structure">How it was built</a></nav>
+  <div class="sechead"><div><p class="eyebrow">Photos by day</p><h2 id="d-h">The course, day by day</h2></div><p class="muted small" style="margin:0">Each photo is matched to the session running when it was taken. Select a photo to enlarge it; use the arrow keys to move through.</p></div>
   <div class="tabs" role="tablist" aria-label="Albums" id="weekTabs"></div>
   <div id="weekPanels"></div>
   <p class="src">Photos and videos: UNDAC Induction Course 2026, shared by participants in the course folder (photographers to confirm). Readable name cards are blurred; phone clips have no sound. Photos and clips from 22 to 26 November added from contributors' uploads, matched by capture time. Session labels come from matching each photo's capture time with the programme.</p>
+</div></section>
+
+<section class="band" id="structure" data-view="programme" aria-labelledby="s-h"><div class="wrap">
+  <figure class="vband"><img src="img/d-202616-143246-1600.webp" alt="Participants gather in the courtyard of the course venue" loading="lazy" decoding="async"><figcaption>Monday 16 November, the first full day</figcaption></figure>
+  <p class="eyebrow">How the course was built</p>
+  <h2 id="s-h">Learn it, practise it, then live it</h2>
+  <p class="lede">The programme moves in three layers. Course sessions introduce each building block. A desk-top exercise (DTX) puts the blocks to work in week 1. A simulation exercise (SIMEX) in week 2 runs a full deployment, from arrival to handover, and is debriefed at length.</p>
+  <div class="phases" id="phases"></div>
+  <p class="src">Source: UNDAC Induction Course 2026 programme (OCHA / UNDAC), version of 18 November 2026. Session counts are taken from the programme.</p>
 </div></section>
 
 <section class="band sunk" id="simex" data-view="simex" aria-labelledby="sx-h"><div class="wrap">
@@ -949,18 +967,23 @@ main .eyebrow{color:var(--acc)}.cover .eyebrow{color:#b9d4ef}
   </div>
 </div></section>
 
-<section class="band sunk" id="refresh" data-view="refresh" aria-labelledby="r-h"><div class="wrap">
+<section class="band sunk" id="quizsec" data-view="quiz" aria-labelledby="qz-h"><div class="wrap">
   <p class="eyebrow">Knowledge check</p>
-  <h2 id="r-h">Keep the training fresh</h2>
-  <p class="lede">A knowledge check, the key concepts, two learning pathways and the handbook's acronyms. Everything here is drawn from the UNDAC Handbook (8th edition, 2024) and OCHA's own training pages, and points back to them.</p>
+  <h2 id="qz-h">Ten questions a round</h2>
+  <p class="lede">Questions drawn from the session decks and the UNDAC Handbook (8th edition, 2024). Each answer shows its source and, where a fact can change, how recently it was checked. Your best score is kept in this browser only.</p>
+  <div class="quiz" id="quiz" aria-live="polite"></div>
+</div></section>
+
+<section class="band sunk" id="refresh" data-view="refresh" aria-labelledby="r-h"><div class="wrap">
+  <p class="eyebrow">Concepts and acronyms</p>
+  <h2 id="r-h">The words and ideas behind the course</h2>
+  <p class="lede">The key concepts, two learning pathways and the handbook's acronyms, with a drill to learn them. Everything here is drawn from the UNDAC Handbook (8th edition, 2024) and OCHA's own training pages, and points back to them.</p>
   <div class="tabs" role="tablist" aria-label="Refresher" id="refTabs">
-    <button role="tab" id="tb-quiz" aria-controls="p-quiz" aria-selected="true">Knowledge check<small id="qN">10 questions per round</small></button>
-    <button role="tab" id="tb-cards" aria-controls="p-cards" aria-selected="false" tabindex="-1">Key concepts<small>6 cards</small></button>
+    <button role="tab" id="tb-cards" aria-controls="p-cards" aria-selected="true">Key concepts<small>6 cards</small></button>
     <button role="tab" id="tb-paths" aria-controls="p-paths" aria-selected="false" tabindex="-1">Learning pathways<small>2 routes and what comes next</small></button>
     <button role="tab" id="tb-gl" aria-controls="p-gl" aria-selected="false" tabindex="-1">Acronyms<small id="glN">from the handbook</small></button>
   </div>
-  <div class="panel" role="tabpanel" id="p-quiz" aria-labelledby="tb-quiz"><div class="quiz" id="quiz" aria-live="polite"></div></div>
-  <div class="panel" role="tabpanel" id="p-cards" aria-labelledby="tb-cards" hidden><div class="cards" id="cards"></div></div>
+  <div class="panel" role="tabpanel" id="p-cards" aria-labelledby="tb-cards"><div class="cards" id="cards"></div></div>
   <div class="panel" role="tabpanel" id="p-paths" aria-labelledby="tb-paths" hidden>
     <p>Each pathway is a suggested reading order through official resources. It is not a course and confers no credential. Your ticks are kept in this browser only.</p>
     <div class="paths" id="paths"></div>
@@ -1006,7 +1029,7 @@ main .eyebrow{color:var(--acc)}.cover .eyebrow{color:#b9d4ef}
   </div>
 </div></section>
 
-<section class="band" id="sources" data-view="refresh" aria-labelledby="fr-h"><div class="wrap">
+<section class="band" id="sources" data-view="sources" aria-labelledby="fr-h"><div class="wrap">
   <p class="eyebrow">Sources and freshness</p>
   <h2 id="fr-h">How current is each fact on this page?</h2>
   <p class="lede">Every time-sensitive fact, figure and quiz answer is listed here with its source, the day it was last checked and the day it is due for review. A review date that passes is flagged automatically.</p>
@@ -1023,13 +1046,14 @@ main .eyebrow{color:var(--acc)}.cover .eyebrow{color:#b9d4ef}
   <p class="lede">Short revision notes drawn from the course&rsquo;s own slide decks, one card per session. The decks remain the reference: each card links to its deck in the course Drive, and every session in the programme lists its slides. Links open for anyone with access to the course folder.</p>
   <h3 class="lib-h">Numbers worth remembering</h3>
   <ul class="lib-stats" id="libStats" tabindex="0" aria-label="Numbers worth remembering"></ul>
+  <div class="libbar"><div class="seg segb" id="libSort" role="group" aria-label="Order the notes"></div></div>
   <div class="chips" id="libChips" role="group" aria-label="Filter sessions by theme"></div>
   <p class="small muted" id="libCount" aria-live="polite"></p>
   <div class="lib-grid" id="libGrid"></div>
   <p class="src">Source: UNDAC Induction Course 2026 session decks (OCHA / UNDAC and partners), course Drive, Week 1 &amp; DTX and Week 2 session folders, November 2026; UNDAC Standard Terms of Reference (Handbook B.4). Paraphrased for revision. Names, contact details and participant lists are left out.</p>
 </div></section>
 
-<section class="band" id="partners" data-view="partners" aria-labelledby="p-h"><div class="wrap">
+<section class="band" id="partners" data-view="people" aria-labelledby="p-h"><div class="wrap">
   <p class="eyebrow">Partners</p>
   <h2 id="p-h">The people behind the course and the system</h2>
   <div class="course-p">
@@ -1039,13 +1063,13 @@ main .eyebrow{color:var(--acc)}.cover .eyebrow{color:#b9d4ef}
   </div>
   <h3>UNDAC operational partners</h3>
   <p>Governments, NGOs, private companies and UN entities that deploy with or alongside UNDAC teams, providing what a small team of coordination specialists cannot carry alone. They are listed with the partners most present on the course first: Atlas Logistique, MapAction and the International Humanitarian Partnership, then the others by how closely they deploy with UNDAC teams. Select a service to see who provides it; "Seen on the course" opens the course photo where a partner appears.</p>
-  <div class="lwall" id="lwall" role="list" aria-label="Partner logos"></div>
+  <div class="lwall" id="lwall" role="group" aria-label="Partner logos"></div>
   <div class="chips" id="chips" role="group" aria-label="Filter by service"></div>
   <div class="pgrid" id="pgrid"></div>
   <p class="src">Logos: each organisation's own published logo (vectorised or cleaned for display; use to be confirmed with each partner). Profiles summarise OCHA's brochure UNDAC Operational Partners (January 2019); the current list is kept by OCHA's Emergency Response Section on the <a href="https://undac.un.org/en/undac-network">UNDAC Network page</a>. Partner photos: credits as shown, reuse to confirm.</p>
 </div></section>
 
-<section class="band sunk" id="class" hidden data-view="class" aria-labelledby="k-h"><div class="wrap">
+<section class="band sunk" id="class" hidden data-view="people" aria-labelledby="k-h"><div class="wrap">
   <p class="eyebrow">Class of 2026</p>
   <h2 id="k-h">The class wall</h2>
   <p class="lede">New members, facilitators and partners from the Nairobi course, in their own words. To be added, send the course team your name as you want it shown, your organisation, your country and one line about the course.</p>
@@ -1068,7 +1092,7 @@ main .eyebrow{color:var(--acc)}.cover .eyebrow{color:#b9d4ef}
 <footer>
 <div class="wrap" style="padding-top:0"><p class="small" style="margin:0 0 18px"><a href="/" style="color:inherit">← Back to solinvictus.app</a></p></div><div class="wrap cols">
   <img src="img/logo-lockup.png" width="332" height="491" alt="UNDAC – United Nations Disaster Assessment and Coordination">
-  <div><h3>About this page</h3><p>A keepsake page for the UNDAC Induction Course 2026, built from the UNDAC Knowledge Gateway project. It is not the official UNDAC website; for current information go to <a href="https://undac.un.org/">undac.un.org</a>.</p></div>
+  <div><h3>About this page</h3><p>A keepsake page for the UNDAC Induction Course 2026, built from the UNDAC Knowledge Gateway project. It is not the official UNDAC website; for current information go to <a href="https://undac.un.org/">undac.un.org</a>.</p><p><a href="#sources">How the facts on this page are checked</a></p></div>
   <div><h3>Official sources</h3><p><a href="https://undac.un.org/en/about-undac">About UNDAC</a><br><a href="https://reliefweb.int/report/world/undac-handbook-8th-edition">UNDAC Handbook, 8th edition</a><br><a href="https://sites.google.com/dialoguing.org/oplg/courses/undac-induction">UNDAC Induction Course page</a><br><a href="https://undac.un.org/en/resources">UNDAC resources and training</a></p></div>
   <div><h3>Photos</h3><p>UNDAC Induction Course 2026, shared by participants (photographers to confirm). Location and device data removed; readable name cards blurred.</p></div>
 </div></footer>
@@ -1250,23 +1274,26 @@ function cal(w){
   const pick=`<div class="daypick">${days.map(d=>`<button data-pick="${d}" aria-pressed="${selDay[w]==d}"><b>${d}</b><small>${wd(d).slice(0,3)}</small></button>`).join('')}</div>`;
   const cols=days.map(d=>{const bl=PROG.filter(p=>p.d==d).map(p=>{const top=(mins(p.s)-START)*PXM,ht=Math.max((mins(p.e)-mins(p.s))*PXM-2,12);const sm=ht<30;
      return p.ty=='meal'&&!slidesFor(p)?`<div class="blk meal sm c-meal ty-meal" style="top:${top}px;height:${ht}px">${p.name}</div>`
-     :`${slideBtn(p,top)}<button class="blk c-${p.ty} ty-${p.ty} ${sm?'sm':''} ${deckList(p)?(deckList(p).length>1?'hasl hasl2':'hasl'):''}" data-p="${p.i}" aria-pressed="${selP===p.i}" style="top:${top}px;height:${ht}px" aria-label="${esc(label(p))}, ${wd(d)} ${d} November, ${p.s}–${p.e}">${p.photos.length?`<span class="cam">${p.photos.length}</span>`:''}${p.n?`<span class="nn">${p.n}.</span>`:''}${esc(p.name)}</button>`}).join('');
+     :`${slideBtn(p,top)}${p.photos.length?`<span class="cam-o c-${p.ty}" aria-hidden="true" style="top:${top+3}px;right:${deckList(p)?(deckList(p).length>1?48:31):5}px">${p.photos.length}</span>`:''}<button class="blk c-${p.ty} ty-${p.ty} ${sm?'sm':''} ${deckList(p)?(deckList(p).length>1?'hasl hasl2':'hasl'):''} ${p.photos.length?'hasph':''}" data-p="${p.i}" aria-pressed="${selP===p.i}" style="top:${top}px;height:${ht}px" aria-label="${esc(label(p))}, ${wd(d)} ${d} November, ${p.s}–${p.e}${p.photos.length?', '+p.photos.length+(p.photos.length>1?' photos':' photo'):''}">${p.n?`<span class="nn">${p.n}.</span> `:''}${esc(p.name)}</button>`}).join('');
      return `<div class="daycol ${selDay[w]==d?'sel':''}" data-d="${d}">${bl}</div>`}).join('');
   const hds=days.map((d,k)=>`<button class="hd ${PH.some(x=>x.d==d)?'hasph':''}" style="grid-column:${k+2}" data-day="${d}" title="${PH.some(x=>x.d==d)?'Open this day\'s album':'No photos for this day'}"><b>${d} Nov</b><small>${wd(d)}</small></button>`).join('');
   document.getElementById('cal-'+w).innerHTML=pick+`<div class="cal ${[...hidden].map(t=>'hide-'+t).join(' ')}" style="--h:${hh}px;--hr:${HR*2}px;--n:${days.length}">${hds}<div class="times">${times.join('')}</div>${cols}</div>`;
 }
 function detail(i){const p=PROG[i];const box=$('#detail');box.className='detail c-'+p.ty;
   const link=REF.find(r=>r[0].test(p.name));
-  box.innerHTML=`<div><span class="sess">${TYN[p.ty]}</span><h3>${esc(label(p))}</h3><p class="meta">${wd(p.d)} ${p.d} November 2026 · ${p.s}–${p.e} · Day ${p.d-14} · Week ${p.d<22?1:2}</p>${(()=>{const Ls=window.__libsFor?__libsFor(p.name):[];return Ls.map(L=>`<button type="button" class="go golib" data-libn="${L.id}">Session notes: ${esc(L.t)}</button><br>`).join('')})()}${slidesFor(p)}${link?`<a class="go" href="${link[1]}">${link[2]}</a>`:''}${PH.some(x=>x.d==p.d)?`<br><a class="go" href="#day-${p.d}">Open the album for ${p.d} November</a>`:''}</div>
+  box.innerHTML=`<div><span class="sess">${TYN[p.ty]}</span><h3>${esc(label(p))}</h3><p class="meta">${wd(p.d)} ${p.d} November 2026 · ${p.s}–${p.e} · Day ${p.d-14} · Week ${p.d<22?1:2}</p>${(()=>{const Ls=window.__libsFor?__libsFor(p.name):[];return Ls.map(L=>`<div class="dnote"><p>${esc(L.sum)}</p><p class="drule"><b>Field rule</b> ${esc(L.rule)}</p><button type="button" class="go golib" data-libn="${L.id}">Read the notes: ${esc(L.t)}</button></div>`).join('')})()}${slidesFor(p)}${link?`<a class="go" href="${link[1]}">${link[2]}</a>`:''}${PH.some(x=>x.d==p.d)?`<br><a class="go" href="#day-${p.d}">Open the album for ${p.d} November</a>`:''}<br><button type="button" class="go dshare" data-share="${i}">Copy a link to this session</button></div>
    <div>${p.photos.length?`<p class="small muted" style="margin:0 0 6px">${p.photos.length} ${p.photos.length>1?'photos':'photo'} from this session</p><div class="thumbs">${p.photos.map(x=>`<button data-n="${x.i}" aria-label="Open: ${esc(x.cap)}"><img src="${x.t=='vid'?x.poster:x.src}" alt="${esc(x.alt)}" loading="lazy"></button>`).join('')}</div>`:'<p class="small muted">No photos from this session in the course folder.</p>'}</div>`}
-const REF=[[/OSOCC/i,'#osocc','Refresh: inside the OSOCC'],[/civil–military|Environmental|USAR|EMT/i,'#osocc','Refresh: where this sits in the OSOCC operations function'],[/partners marketplace/i,'#partners','See the UNDAC operational partners'],[/Handbook|building blocks|Plan of action|preparedness|contract|readiness/i,'#refresh','Refresh: knowledge check and key concepts'],[/media/i,'#osocc','Refresh: media sits in the OSOCC situation function']];
+const REF=[[/OSOCC/i,'#osocc','Refresh: inside the OSOCC'],[/civil–military|Environmental|USAR|EMT/i,'#osocc','Refresh: where this sits in the OSOCC operations function'],[/partners marketplace/i,'#partners','See the UNDAC operational partners'],[/Handbook|building blocks|Plan of action|preparedness|contract|readiness/i,'#refresh','Refresh: key concepts and acronyms'],[/media/i,'#osocc','Refresh: media sits in the OSOCC situation function']];
 const showCal=tabs($('#calTabs'));
 function drawCal(){cal(1);cal(2)}
+[1,2].forEach(w=>{const el=document.getElementById('cal-'+w);let x0=null,y0=0;el.addEventListener('touchstart',e=>{if(innerWidth>760||e.target.closest('.slk'))return;x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+  el.addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;if(Math.abs(dx)<60||Math.abs(dy)>Math.abs(dx))return;const days=w==1?[15,16,17,18,19,20,21]:[22,23,24,25,26,27],k=days.indexOf(selDay[w])+(dx<0?1:-1);if(k<0||k>=days.length)return;selDay[w]=days[k];drawCal();const b=document.querySelector(`#cal-${w} [data-pick="${days[k]}"]`);b&&b.scrollIntoView({block:'nearest',inline:'center'})},{passive:true})});
 drawCal();
 const first=PROG.find(p=>p.n==11);selP=first.i;drawCal();detail(first.i);
 document.addEventListener('click',e=>{
-  const b=e.target.closest('.blk[data-p]');if(b){selP=+b.dataset.p;drawCal();detail(selP);const nb=document.querySelector(`.blk[data-p="${selP}"]`);nb&&nb.focus();return}
+  const b=e.target.closest('.blk[data-p]');if(b){selP=+b.dataset.p;drawCal();detail(selP);history.replaceState(null,'','#session-'+selP);const nb=document.querySelector(`.blk[data-p="${selP}"]`);nb&&nb.focus();return}
   const l=e.target.closest('.lg');if(l){const t=l.dataset.t;hidden.has(t)?hidden.delete(t):hidden.add(t);l.setAttribute('aria-pressed',!hidden.has(t));drawCal();return}
+  const sh=e.target.closest('[data-share]');if(sh){const u=location.href.split('#')[0]+'#session-'+sh.dataset.share;(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>{sh.textContent='Link copied'},()=>{sh.textContent=u});setTimeout(()=>{sh.textContent='Copy a link to this session'},2500);return}
   const pk=e.target.closest('[data-pick]');if(pk){const d=+pk.dataset.pick;selDay[d<22?1:2]=d;drawCal();return}
   const hd=e.target.closest('.hd[data-day]');if(hd){goDay(+hd.dataset.day)}
 });
@@ -1279,7 +1306,7 @@ function renderWeeks(){
   $('#weekTabs').innerHTML=AW.map((w,i)=>{const c=w.id=='w0'?UNDATED.length:PH.filter(x=>w.days.includes(x.d)).length;return `<button role="tab" id="tb-${w.id}" aria-controls="${w.id}" aria-selected="${i==0}" ${i?'tabindex="-1"':''}>${w.tab}<small>${w.sub} · ${c} photos and clips</small></button>`}).join('');
   $('#weekPanels').innerHTML=AW.map((w,i)=>`<div class="week" role="tabpanel" id="${w.id}" aria-labelledby="tb-${w.id}" ${i?'hidden':''}>`+(w.id=='w0'?`<section class="day"><header><h4>Not dated</h4><p>These clips and photos were shared without a capture date, so they are not placed on a day.</p></header><div class="album">${UNDATED.map(tile).join('')}</div></section>`:
     w.days.map(d=>{const ps=PH.filter(x=>x.d==d).sort((a,b)=>a.tm<b.tm?-1:1);const ss=PROG.filter(p=>p.d==d&&p.ty!='meal');
-      return `<section class="day" id="day-${d}" aria-labelledby="dh-${d}"><header><div class="dn">Day ${d-14}</div><h4 id="dh-${d}">${wd(d)} ${d} November</h4>
+      return `<section class="day" id="day-${d}" aria-labelledby="dh-${d}"><header><div class="dn">Day ${d-14}</div><h3 id="dh-${d}">${wd(d)} ${d} November</h3>
       <ul class="prog-list">${ss.map(p=>`<li class="c-${p.ty}"><time>${p.s}</time>${esc(label(p))}</li>`).join('')||'<li class="c-meal">Free day</li>'}</ul>
       <p class="small muted" style="margin-top:8px">${ps.length?cnt2(ps):'No photos for this day in the course folder.'}</p></header>
       <div class="album">${ps.map(tile).join('')}</div></section>`}).join(''))+`</div>`).join('');
@@ -1333,7 +1360,7 @@ const ST=[
  {k:'Step 5',vid:{kind:'play',src:'media/endex.mp4',poster:'img/endex-poster.webp',href:'https://drive.google.com/file/d/1sHXw4tcUCSXlSNoMrNsC41jCvUeGmCZS/view',t:'ENDEX: the end of the exercise',d:'10-second illustrated clip that closed the SIMEX. Epeigonia is a fictional country.'},t:'Debriefs',w:'26–27 November',when:'Thursday 26 and Friday 27 November',
   did:'Teams walked back through the response together in the operations room, then in three more debriefs, a session on leadership styles and final mentor feedback.',
   hb:'A mission report is completed at the end of each mission. It focuses on what the team did, best practices, suggested improvements to contingency plans and updates to the UNDAC methodology, and it is part of the exit and handover strategy.',cite:'UNDAC Handbook, 8th ed., C.3.2',
-  ask:'Write down one thing you would do differently on a real mission.',ph:['d-202626-083619','h-6671','d-202626-084505','d-202626-122538'],go:['#refresh','Refresh: test yourself']}];
+  ask:'Write down one thing you would do differently on a real mission.',ph:['d-202626-083619','h-6671','d-202626-084505','d-202626-122538'],go:['#quizsec','Practise: test yourself']}];
 let si=0;
 const byKey=k=>flat.find(x=>x.src&&(x.src.includes('/'+k+'-')||x.src.endsWith('/'+k+'.mp4')));
 function railDraw(){
@@ -1512,7 +1539,7 @@ function partners(){
    <details><summary>With UNDAC teams</summary><p>${p[5]}</p><p><a href="${p[7]}">${p[6]}</a></p>${p[8]?`<p class="cr">${p[8]} (reuse to confirm)</p>`:''}</details></div></article>`}).join('');
 }
 partners();
-$('#lwall').innerHTML=PT.map((p,i)=>LOGO[p[0]]?`<button role="listitem" class="lw" data-pc="${i}" title="${esc(p[0])}"><img src="img/logos/${LOGO[p[0]]}" alt="${esc(p[0])}" loading="lazy"></button>`:'').join('');
+$('#lwall').innerHTML=PT.map((p,i)=>LOGO[p[0]]?`<button type="button" class="lw" data-pc="${i}" title="${esc(p[0])}"><img src="img/logos/${LOGO[p[0]]}" alt="${esc(p[0])}" loading="lazy"></button>`:'').join('');
 $('#lwall').addEventListener('click',e=>{const b=e.target.closest('[data-pc]');if(!b)return;filt=-1;partners();const c=document.getElementById('pc-'+b.dataset.pc);if(c){c.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});c.classList.remove('flash');void c.offsetWidth;c.classList.add('flash')}});
 $('#chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;filt=+b.dataset.f;partners();$(`.chip[data-f="${filt}"]`)?.focus()});
 
@@ -1580,7 +1607,8 @@ lb.addEventListener('close',()=>{if(/^#photo-/.test(location.hash))setHash('')})
 /* the lightbox's own delegated click handler opens [data-n] only outside the dialog: handle the strip here */
 $('#lbX2').addEventListener('click',e=>{const b=e.target.closest('.strip [data-n]');if(b)open(+b.dataset.n)});
 
-function openSession(i){const p=PROG[i];if(!p)return;const w=p.d<22?1:2;selDay[w]=p.d;selP=i;const t=document.getElementById('ct-'+w);t&&t.click();drawCal();detail(i);go('#programme');
+window.__openSession=i=>openSession(i);
+function openSession(i){const p=PROG[i];if(!p)return;history.replaceState(null,'','#session-'+i);const w=p.d<22?1:2;selDay[w]=p.d;selP=i;const t=document.getElementById('ct-'+w);t&&t.click();drawCal();detail(i);go('#programme');
   setTimeout(()=>{const b=document.querySelector(`.blk[data-p="${i}"]`);b&&b.focus({preventScroll:true})},400)}
 
 /* SIMEX deep link */
@@ -1611,7 +1639,7 @@ const LPH=[['before','Before you go'],['arrive','Arrive and set up'],['coord','C
 const LPM={opening:'before',undac:'before',tor:'before',psea:'before',contract:'before',it:'before',poa:'arrive',osocc:'arrive',security:'arrive',coord:'coord',usar:'coord',emt:'coord',cmcoord:'coord',env:'coord',im:'understand',sitan:'understand',report:'understand',viz:'understand',media:'communicate',facil:'communicate',finance:'fund',handover:'leave',simexl:'after',ai:'after',prep:'before',firstmeet:'arrive',team:'arrive',meetings:'coord',partners:'coord',protect:'understand',aap:'communicate',pathway:'after'};
 const LLES={undac:['role'],tor:['role'],psea:['psea'],contract:['load'],it:['read'],poa:['track','load'],osocc:['role','load'],security:['deliver'],coord:['loop','track'],usar:['role'],emt:['role'],cmcoord:['role'],env:['env'],im:['source','read'],sitan:['pin','source'],report:['read','deliver'],viz:['loop'],media:['deliver'],facil:['load'],finance:['pin'],handover:['track','loop'],simexl:['loop','read','track'],ai:['ai','source'],firstmeet:['role','read'],meetings:['loop'],partners:['role'],protect:['psea','pin'],aap:['loop','psea']};
 const phOf=id=>LPM[id]||'before',phN=id=>LPH.findIndex(p=>p[0]===phOf(id))+1,phL=id=>(LPH.find(p=>p[0]===phOf(id))||['',''])[1];
-let lfilt='all';
+let lfilt='all',lsort=store.get('ind26-lsort','day');
 const libSeen=()=>new Set(store.get('ind26-lib',[]));
 window.__libProg=()=>[libSeen().size,LIB.length];
 window.__libFor=name=>LIB.find(x=>x.pn&&(name===x.pn||name===x.pn+' (continued)'));
@@ -1621,18 +1649,22 @@ const libDate=x=>x.dl||(x.pn===null?'Reference':`${wd(x.d)} ${x.d} Nov`);
 function libCard(x,seen){const qn=Q.filter(q=>q.t===x.id).length;
   return `<article class="lib-card${seen.has(x.id)?' seen':''}" id="lib-${x.id}" aria-labelledby="lib-${x.id}-h"><header><span class="lib-tag"><span class="lib-n" aria-hidden="true">${phN(x.id)}</span>${esc(phL(x.id))}</span><span>${seen.has(x.id)?'<span class="seen-m">✓ read · </span>':''}${libDate(x)}</span></header>
     <h3 id="lib-${x.id}-h">${esc(x.t)}</h3><p class="lib-sum">${esc(x.sum)}</p><p class="lib-rule"><b>Field rule</b>${esc(x.rule)}</p>
-    <div class="lib-act"><button type="button" data-lo="${x.id}">Open notes<span class="sr">: ${esc(x.t)}</span></button>${qn?`<button type="button" data-lq="${x.id}">Test yourself (${qn})</button>`:''}</div></article>`}
+    <div class="lib-act"><button type="button" data-lo="${x.id}">Open notes<span class="sr">: ${esc(x.t)}</span></button>${x.pn&&PROG.some(p=>p.name===x.pn)?`<button type="button" data-lsess="${PROG.findIndex(p=>p.name===x.pn)}">Session<span class="sr">: ${esc(x.t)} in the programme</span></button>`:''}${qn?`<button type="button" data-lq="${x.id}">Test yourself (${qn})</button>`:''}</div></article>`}
 function libDraw(){
   $('#libStats').innerHTML=LST.map(([n,l,src])=>`<li><b>${esc(n)}</b><span>${esc(l)}</span><small>Source: ${esc(src)}</small></li>`).join('');
   const cnt=k=>LIB.filter(x=>k==='all'||phOf(x.id)===k).length;
   $('#libChips').innerHTML=[['all','All phases'],...LPH].map(([k,l],n)=>`<button class="chip" data-lf="${k}" aria-pressed="${lfilt===k}">${n?n+' · ':''}${esc(l)} <span class="muted">${cnt(k)}</span></button>`).join('');
+  $('#libSort').innerHTML=[['day','By course day'],['phase','By mission phase']].map(([k,l])=>`<button type="button" data-ls="${k}" aria-pressed="${lsort===k}">${l}</button>`).join('');
   const seen=libSeen(),ph=lfilt==='all'?LPH:LPH.filter(p=>p[0]===lfilt);
-  $('#libCount').textContent=`${seen.size} of ${LIB.length} notes opened in this browser. Cards follow the mission cycle, from before you deploy to after the exercise.`;
+  $('#libCount').textContent=`${seen.size} of ${LIB.length} notes opened in this browser. `+(lsort==='day'?'Cards follow the course, day by day.':'Cards follow the mission cycle, from before you deploy to after the exercise.');
+  if(lsort==='day'){const pool=LIB.filter(x=>lfilt==='all'||phOf(x.id)===lfilt),ds=[...new Set(pool.map(x=>x.pn===null?99:x.d))].sort((a,b)=>a-b);
+    $('#libGrid').innerHTML=ds.map(d=>{const list=pool.filter(x=>(x.pn===null?99:x.d)===d);return `<h3 class="lib-ph">${d===99?'Reference':`${wd(d)} ${d} November <small>Day ${d-14} · ${list.length} session${list.length>1?'s':''}</small>`}</h3><div class="lib-grid">${list.map(x=>libCard(x,seen)).join('')}</div>`}).join('');return}
   $('#libGrid').innerHTML=ph.map(([k,l])=>{const list=LIB.filter(x=>phOf(x.id)===k);if(!list.length)return'';
     return `<h3 class="lib-ph"><span class="lib-n" aria-hidden="true">${LPH.findIndex(p=>p[0]===k)+1}</span>${esc(l)} <small>${list.length} session${list.length>1?'s':''}</small></h3><div class="lib-grid">${list.map(x=>libCard(x,seen)).join('')}</div>`}).join('');
 }
 libDraw();
 $('#libGrid').classList.remove('lib-grid');
+$('#libSort').addEventListener('click',e=>{const b=e.target.closest('[data-ls]');if(!b)return;lsort=b.dataset.ls;store.set('ind26-lsort',lsort);libDraw();$('#libSort [aria-pressed=true]').focus()});
 $('#libChips').addEventListener('click',e=>{const b=e.target.closest('[data-lf]');if(!b)return;lfilt=b.dataset.lf;libDraw();$('#libChips [aria-pressed=true]').focus()});
 const dlg=document.createElement('dialog');dlg.className='lib-dlg';dlg.id='libDlg';dlg.setAttribute('aria-labelledby','libDlgH');document.body.appendChild(dlg);
 let dlgFrom=null;
@@ -1653,13 +1685,14 @@ dlg.addEventListener('close',()=>{const id=dlg.dataset.id;libDraw();if(!dlg.data
 dlg.addEventListener('click',e=>{if(e.target===dlg){dlg.close();return}
   const id=dlg.dataset.id,away=f=>{dlg.dataset.away=1;dlg.close();f()};
   if(e.target.closest('.dx'))dlg.close();
-  else if(e.target.closest('[data-dq]'))away(()=>{$('#tb-quiz').click();newRound(id);quiz();go('#refresh')});
+  else if(e.target.closest('[data-dq]'))away(()=>{newRound(id);quiz();go('#quizsec')});
   else if(e.target.closest('[data-ds]'))away(()=>openSession(+e.target.closest('[data-ds]').dataset.ds));
   else if(e.target.closest('[data-dl]')){const k=e.target.closest('[data-dl]').dataset.dl;away(()=>openSxl(k))}
   else if(e.target.closest('[data-dp]')){const n=+e.target.closest('[data-dp]').dataset.dp;away(()=>open(n))}});
-$('#libGrid').addEventListener('click',e=>{const o=e.target.closest('[data-lo]'),q=e.target.closest('[data-lq]');
+$('#libGrid').addEventListener('click',e=>{const s=e.target.closest('[data-lsess]');if(s){openSession(+s.dataset.lsess);return}
+  const o=e.target.closest('[data-lo]'),q=e.target.closest('[data-lq]');
   if(o)libOpen(o.dataset.lo);
-  if(q){$('#tb-quiz').click();newRound(q.dataset.lq);quiz();go('#refresh')}});
+  if(q){newRound(q.dataset.lq);quiz();go('#quizsec')}});
 function openLib(id,open){lfilt='all';libDraw();const c=document.getElementById('lib-'+id);if(!c)return;go('#lib-'+id);
   if(open)setTimeout(()=>libOpen(id),350);else{c.classList.add('hl');setTimeout(()=>c.classList.remove('hl'),2200)}}
 window.__openLib=openLib;
@@ -1685,7 +1718,7 @@ $('#sxlList').addEventListener('change',e=>{const c=e.target.closest('[data-hb]'
 $('#sxlHot').innerHTML=SXH.map(q=>`<li>${esc(q)}</li>`).join('');
 
 $('#prQn').textContent=`Ten questions drawn at random from a bank of ${Q.length}, or a short round on one session from the Library.`;
-$('#prQuiz').onclick=()=>{$('#tb-quiz').click();newRound();quiz();go('#refresh')};
+$('#prQuiz').onclick=()=>{newRound();quiz();go('#quizsec')};
 function printCard(){const fc=$('#fieldcard');
   fc.innerHTML=`<h1>UNDAC field card</h1><p class="fs">UNDAC Induction Course 2026, Nairobi · habits from the SIMEX debriefs and field rules from the session decks · keep it with your deployment kit</p>
   <div class="cols"><h2>Eleven habits</h2><ol>${SXL.map(([k,h,p,f])=>`<li><b>${esc(h)}.</b> ${esc(f)}</li>`).join('')}</ol>
@@ -1699,8 +1732,8 @@ function openSxl(k){go(k?'#sxl-'+k:'#practise');if(k){const e=document.getElemen
 window.__openSxl=openSxl;
 SXL.forEach(([k,h,p,f])=>add({ty:'SIMEX step',title:'SIMEX lesson: '+h,sub:f,kw:p+' simex lesson hotwash executive summary',ic:'!',run:()=>openSxl(k)}));
 
-const NPATHS=[['relive','Relive','What happened',['programme','days','simex']],['learn','Learn','What it means',['library','osocc']],['practise','Practise','Can I do it',['practise','refresh']],['people','People','Who made it',['partners','class']]];
-const VNAME={programme:'Programme',days:'Albums',simex:'SIMEX replay',library:'Library',osocc:'Inside the OSOCC',practise:'Habits and drills',refresh:'Knowledge check',partners:'Partners',class:'Class of 2026'};
+const NPATHS=[['relive','Relive','What happened',['programme','simex','people']],['learn','Learn','What it means',['library','osocc','refresh']],['practise','Practise','Can I do it',['practise','quiz']]];
+const VNAME={programme:'Programme and photos',simex:'SIMEX replay',people:'Partners',library:'Library',osocc:'Inside the OSOCC',refresh:'Concepts and acronyms',practise:'Habits and drills',quiz:'Knowledge check',days:'Albums',partners:'Partners',class:'Class of 2026'};
 const LIVEV=new Set([...document.querySelectorAll('[data-view]')].filter(e=>!e.hidden).map(e=>e.dataset.view));
 const vFirst=v=>LIVEV.has(v)?document.querySelector(`[data-view="${v}"]`):null;
 NPATHS.forEach(([k,l,,vs])=>{const live=vs.filter(vFirst);live.forEach(v=>{const sec=vFirst(v),w=sec.querySelector('.wrap')||sec;
@@ -1714,7 +1747,7 @@ function startDraw(){const g=$('#startGrid');if(!g)return;
     <span class="sp">${p[0]}</span><span class="sbar" aria-hidden="true"><i style="width:${Math.round(Math.min(1,p[1])*100)}%"></i></span><a class="go2" href="${p[3]}">${p[2]} <span aria-hidden="true">&nbsp;→</span></a></div>`}).join('')}
 addEventListener('viewchange',e=>{const v=e.detail;document.querySelectorAll('[data-path]').forEach(a=>{const P=NPATHS.find(p=>p[0]===a.dataset.path);if(P&&P[3].includes(v))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});if(v==='home')startDraw()});
 LIB.forEach(x=>add({ty:'Session notes',title:x.t,sub:'Library · '+phN(x.id)+' '+phL(x.id)+' · '+x.sum,kw:x.pts.join(' ')+' '+x.rule+' '+x.tryit,ic:'¶',run:()=>openLib(x.id,true)}));
-Q.forEach((x,i)=>add({ty:'Question',title:x.q,sub:'Knowledge check · '+x.s,kw:x.o.join(' '),ic:'?',run:()=>{$('#tb-quiz').click();newRound(null,x);quiz();go('#refresh')}}));
+Q.forEach((x,i)=>add({ty:'Question',title:x.q,sub:'Knowledge check · '+x.s,kw:x.o.join(' '),ic:'?',run:()=>{newRound(null,x);quiz();go('#quizsec')}}));
 PT.forEach(p=>add({ty:'Partner',title:p[0],sub:p[1],kw:p[4]+' '+p[5],ic:p[0].slice(0,2),run:()=>{filt=-1;partners();go('#partners');setTimeout(()=>{const h=[...document.querySelectorAll('#pgrid h3')].find(h=>h.textContent===p[0]);flashEl(h&&h.closest('article'))},350)}}));
 GL.forEach(([a,f])=>add({ty:'Acronym',title:a,sub:f,ic:'Aa',ex:GLC.has(a)?6:0,run:()=>{$('#tb-gl').click();$('#glq').value=a;glDraw();go('#refresh')}}));
 const TYW={Section:30,'SIMEX step':14,'Session notes':13,Day:12,Session:10,OSOCC:9,Concept:8,Partner:8,Acronym:6,Question:3,Photo:2,Clip:2};
@@ -1762,7 +1795,7 @@ $('#palX').onclick=()=>pal.close();
 pal.addEventListener('click',e=>{if(e.target===pal)pal.close()});
 pal.addEventListener('close',()=>{palFrom&&palFrom.focus&&palFrom.focus({preventScroll:true})});
 $('#findBtn').onclick=()=>palOpen('');
-if(/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent))$('#kbdHint').textContent='⌘K';
+if(/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent))$('#kbdHint').textContent='⌘K';$('#findBtn').setAttribute('aria-label','Search ⌘K');
 document.addEventListener('keydown',e=>{
   const typing=/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName)||document.activeElement?.isContentEditable;
   if((e.key==='k'||e.key==='K')&&(e.metaKey||e.ctrlKey)){e.preventDefault();pal.open?pal.close():palOpen('')}
@@ -1806,7 +1839,7 @@ const totalSteps=PATHS.reduce((n,p)=>n+p.s.length,0);
 function logData(){
   const best=store.get('ind26-best',0),sim=store.get('ind26-simex',[]).length,cs=GL.filter(([a])=>GLC.has(a)),m=mastered(cs),pd=store.get('ind26-paths',{}),pn=Object.values(pd).filter(Boolean).length;
   return [
-    {t:'Knowledge check',v:`${best} / ${ROUND}`,p:best/ROUND,d:'Your best score on a ten-question round.',a:'Take the check',run:()=>{$('#tb-quiz').click();go('#refresh')}},
+    {t:'Knowledge check',v:`${best} / ${ROUND}`,p:best/ROUND,d:'Your best score on a ten-question round.',a:'Take the check',run:()=>{go('#quizsec')}},
     {t:'Session notes',v:`${(window.__libProg?__libProg():[0,22])[0]} / ${(window.__libProg?__libProg():[0,22])[1]}`,p:window.__libProg?__libProg()[0]/__libProg()[1]:0,d:'Library cards you have opened.',a:'Open the library',run:()=>go('#library')},
     {t:'Habits',v:`${(window.__habProg?__habProg():[0,10])[0]} / ${(window.__habProg?__habProg():[0,10])[1]}`,p:window.__habProg?__habProg()[0]/__habProg()[1]:0,d:'SIMEX habits you have ticked.',a:'Open Practise',run:()=>go('#practise')},
     {t:'SIMEX replay',v:`${sim} / ${ST.length}`,p:sim/ST.length,d:'Steps of the simulated deployment you have walked through.',a:'Open the replay',run:()=>go('#simex')},
@@ -1814,7 +1847,7 @@ function logData(){
     {t:'Learning pathways',v:`${pn} / ${totalSteps}`,p:pn/totalSteps,d:'Official resources you have ticked off on the two pathways.',a:'Open the pathways',run:()=>{$('#tb-paths').click();go('#refresh')}}];
 }
 function logRefresh(){const L=logData(),pct=Math.round(L.reduce((n,x)=>n+Math.min(1,x.p),0)/L.length*100);
-  $('#dialArc').style.strokeDasharray=pct+' 100';$('#dialPct').textContent=pct+'%';$('#logBtn').setAttribute('aria-label',`Your review progress: ${pct}%`);
+  $('#dialArc').style.strokeDasharray=pct+' 100';$('#dialPct').textContent=pct+'%';$('#logBtn').setAttribute('aria-label',`Progress ${pct}%: your review`);
   if(logd.open)logRows(L)}
 function logRows(L){$('#logRows').innerHTML=L.map((x,i)=>`<div class="lrow"><b>${x.t}</b><span class="v">${x.v}</span><div class="bar"><i style="width:${Math.min(1,x.p)*100}%"></i></div><p>${x.d} <a href="#" data-l="${i}">${x.a}</a></p></div>`).join('')}
 const logd=$('#logd');
@@ -2063,8 +2096,8 @@ if(cv&&cv.getContext&&!window.__emblemGL){
 {
 const VIEWS=[...new Set([...document.querySelectorAll('[data-view]')].filter(e=>!e.hidden).map(e=>e.dataset.view))];
 document.querySelectorAll('[data-view]').forEach(e=>{if(e.hidden)e.dataset.off='1'});
-const META={programme:['Programme','The two weeks, session by session, and how the course was built'],days:['Albums','Every day of the course, matched to the session running'],simex:['SIMEX replay','Five steps through the simulated deployment'],osocc:['Inside the OSOCC','The structure you worked in, function by function'],practise:['Practise','Eleven habits, seven drills and the field card'],refresh:['Knowledge check','Quiz rounds, acronym drill, key concepts and pathways'],library:['Library','What each session taught, by mission phase'],partners:['Partners','The organisations that deploy with UNDAC teams'],class:['Class of 2026','Names and notes from the class']};
-const ORDER=['programme','days','simex','library','osocc','practise','refresh','partners','class'].filter(v=>VIEWS.includes(v));
+const META={programme:['Programme and photos','The two weeks session by session, with the photos of every day'],simex:['SIMEX replay','Five steps through the simulated deployment'],people:['Partners','The organisations that deploy with UNDAC teams'],library:['Library','What each session taught, with its slides'],osocc:['Inside the OSOCC','The structure you worked in, function by function'],refresh:['Concepts and acronyms','Key concepts, learning pathways and the handbook acronyms'],practise:['Habits and drills','Eleven habits, seven drills and the field card'],quiz:['Knowledge check','Ten questions a round, from the course and the handbook'],sources:['Sources','How current each fact on this page is'],days:['Albums',''],partners:['Partners',''],class:['Class of 2026','']};
+const ORDER=['programme','simex','people','library','osocc','refresh','practise','quiz'].filter(v=>VIEWS.includes(v));
 let cur=null;
 const firstOf=v=>document.querySelector(`[data-view="${v}"]:not([data-off])`);
 // previous / next at the end of each section
@@ -2078,6 +2111,7 @@ function show(v,opt={}){
   document.querySelectorAll('[data-view]').forEach(e=>{e.hidden=e.dataset.off==='1'||e.dataset.view!==v});
   document.querySelectorAll('.nav a, .bbar a').forEach(a=>{const t=document.querySelector(a.getAttribute('href'));const tv=a.dataset.v||(t&&t.closest('[data-view]')?.dataset.view);if(tv===v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
   document.title=(v==='home'?'':META[v][0]+' · ')+'UNDAC Induction Course 2026 · Kenya';
+  {const h=document.getElementById('vh1');if(h){h.hidden=v==='home';h.textContent=v==='home'?'':META[v][0]+' · UNDAC Induction Course 2026'}}
   if(v!=='home')store.set('ind26-last',v);
   if(changed&&!opt.noScroll){scrollTo(0,0);if(opt.focus){const h=firstOf(v)?.querySelector('h2,h1');if(h){h.tabIndex=-1;h.focus({preventScroll:true})}}}
   if(v==='home')doors();
@@ -2090,7 +2124,7 @@ Element.prototype.scrollIntoView=function(...a){const w=this.closest&&this.close
 // in-page links
 document.addEventListener('click',e=>{
   const a=e.target.closest('a[href^="#"]');if(!a||e.defaultPrevented||e.metaKey||e.ctrlKey)return;
-  const h=a.getAttribute('href');if(h==='#'||/^#(day-|photo-|simex-|find=)/.test(h))return;
+  const h=a.getAttribute('href');if(h==='#'||/^#(day-|photo-|simex-|find=|session-)/.test(h))return;
   if(h==='#top'||h==='#main-content'&&cur==='home'){e.preventDefault();show('home',{focus:true});history.pushState(null,'',location.pathname+location.search);return}
   if(h==='#main-content'){e.preventDefault();const t=firstOf(cur)?.querySelector('h2,h1');if(t){t.tabIndex=-1;t.focus()}return}
   const t=document.querySelector(h);const w=t&&t.closest('[data-view]');if(!w)return;
@@ -2100,14 +2134,15 @@ document.addEventListener('click',e=>{
 },true);
 function route(){const h=decodeURIComponent(location.hash||'');
   if(!h||h==='#top'){show('home');return}
-  if(/^#(day-|photo-|simex-|find=)/.test(h)){if(!cur)show(/^#photo-|^#find=/.test(h)?'home':(h.startsWith('#day-')?'days':'simex'));return}
+  {const m=h.match(/^#session-(\d+)$/);if(m){show('programme',{noScroll:true});requestAnimationFrame(()=>window.__openSession&&__openSession(+m[1]));return}}
+  if(/^#(day-|photo-|simex-|find=)/.test(h)){if(!cur)show(/^#photo-|^#find=/.test(h)?'home':(h.startsWith('#day-')?'programme':'simex'));return}
   const t=document.querySelector(h);const w=t&&t.closest('[data-view]');show(w?w.dataset.view:'home');if(t&&w&&firstOf(w.dataset.view)!==t)requestAnimationFrame(()=>t.scrollIntoView({block:'start'}))}
 addEventListener('popstate',route);
 // home: section cards
-const IMG={programme:'d-202619-141201',days:'d-202616-133857',simex:'h-6648',osocc:'d-202624-142824',refresh:'d-202620-094642',library:'d-202617-183752',practise:'d-202617-171930',partners:'d-202619-174924',class:'d-202619-212808'};
+const IMG={people:'d-202619-174924',quiz:'d-202620-094642',programme:'d-202619-141201',days:'d-202616-133857',simex:'h-6648',osocc:'d-202624-142824',refresh:'d-202620-094642',library:'d-202617-183752',practise:'d-202617-171930',partners:'d-202619-174924',class:'d-202619-212808'};
 function doors(){
   const L=logData(),pct=Math.round(L.reduce((n,x)=>n+Math.min(1,x.p),0)/L.length*100),sim=store.get('ind26-simex',[]).length;
-  const FIG={programme:[`${new Set(PROG.filter(p=>p.n).map(p=>p.n)).size} numbered sessions · 13 days`,null],days:[`${flat.length} photos and clips`,null],simex:[`${sim} of ${ST.length} steps walked`,sim/ST.length],osocc:[`${FN.length} functions · ${FN.reduce((n,f)=>n+f.c.length,0)} cells`,null],refresh:[`${pct}% of your review done`,pct/100],library:[`${(window.__libProg||(()=>[0,LIB.length]))()[0]} of ${LIB.length} notes opened`,(window.__libProg?__libProg()[0]/LIB.length:null)],practise:[`${(window.__habProg||(()=>[0,11]))()[0]} of ${(window.__habProg||(()=>[0,11]))()[1]} habits ticked`,(window.__habProg?__habProg()[0]/__habProg()[1]:null)],partners:[`${PT.length} operational partners`,null],class:['The class wall',null]};
+  const FIG={people:[`${PT.length} operational partners`,null],quiz:[`Best round: ${store.get('ind26-best',0)} of 10`,store.get('ind26-best',0)/10],programme:[`${new Set(PROG.filter(p=>p.n).map(p=>p.n)).size} numbered sessions · 13 days`,null],days:[`${flat.length} photos and clips`,null],simex:[`${sim} of ${ST.length} steps walked`,sim/ST.length],osocc:[`${FN.length} functions · ${FN.reduce((n,f)=>n+f.c.length,0)} cells`,null],refresh:[`${pct}% of your review done`,pct/100],library:[`${(window.__libProg||(()=>[0,LIB.length]))()[0]} of ${LIB.length} notes opened`,(window.__libProg?__libProg()[0]/LIB.length:null)],practise:[`${(window.__habProg||(()=>[0,11]))()[0]} of ${(window.__habProg||(()=>[0,11]))()[1]} habits ticked`,(window.__habProg?__habProg()[0]/__habProg()[1]:null)],partners:[`${PT.length} operational partners`,null],class:['The class wall',null]};
   $('#doors').innerHTML=ORDER.map((v,i)=>`<a class="door${ORDER.length%3===1&&i===ORDER.length-1?' wide':''}" href="#${firstOf(v).id}"><img src="img/${IMG[v]}-800.webp" alt="" loading="lazy"><span class="go" aria-hidden="true">→</span><span class="k">${String(i+1).padStart(2,'0')}</span><h3>${META[v][0]}</h3><p>${META[v][1]}</p><span class="fig">${FIG[v][0]}${FIG[v][1]!=null?`<i style="--p:${Math.round(FIG[v][1]*100)}%"></i>`:''}</span></a>`).join('');
   const last=store.get('ind26-last',null),c=$('#cont');
   if(last&&ORDER.includes(last)){c.hidden=false;c.href='#'+firstOf(last).id;c.innerHTML=`<span><small>Continue where you left off</small><br><b>${META[last][0]}</b></span><i aria-hidden="true">→</i>`}else c.hidden=true;
@@ -2131,11 +2166,11 @@ const CHIPS=[['Where do I start?','start'],['What happened on day 9?','day 9'],[
 chips.innerHTML=CHIPS.map(([l,q])=>`<button type="button" data-q="${esc(q)}">${l}</button>`).join('');
 chips.addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(b){ask(b.textContent,b.dataset.q)}});
 log.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const f=ACT[+b.dataset.a];if(f)f(b)});
-const openView=v=>{__show(v,{focus:true});if(innerWidth<760)close()};
+const openView=v=>{const al={days:'#days',partners:'#partners'}[v];if(al){document.querySelector(al)?.scrollIntoView({block:'start'});if(innerWidth<760)close();return}__show(v,{focus:true});if(innerWidth<760)close()};
 let greeted=false;
 const roundDue=()=>{const t=store.get('ind26-lastround',0),seen=(store.get('ind26-lib',[])||[]).length;return t?Date.now()-t>6*864e5:seen>=3};
 function greet(){if(greeted)return;greeted=true;
-  if(roundDue())setTimeout(()=>say(store.get('ind26-lastround',0)?`It has been a week since your last round. Ten quick questions keep it fresh.`:`You have read a few session notes. Ten quick questions will lock them in.`,[act('Start a round',()=>{$('#tb-quiz').click();window.__newRound&&__newRound();go('#refresh');if(innerWidth<760)close()})],400),1300);
+  if(roundDue())setTimeout(()=>say(store.get('ind26-lastround',0)?`It has been a week since your last round. Ten quick questions keep it fresh.`:`You have read a few session notes. Ten quick questions will lock them in.`,[act('Start a round',()=>{window.__newRound&&__newRound();go('#quizsec');if(innerWidth<760)close()})],400),1300);
   say(`Hi, I'm <b>Super José</b>. Cape on, passport ready. I can take you to any day, session or photo, explain an acronym, or quiz you on the handbook.`,[],300);
   say(`Try a question below, or type something like <b>“Tuesday 24”</b>, <b>“OSOCC”</b> or <b>“photos of the RDC”</b>.`,[act('Watch me fly',()=>{close();const c=document.getElementById('jcrest');if(c)setTimeout(()=>c.click(),250)})],900)}
 function openJ(){jp.hidden=false;jl.setAttribute('aria-expanded','true');J.classList.add('jseen');hint.hidden=true;try{sessionStorage.setItem('jose-seen','1')}catch(e){}greet();setTimeout(()=>inp.focus({preventScroll:true}),60)}
@@ -2164,7 +2199,7 @@ function quizMe(){
   const x=Q[Math.floor(Math.random()*Q.length)];
   say(`<b>Quick one.</b> ${x.q}`,x.o.map((o,i)=>act(`${'ABCD'[i]}. ${o}`,b=>{const box=b.parentElement;if(box.dataset.done)return;box.dataset.done=1;
     box.querySelectorAll('button').forEach((bb,j)=>{bb.disabled=true;if(j===x.a)bb.classList.add('ok')});const ok=i===x.a;if(!ok)b.classList.add('no');
-    say(`${ok?'<b>Correct.</b> Nice work.':`<b>Not quite.</b> It's ${'ABCD'[x.a]}.`} ${x.e}<small>Source: ${x.s}</small>`,[act('Another one',quizMe),act('Take the full check',()=>{openView('refresh');$('#tb-quiz').click()})])})),300)}
+    say(`${ok?'<b>Correct.</b> Nice work.':`<b>Not quite.</b> It's ${'ABCD'[x.a]}.`} ${x.e}<small>Source: ${x.s}</small>`,[act('Another one',quizMe),act('Take the full check',()=>{openView('quiz')})])})),300)}
 function progress(){const L=logData(),pct=Math.round(L.reduce((n,x)=>n+Math.min(1,x.p),0)/L.length*100);
   say(`You're at <b>${pct}%</b> of the after-course review.<br>${L.map(x=>`${x.t}: ${x.v}`).join('<br>')}<small>Kept in this browser only.</small>`,
     L.filter(x=>x.p<1).slice(0,2).map(x=>act(x.a,()=>{x.run();if(innerWidth<760)close()})))}
@@ -2325,7 +2360,7 @@ let kb='';document.addEventListener('keydown',e=>{if(/INPUT|TEXTAREA/.test(docum
 <script>
 /* v21: path accent colour and empty tiles */
 (function(){
-  const P={programme:'relive',days:'relive',simex:'relive',library:'learn',osocc:'learn',practise:'practise',refresh:'practise',partners:'people',class:'people',home:'home'};
+  const P={programme:'relive',simex:'relive',people:'relive',library:'learn',osocc:'learn',refresh:'learn',practise:'practise',quiz:'practise',sources:'home',home:'home'};
   const set=v=>{document.documentElement.dataset.acc=P[v]||'home'};
   addEventListener('viewchange',e=>set(e.detail));
   const cur=[...document.querySelectorAll('[data-view]')].find(e=>!e.hidden&&e.offsetParent);set(cur?cur.dataset.view:'home');
