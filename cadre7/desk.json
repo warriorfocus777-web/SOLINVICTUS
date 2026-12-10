@@ -569,6 +569,123 @@
       "c": "30.11.2026",
       "lang": "en",
       "n": "Headline-level only; appears to cover the 30.11 candidate-file deadline already noted in this desk's 15.11 chronology entry (S38). Listed, not counted."
+    },
+    {
+      "id": "S47",
+      "t": "Haiti's latest front: gang killings, foreign troops and an 'orchestra without a conductor'",
+      "pub": "Latin Post (Camila Moreno)",
+      "o": "Latin Post",
+      "ty": "press",
+      "d": "17.11.2026",
+      "r": "B",
+      "url": "https://www.latinpost.com/haiti-gran-grif-kokorat-san-ras-foreign-troops",
+      "c": "10.12.2026",
+      "lang": "en",
+      "n": "URL is a best-effort reconstruction from the 01.12.2026 draft notes (original link not re-verified this pass; flag before treating as a working citation). 14.11: Gran Grif gang killed at least 10 farmers at Morne-Robert, commune of Saint-Marc. 15.11, ~02:30: HNP + GSF (Sri Lankan troops, operating in Artibonite since August 2026) raided Kokorat San Ras, Carnifice (3rd/4th communal section north of Gros Morne) — 5 suspected gang members killed, 5 firearms, ammunition, 2 motorcycles recovered. PM Fils-Aimé confirmed the raid on social media, crediting 'the Haitian police, the GSF, and Sri Lankan personnel.'"
+    },
+    {
+      "id": "S48",
+      "t": "Haiti's latest front — analyst and NGO commentary",
+      "pub": "Latin Post (Camila Moreno)",
+      "o": "Latin Post",
+      "ty": "press",
+      "d": "17.11.2026",
+      "r": "C",
+      "url": "https://www.latinpost.com/haiti-gran-grif-kokorat-san-ras-foreign-troops",
+      "c": "10.12.2026",
+      "lang": "en",
+      "n": "Same article as S47. An unnamed expert describes coordination among the five forces as 'an orchestra without a conductor'; Amnesty International Americas director Ana Piquer is quoted that any military engagement 'must comply with international human rights law'; Trump reportedly told Bukele 'do what you have to do,' per unnamed sources briefed on the call. Opinion/analysis framing, not held as fact — consistent with the desk's 05.11 decision to keep 'no unified command' characterizations out of the board as analysis, not sourced claim."
+    },
+    {
+      "id": "S49",
+      "t": "Salvadoran troops in Haiti seize critical infrastructure from gangs",
+      "pub": "Al Jazeera (Al Jazeera Staff, with Reuters and AP)",
+      "o": "Al Jazeera",
+      "ty": "press",
+      "d": "04.12.2026",
+      "r": "A",
+      "url": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs",
+      "c": "10.12.2026",
+      "lang": "en",
+      "n": "Read directly, full text. Operation launched by sea Wed 02.12 (PNH confirmed transporting Salvadoran troops; Haitian Coast Guard coordinated the deployment): the Admiral Killick Coast Guard base and an unnamed power facility in Carrefour (held by the Ti Bois gang under 'Krisla', per GI-TOC consultant Sophie Rutenbar) were retaken by Salvadoran troops with Haitian forces and Vectus Global (Bukele's characterization). Same day (Wed 02.12), separately: the GSF said it made 40 arrests near the main international airport, and the Haitian Army said it retook the National Penitentiary. No casualty figures given for the Admiral Killick operation; Bukele said his forces 'neutralized all threats' (X, Thu 03.12) but this is not independently verified. PM Fils-Aimé called it (paraphrased) 'a new phase' stressing consolidation of recovered territory. Article does not state who commanded the operation beyond the Coast Guard's coordination role; does not describe the Salvadoran/GSF relationship for this specific operation."
+    },
+    {
+      "id": "S50",
+      "t": "Haiti Anti-Gang Push Widens to Three Fronts",
+      "pub": "The Rio Times (Mateo Cruz) — site discloses an automated AI-newsroom production process, relaying AlterPresse",
+      "o": "AlterPresse (via The Rio Times' AI-newsroom relay)",
+      "ty": "press",
+      "d": "07.12.2026",
+      "r": "C",
+      "url": "https://www.riotimesonline.com/haiti-anti-gang-operations-three-fronts-candidate-deadline/",
+      "c": "10.12.2026",
+      "lang": "en",
+      "n": "Read directly; outlet's own footer discloses 'automated AI newsroom' production, and its underlying facts are themselves a relay of AlterPresse (02-06.12.2026, not independently read) — flag accordingly. Frames three fronts: (1) Carrefour — PNH, the government's 'Task Force', and Salvadoran soldiers dismantling barricades/toll posts, incl. Lamentin; Lamentin-PAP road reopened 03.12. (2) Cul-de-Sac plain — 'operations' per AlterPresse, no forces named. (3) Pont-Sondé, Artibonite — GSF forward base, commander inspected it and a second new base at Sarthe (01.12). Separately, near Gros-Morne (04.12): international force + police action, 5 suspected gang members killed, 6 illegal checkpoints removed, ~22km of a national highway reopened (force's own figures, not independently verified). Schools/businesses in Carrefour closed 02.12 after Salvadoran troops arrived. Candidate deadline: CEP extended presidential/Senate/deputy filing from 30.11 to 10.12 (Juno7, 30.11, not independently read); local-government candidates to 30.12. GSF mandate: 'UN Security Council Resolution 2829 gives the GSF mandate only until 31.03.2027' — members must decide its future before the vote. Researcher Romain Le Cour Grandmaison (GI-TOC, quoted via Jamaica Observer 06.12): 'We are only at the beginning of a process that will take years, if not decades.'"
+    },
+    {
+      "id": "S51",
+      "t": "Americas Body Chief Warns on Haiti Election",
+      "pub": "The Rio Times (Iolanda Fonseca) — site discloses an automated AI-newsroom production process",
+      "o": "OAS Secretary General Albert Ramdin",
+      "ty": "press",
+      "d": "08.12.2026",
+      "r": "C",
+      "url": "https://riotimesonline.com/haiti-election-oas-chief-march-security-warning",
+      "c": "10.12.2026",
+      "lang": "en",
+      "n": "Read directly; outlet's footer discloses 'automated AI newsroom' production, and the one direct Ramdin quote is 'translated here from Spanish accounts' by the outlet itself — original Spanish-language source not named or traced. Ramdin, to journalists in Washington, 08.12: 'If by early March we do not have a sufficient decline in the level of security threats' elections will be difficult to organise; cited campaign prep needing ~3 months and conditions like powered, accessible polling places. Did not call for a further postponement. Ties to the GSF mandate: 'the six-month extension the Security Council granted in late September runs out then' (March) — consistent with S50's UNSC Res 2829 / 31.03.2027 figure. Relays UN figures (not independently read by this desk): GSF had 1,563 of 5,550 authorised personnel on 12.10.2026 (UN, reported 19.10); voter register at 759,257 of ~6.5M on 05.10.2026 (UN, 19.10); ≥1,167 people killed 07-09.2026 per a UN human-rights report published 11.2026, of which gangs are blamed for >45% of deaths/injuries and 'more than half occurred during security force operations against gangs' (Q3-period figures, surfacing in Dec reporting — may bear on the sealed Cadre 509 Q3 record; not inserted there, flagged for the desk's attention). PM Fils-Aimé promised 07.12 to restore security nationwide."
+    },
+    {
+      "id": "S52",
+      "t": "Haiti Gives Election Candidates More Time",
+      "pub": "The Rio Times (Matias Sebastian Lopez)",
+      "o": "CEP — Provisional Electoral Council",
+      "ty": "press",
+      "d": "01.12.2026",
+      "r": "B",
+      "url": "https://www.riotimesonline.com/haiti-extends-candidate-filing-deadline-10-december/",
+      "c": "10.12.2026",
+      "lang": "en",
+      "n": "Read directly. CEP note of 30.11.2026 extends the presidential/Senate/deputy candidate-filing deadline from 30.11 to 10.12.2026 (today), citing difficulty some parties had obtaining required documents from relevant institutions (unnamed). Local-government (territorial-collectivity) candidates: now due 30.12.2026 (BEC filing). No candidate count or voter-registration total given (the council's statistics page would not load for the outlet); a separate Rio Times headline, 'Haiti 22 of 33 candidates filed before deadline' (not independently fetched this pass), may hold a count — not treated as confirmed."
+    },
+    {
+      "id": "S53",
+      "t": "Haitian Prime Minister visits Sri Lankan troops deployed in Haiti",
+      "pub": "Newswire.lk (Sri Lanka)",
+      "o": "Sri Lankan Ministry of Defence",
+      "ty": "press",
+      "d": "09.12.2026",
+      "r": "B",
+      "url": "https://www.newswire.lk/2026/12/09/haitian-prime-minister-visits-sri-lankan-troops-deployed-in-haiti/",
+      "c": "10.12.2026",
+      "lang": "en",
+      "n": "Read directly. PM Fils-Aimé visited the Sri Lankan Contingent (SRICON) at its Forward Operating Base in Pont-Sondé on 03.12.2026 (reported 09.12), per the Sri Lankan Ministry of Defence. Article states SRICON serves 'under the international Gang Suppression Force (GSF)' — a rare explicit statement that a named foreign contingent operates inside the GSF chain of command (contrast with the Salvadoran track, see command cell). GSF Force Commander named: Major General Erdenebat Batsuuri. UNSOH head named: Daniela Kroslak. Visit follows the PM's praise of SRICON's role in a 15.11.2026 Artibonite operation (with HNP and other forces) that reopened National Route No. 5. No troop-strength figure given for SRICON specifically. No direct quotes in the article; single Sri Lankan outlet, not cross-checked against a Haitian or GSF source."
+    },
+    {
+      "id": "S54",
+      "t": "Jacky Lumarque officially submits his candidacy for the presidency",
+      "pub": "Le Nouvelliste",
+      "o": "Jacky Lumarque",
+      "ty": "press",
+      "d": "07.12.2026",
+      "r": "C",
+      "url": "https://www.lenouvelliste.com/en/article/274673/jacky-lumarque-officially-submits-his-candidacy-for-the-presidency",
+      "c": "10.12.2026",
+      "lang": "en",
+      "n": "Read via Le Nouvelliste's homepage listing (dated front-page item), not the full article body. Headline-level only."
+    },
+    {
+      "id": "S55",
+      "t": "What Alix Didier Fils-Aimé and his allies want to change in the Constitution",
+      "pub": "Le Nouvelliste",
+      "o": "Prime Minister Alix Didier Fils-Aimé",
+      "ty": "press",
+      "d": "07.12.2026",
+      "r": "C",
+      "url": "https://www.lenouvelliste.com/en/article/274656/what-alix-didier-fils-aime-and-his-allies-want-to-change-in-the-constitution",
+      "c": "10.12.2026",
+      "lang": "en",
+      "n": "Read via Le Nouvelliste's homepage listing, not the full article body. Headline-level only; substance of the proposed constitutional changes not confirmed beyond the headline."
     }
   ],
   "boards": [
@@ -577,8 +694,8 @@
       "status": "draft",
       "signed": null,
       "context": {
-        "en": "18.10: four Salvadoran Air Force aviation technicians serving with the GSF went missing after an ambush in Santo, Croix-des-Bouquets; as of 02.11 their fate is unconfirmed. El Salvador says it has deployed more than 2,000 troops; on 02.11 they launched their first ground operation (Santo, Croix-des-Missions) with Haitian police armour in support. El Salvador’s only published legal text covers participation in the GSF (12 months from 02.10; no troop number). Strike allegations (UNA-Haiti, 30.10) and their denial (31.10) are unverified. Elections: first round 18.07.2027, second round 04.10.2027; voter register closes 20.05.2027 (CEP, 28.10). 02.11: a joint operation found the technicians’ burned vehicle in Santo; the four were not found. 03.11: the Prime Minister said Haiti directs the foreign forces; the UN spokesperson has since put the Salvadoran soldiers under the GSF at about 200 (reported 05.11). 10.11 (restricted World Bank note, not independently confirmed): the GSF — formally launched 08.10 at Vertières with Chadian, Salvadoran, Guatemalan, Jamaican, Mongolian and Sri Lankan contingents — reached about 3,500 of its 5,500 ceiling by 28.10, with U.S. airlift reported for part of the Salvadoran movement. 19.11: El Salvador’s representative says the troops serve under a signed bilateral agreement whose text is unpublished; about 2,500 are reported in Haiti, most outside GSF command. On 12.11 police and the government’s Task Force retook the national stadium and handed it to Salvadoran guard. Candidate registration closed 15.11 with 33 preliminary presidential candidates. Late-November reporting (Le Nouvelliste; headline-level, not independently verified this pass — see chronology, 11.2026) adds: an FRG update on West/Artibonite operations and a stated wait for staff/equipment reinforcements, a call to strike the Savien gang after Gros-Morne, a fresh Bukele warning to gangs, and registration-document filings from candidates Martine Moïse and Claude Joseph ahead of the 30.11 file deadline. See the chronology for sources.",
-        "fr": "18.10 : quatre techniciens d’aviation salvadoriens servant au sein de la GSF ont disparu après une embuscade à Santo, Croix-des-Bouquets ; au 02.11, leur sort n’est pas confirmé. Le Salvador dit avoir déployé plus de 2 000 soldats ; le 02.11, ils ont lancé leur première opération terrestre (Santo, Croix-des-Missions) avec l’appui de blindés de la police haïtienne. Le seul texte juridique publié par le Salvador porte sur la participation à la GSF (12 mois à compter du 02.10 ; aucun effectif fixé). Les allégations de frappes (UNA-Haïti, 30.10) et leur démenti (31.10) ne sont pas vérifiés. Élections : premier tour le 18.07.2027, second tour le 04.10.2027 ; clôture du registre électoral le 20.05.2027 (CEP, 28.10). 02.11 : une opération conjointe a retrouvé le véhicule incendié des techniciens à Santo ; les quatre n’ont pas été retrouvés. 03.11 : le Premier ministre a affirmé qu’Haïti dirige les forces étrangères ; le porte-parole de l’ONU a depuis évalué à environ 200 les soldats salvadoriens relevant de la GSF (rapporté le 05.11). 10.11 (note restreinte de la Banque mondiale, non confirmée de façon indépendante) : la GSF — lancée officiellement le 08.10 à Vertières avec des contingents tchadien, salvadorien, guatémaltèque, jamaïcain, mongol et sri-lankais — atteint environ 3 500 personnes sur son plafond de 5 500 au 28.10, avec un appui aérien américain signalé pour une partie du mouvement salvadorien. 19.11 : le représentant du Salvador affirme que les troupes relèvent d’un accord bilatéral signé dont le texte n’est pas publié ; environ 2 500 soldats seraient en Haïti, pour la plupart hors du commandement de la FRG. Le 12.11, la police et la Task Force du gouvernement ont repris le stade national et en ont confié la garde à des soldats salvadoriens. L’inscription des candidats a fermé le 15.11 avec 33 candidats provisoires à la présidence. Les informations de fin novembre (Le Nouvelliste ; niveau titre seulement, non vérifiées indépendamment à ce stade — voir la chronologie, 11.2026) ajoutent : un point de la FRG sur les opérations dans l’Ouest et l’Artibonite et une attente annoncée de renforts en personnel et en équipement, un appel à frapper le gang de Savien après Gros-Morne, un nouvel avertissement de Bukele aux gangs, et le dépôt de dossiers d’inscription par les candidats Martine Moïse et Claude Joseph avant l’échéance du 30.11. Voir la chronologie pour les sources."
+        "en": "18.10: four Salvadoran Air Force aviation technicians serving with the GSF went missing after an ambush in Santo, Croix-des-Bouquets; as of 02.11 their fate is unconfirmed. El Salvador says it has deployed more than 2,000 troops; on 02.11 they launched their first ground operation (Santo, Croix-des-Missions) with Haitian police armour in support. El Salvador’s only published legal text covers participation in the GSF (12 months from 02.10; no troop number). Strike allegations (UNA-Haiti, 30.10) and their denial (31.10) are unverified. Elections: first round 18.07.2027, second round 04.10.2027; voter register closes 20.05.2027 (CEP, 28.10). 02.11: a joint operation found the technicians’ burned vehicle in Santo; the four were not found. 03.11: the Prime Minister said Haiti directs the foreign forces; the UN spokesperson has since put the Salvadoran soldiers under the GSF at about 200 (reported 05.11). 10.11 (restricted World Bank note, not independently confirmed): the GSF — formally launched 08.10 at Vertières with Chadian, Salvadoran, Guatemalan, Jamaican, Mongolian and Sri Lankan contingents — reached about 3,500 of its 5,500 ceiling by 28.10, with U.S. airlift reported for part of the Salvadoran movement. 19.11: El Salvador’s representative says the troops serve under a signed bilateral agreement whose text is unpublished; about 2,500 are reported in Haiti, most outside GSF command. On 12.11 police and the government’s Task Force retook the national stadium and handed it to Salvadoran guard. Candidate registration closed 15.11 with 33 preliminary presidential candidates. Late-November reporting (Le Nouvelliste; headline-level, not independently verified this pass — see chronology, 11.2026) adds: an FRG update on West/Artibonite operations and a stated wait for staff/equipment reinforcements, a call to strike the Savien gang after Gros-Morne, a fresh Bukele warning to gangs, and registration-document filings from candidates Martine Moïse and Claude Joseph ahead of the 30.11 file deadline. See the chronology for sources. December: by sea, Salvadoran troops with Haitian forces and Vectus Global retook the Admiral Killick Coast Guard base and a power facility in Carrefour (02.12); separately the same day the GSF reported 40 arrests near the international airport and the Army said it retook the National Penitentiary (S49). Reporting frames the push as three fronts — Carrefour, the Cul-de-Sac plain, and a new GSF forward base at Pont-Sondé, Artibonite — plus a separate Gros-Morne action (5 reported killed, 04.12, force's own figures) (S50). The PM visited the Sri Lankan GSF contingent (SRICON) at Pont-Sondé on 03.12; unlike the Salvadoran track, that reporting states SRICON operates inside the GSF chain of command, under GSF Force Commander Maj. Gen. Erdenebat Batsuuri (S53) — the clearest command-cell evidence yet that the 'parallel' finding describes the Salvadoran bilateral track specifically, not every foreign contingent. The GSF's mandate (UNSC Res. 2829) runs to 31.03.2027; OAS Secretary General Albert Ramdin warned 08.12 that the 18.07.2027 first round will be hard to hold absent a 'sufficient decline' in security threats by early March 2027, tying the election and GSF-mandate clocks together without calling for a further postponement (S51). The CEP extended candidate filing from 30.11 to 10.12 (today); local-candidate filing is due 30.12 (S52). New presidential filing: Jacky Lumarque, 07.12 (S54); the PM is separately reported discussing constitutional reform with declared candidates, substance unconfirmed (S55). A UN figure relayed via S51 puts GSF strength at 1,563 of 5,550 authorised on 12.10 (reported 19.10) — the same number, same date, as the restricted World Bank note already on this record above, now corroborated via a second, independent (if non-primary) chain. But Cadre 22's own primary source for the same date — the Secretary-General's BINUH report itself (read in full), condition row \"Force strength against ceiling\" — gives 1,592 of 5,550 on 12.10, not 1,563. A 29-person gap between the one primary, directly-read figure and two secondary relays, both agreeing with each other but not with it, on the identical date; not reconciled, flagged for the desk. None of this changes the command cell's signed state or N-001's answer — still no published instrument placing the Salvadoran contingent under GSF command — but S53 narrows what 'parallel' means in practice.",
+        "fr": "18.10 : quatre techniciens d’aviation salvadoriens servant au sein de la GSF ont disparu après une embuscade à Santo, Croix-des-Bouquets ; au 02.11, leur sort n’est pas confirmé. Le Salvador dit avoir déployé plus de 2 000 soldats ; le 02.11, ils ont lancé leur première opération terrestre (Santo, Croix-des-Missions) avec l’appui de blindés de la police haïtienne. Le seul texte juridique publié par le Salvador porte sur la participation à la GSF (12 mois à compter du 02.10 ; aucun effectif fixé). Les allégations de frappes (UNA-Haïti, 30.10) et leur démenti (31.10) ne sont pas vérifiés. Élections : premier tour le 18.07.2027, second tour le 04.10.2027 ; clôture du registre électoral le 20.05.2027 (CEP, 28.10). 02.11 : une opération conjointe a retrouvé le véhicule incendié des techniciens à Santo ; les quatre n’ont pas été retrouvés. 03.11 : le Premier ministre a affirmé qu’Haïti dirige les forces étrangères ; le porte-parole de l’ONU a depuis évalué à environ 200 les soldats salvadoriens relevant de la GSF (rapporté le 05.11). 10.11 (note restreinte de la Banque mondiale, non confirmée de façon indépendante) : la GSF — lancée officiellement le 08.10 à Vertières avec des contingents tchadien, salvadorien, guatémaltèque, jamaïcain, mongol et sri-lankais — atteint environ 3 500 personnes sur son plafond de 5 500 au 28.10, avec un appui aérien américain signalé pour une partie du mouvement salvadorien. 19.11 : le représentant du Salvador affirme que les troupes relèvent d’un accord bilatéral signé dont le texte n’est pas publié ; environ 2 500 soldats seraient en Haïti, pour la plupart hors du commandement de la FRG. Le 12.11, la police et la Task Force du gouvernement ont repris le stade national et en ont confié la garde à des soldats salvadoriens. L’inscription des candidats a fermé le 15.11 avec 33 candidats provisoires à la présidence. Les informations de fin novembre (Le Nouvelliste ; niveau titre seulement, non vérifiées indépendamment à ce stade — voir la chronologie, 11.2026) ajoutent : un point de la FRG sur les opérations dans l’Ouest et l’Artibonite et une attente annoncée de renforts en personnel et en équipement, un appel à frapper le gang de Savien après Gros-Morne, un nouvel avertissement de Bukele aux gangs, et le dépôt de dossiers d’inscription par les candidats Martine Moïse et Claude Joseph avant l’échéance du 30.11. Voir la chronologie pour les sources. Décembre : par voie maritime, des troupes salvadoriennes avec les forces haïtiennes et Vectus Global reprennent la base garde-côtes Amiral Killick et une centrale électrique à Carrefour (02.12) ; séparément le même jour la FRG rapporte 40 arrestations près de l'aéroport international et l'armée affirme avoir repris le pénitencier national (S49). Les reportages présentent l'offensive comme trois fronts — Carrefour, la plaine du Cul-de-Sac, et une nouvelle base avancée de la FRG à Pont-Sondé, Artibonite — plus une action distincte près de Gros-Morne (5 morts rapportés, 04.12, chiffres de la force elle-même) (S50). Le PM a visité le contingent sri-lankais de la FRG (SRICON) à Pont-Sondé le 03.12 ; contrairement au volet salvadorien, ce reportage indique que le SRICON opère dans la chaîne de commandement de la FRG, sous le commandant de la force, le gén. maj. Erdenebat Batsuuri (S53) — la preuve la plus claire à ce jour que le constat « parallèle » décrit spécifiquement le volet bilatéral salvadorien, et non chaque contingent étranger. Le mandat de la FRG (résolution 2829 du CSNU) court jusqu'au 31.03.2027 ; le Secrétaire général de l'OEA Albert Ramdin a averti le 08.12 que le premier tour du 18.07.2027 sera difficile à tenir sans « un recul suffisant » des menaces sécuritaires d'ici début mars 2027, liant les calendriers électoral et du mandat de la FRG sans appeler à un nouveau report (S51). Le CEP a prolongé le dépôt des candidatures du 30.11 au 10.12 (aujourd'hui) ; le dépôt des candidats locaux est attendu le 30.12 (S52). Nouveau dépôt présidentiel : Jacky Lumarque, 07.12 (S54) ; le PM est par ailleurs rapporté discutant de réforme constitutionnelle avec des candidats déclarés, contenu non confirmé (S55). Un chiffre de l'ONU relayé via S51 situe la force de la FRG à 1 563 personnels autorisés sur 5 550 au 12.10 (rapporté le 19.10) — un chiffre plus bas, à une date antérieure, que la note restreinte de la Banque mondiale citée plus haut (~3 500 sur 5 500 au 28.10) ; non traité comme contradictoire vu l'écart de 16 jours, mais à signaler au desk comme deux lectures de force de la FRG à des dates différentes. Rien de tout cela ne change l'état signé de la cellule commandement ni la réponse de N-001 — toujours aucun instrument publié plaçant le contingent salvadorien sous le commandement de la FRG — mais S53 précise ce que « parallèle » signifie en pratique."
       },
       "cells": {
         "command": {
@@ -600,7 +717,10 @@
             "S40",
             "S41",
             "S42",
-            "S43"
+            "S43",
+            "S47",
+            "S49",
+            "S53"
           ],
           "fals": {
             "en": "A published command arrangement placing the Salvadoran contingent under GSF command, or a UN or GSF statement that it operates inside the GSF chain of command.",
@@ -617,7 +737,9 @@
             "S11",
             "S13",
             "S25",
-            "S28"
+            "S28",
+            "S49",
+            "S50"
           ],
           "fals": null
         },
@@ -627,7 +749,10 @@
           "src": [
             "S44",
             "S45",
-            "S46"
+            "S46",
+            "S50",
+            "S51",
+            "S52"
           ],
           "fals": null
         }
@@ -983,6 +1108,98 @@
         "S45",
         "S46"
       ]
+    },
+    {
+      "d": "14.11.2026",
+      "en": "Gran Grif gang kills at least 10 farmers at Morne-Robert, commune of Saint-Marc.",
+      "fr": "Le gang Gran Grif tue au moins 10 agriculteurs à Morne-Robert, commune de Saint-Marc.",
+      "src": [
+        "S47"
+      ],
+      "place": [
+        "artibonite"
+      ]
+    },
+    {
+      "d": "15.11.2026",
+      "en": "HNP and GSF (Sri Lankan troops) raid Kokorat San Ras, Carnifice, north of Gros Morne: 5 suspected gang members killed, weapons and two motorcycles recovered. PM credits “the Haitian police, the GSF, and Sri Lankan personnel.” An unnamed expert calls coordination among the five forces operating in Haiti “an orchestra without a conductor” (analysis, not held as fact).",
+      "fr": "La PNH et la FRG (troupes sri-lankaises) mènent un raid à Kokorat San Ras, Carnifice, au nord de Gros Morne : 5 membres présumés de gangs tués, armes et deux motos récupérées. Le Premier ministre en crédite « la police haïtienne, la FRG et le personnel sri-lankais ». Un expert anonyme décrit la coordination entre les cinq forces présentes en Haïti comme « un orchestre sans chef » (analyse, non retenue comme fait).",
+      "src": [
+        "S47",
+        "S48"
+      ],
+      "place": [
+        "artibonite"
+      ]
+    },
+    {
+      "d": "02.12.2026",
+      "en": "Schools and businesses in Carrefour close as Salvadoran troops arrive. By sea, Salvadoran troops with Haitian forces (PNH, Coast Guard) and Vectus Global retake the Admiral Killick Coast Guard base and an unnamed power facility from the Ti Bois gang. Separately the same day: the GSF reports 40 arrests near the main international airport, and the Haitian Army says it has retaken the National Penitentiary.",
+      "fr": "Les écoles et commerces de Carrefour ferment à l'arrivée des troupes salvadoriennes. Par voie maritime, des troupes salvadoriennes avec les forces haïtiennes (PNH, garde-côtes) et Vectus Global reprennent la base garde-côtes Amiral Killick et une centrale électrique non identifiée au gang Ti Bois. Séparément le même jour : la FRG rapporte 40 arrestations près de l'aéroport international, et l'armée haïtienne affirme avoir repris le pénitencier national.",
+      "src": [
+        "S49",
+        "S50"
+      ],
+      "place": [
+        "ouest"
+      ]
+    },
+    {
+      "d": "03.12.2026",
+      "en": "PM Fils-Aimé calls the operation (paraphrased) “a new phase,” stressing consolidation of recovered territory. The Lamentin–Port-au-Prince road is reopened. Bukele says (X) his forces “neutralized all threats” at Carrefour — not independently verified. The PM separately visits the Sri Lankan GSF contingent (SRICON) at its forward base in Pont-Sondé; the article reporting this visit states SRICON operates under the GSF chain of command, and names the GSF Force Commander (Maj. Gen. Erdenebat Batsuuri) and the UNSOH head (Daniela Kroslak).",
+      "fr": "Le PM Fils-Aimé qualifie l'opération (paraphrasé) de « nouvelle phase », insistant sur la consolidation du territoire repris. La route Lamentin–Port-au-Prince est rouverte. Bukele affirme (X) que ses forces ont « neutralisé toutes les menaces » à Carrefour — non vérifié indépendamment. Le PM visite séparément le contingent sri-lankais de la FRG (SRICON) à sa base avancée de Pont-Sondé ; l'article rapportant cette visite indique que le SRICON opère sous le commandement de la FRG, et nomme le commandant de la force (gén. maj. Erdenebat Batsuuri) et la responsable de l'UNSOH (Daniela Kroslak).",
+      "src": [
+        "S50",
+        "S53"
+      ],
+      "place": [
+        "ouest",
+        "artibonite"
+      ]
+    },
+    {
+      "d": "04.12.2026",
+      "en": "Near Gros-Morne, an international force with police kills 5 suspected gang members, removes 6 illegal checkpoints, and reopens about 22km of a national highway (force's own figures, not independently verified).",
+      "fr": "Près de Gros-Morne, une force internationale avec la police tue 5 membres présumés de gangs, retire 6 points de contrôle illégaux, et rouvre environ 22 km d'une route nationale (chiffres de la force elle-même, non vérifiés indépendamment).",
+      "src": [
+        "S50"
+      ],
+      "place": [
+        "artibonite"
+      ]
+    },
+    {
+      "d": "06.12.2026",
+      "en": "Researcher Romain Le Cour Grandmaison (Global Initiative Against Transnational Organized Crime): “We are only at the beginning of a process that will take years, if not decades” — analysis, not held as fact.",
+      "fr": "Le chercheur Romain Le Cour Grandmaison (Global Initiative Against Transnational Organized Crime) : « Nous ne sommes qu'au début d'un processus qui prendra des années, sinon des décennies » — analyse, non retenue comme fait.",
+      "src": [
+        "S50"
+      ]
+    },
+    {
+      "d": "07.12.2026",
+      "en": "Jacky Lumarque officially files a presidential candidacy (headline-level, Le Nouvelliste). The PM is separately reported discussing a constitutional-reform agenda with declared presidential candidates (headline-level, substance unconfirmed).",
+      "fr": "Jacky Lumarque dépose officiellement sa candidature à la présidence (niveau titre, Le Nouvelliste). Le PM est par ailleurs rapporté discutant d'un programme de réforme constitutionnelle avec des candidats présidentiels déclarés (niveau titre, contenu non confirmé).",
+      "src": [
+        "S54",
+        "S55"
+      ]
+    },
+    {
+      "d": "08.12.2026",
+      "en": "OAS Secretary General Albert Ramdin, Washington: absent “a sufficient decline in the level of security threats” by early March 2027, the 18.07.2027 first round will be hard to hold — tying the election timeline to the GSF's UNSC Res. 2829 mandate, which runs to 31.03.2027. Does not call for a further postponement.",
+      "fr": "Le Secrétaire général de l'OEA Albert Ramdin, à Washington : sans « un recul suffisant du niveau des menaces sécuritaires » d'ici début mars 2027, le premier tour du 18.07.2027 sera difficile à tenir — reliant le calendrier électoral au mandat de la FRG (résolution 2829 du CSNU), qui court jusqu'au 31.03.2027. N'appelle pas à un nouveau report.",
+      "src": [
+        "S51"
+      ]
+    },
+    {
+      "d": "09.12.2026",
+      "en": "New wave of displacement reported from the Carrefour operation, residents fleeing toward Laboule 12 via Macaco (photo-documented, Le Nouvelliste; caption-level).",
+      "fr": "Nouvelle vague de déplacement rapportée depuis l'opération de Carrefour, des résidents fuyant vers Laboule 12 via Macaco (documenté par photo, Le Nouvelliste ; niveau légende).",
+      "src": [
+        "S50"
+      ]
     }
   ],
   "notes": [
@@ -1056,6 +1273,34 @@
         "S5",
         "S32",
         "S36"
+      ]
+    },
+    {
+      "id": "N-002",
+      "status": "draft",
+      "signed": null,
+      "conf": "moderate",
+      "q": {
+        "en": "Is the 18.07.2027 election date contingent on a specific security benchmark?",
+        "fr": "La date électorale du 18.07.2027 est-elle conditionnée à un repère sécuritaire précis ?"
+      },
+      "a": {
+        "en": "A political figure has named a loose benchmark (\"sufficient decline\" by early March 2027) tied to the GSF mandate clock, but no electoral authority has published a formal trigger or metric.",
+        "fr": "Une figure politique a nommé un repère flou (« recul suffisant » début mars 2027) lié au calendrier du mandat de la FRG, mais aucune autorité électorale n'a publié de déclencheur ou de métrique formels."
+      },
+      "body": [
+        {
+          "en": "OAS Secretary General Albert Ramdin told journalists in Washington on 08.12.2026 that absent ‘a sufficient decline in the level of security threats’ by early March 2027, the 18.07.2027 first round would be hard to hold — without calling for a further postponement and without stating who would decide, or by what metric, whether that threshold is met (S51). The date lines up with the GSF's own mandate clock: UNSC Resolution 2829 gives the GSF a mandate running to 31.03.2027, and member states must decide on renewal around the same point (S50, S51). Neither the CEP nor the UN Security Council has published a stated linkage between the two, so this remains an informal, single-sourced alignment — not a published electoral contingency.",
+          "fr": "Le Secrétaire général de l'OEA Albert Ramdin a déclaré à des journalistes à Washington le 08.12.2026 que, sans « un recul suffisant du niveau des menaces sécuritaires » d'ici début mars 2027, le premier tour du 18.07.2027 serait difficile à tenir — sans appeler à un nouveau report et sans préciser qui en déciderait, ni selon quelle métrique (S51). La date coïncide avec le calendrier propre du mandat de la FRG : la résolution 2829 du CSNU donne à la FRG un mandat courant jusqu'au 31.03.2027, et les États membres doivent se prononcer sur son renouvellement à peu près au même moment (S50, S51). Ni le CEP ni le Conseil de sécurité de l'ONU n'ont publié de lien énoncé entre les deux ; ceci reste donc un rapprochement informel et à source unique — pas une condition électorale publiée."
+        }
+      ],
+      "fals": {
+        "en": "A published statement from the CEP, the UN Security Council, or BINUH formally linking the election date to a named security metric or to the GSF mandate decision — or a second originator corroborating Ramdin's informal benchmark.",
+        "fr": "Une déclaration publiée du CEP, du Conseil de sécurité de l'ONU ou du BINUH liant formellement la date électorale à une métrique sécuritaire nommée ou à la décision sur le mandat de la FRG — ou un second émetteur corroborant le repère informel de Ramdin."
+      },
+      "src": [
+        "S50",
+        "S51"
       ]
     }
   ]

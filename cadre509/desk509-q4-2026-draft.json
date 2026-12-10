@@ -12,8 +12,8 @@
     "principle": "The record speaks. The desk does not fill its silences.",
     "basis": "Seeded only from items staged by the 2026-11-30 daily-delta sweep (see ../daily-delta/2026-11-30.json) that fell outside the sealed Q3 2026 record's period and were promoted into this file in a live, human-directed editorial pass on 30.11.2026 — not by the automated sweep itself, which never writes to a desk file. No BINUH quarterly human-rights report for Q4 exists yet (the quarter has not closed), so this draft has none of the quarter-wide BINUH-sourced figures that anchor the sealed v1.5 Q3 record. Treat every cell below as provisional until the desk builds the full Q4 record on the Q3 model.",
     "kicker": "Quarterly evidentiary record — draft, unsealed",
-    "version": "v0.1 draft · 30.11.2026",
-    "previous": null
+    "version": "v0.2 draft · 10.12.2026",
+    "previous": "v0.1 draft · 30.11.2026"
   },
   "scope_note": "This draft deliberately omits the 'plates' (data-visualization tables keyed to a BINUH quarterly report that does not exist yet for Q4), 'registerB' definitions, and 'movement_rule' sections carried in the sealed Q3 record (v1.5) — they depend on quarter-end reporting this draft does not yet have. 'holders' is carried over unchanged from Q3 because it defines roles and tests, not period data; it still needs the desk's confirmation exactly as marked in Q3.",
   "originators": {
@@ -23,7 +23,15 @@
     "SMB": "Sociedade Militar (sociedademilitar.com.br) — Brazilian military-affairs aggregator",
     "USCONG": "Members of the U.S. Congress (Democrats)",
     "GOH-PM": "Government of Haiti — Office of the Prime Minister",
-    "BIZ": "Haitian business associations (unnamed in headline)"
+    "BIZ": "Haitian business associations (unnamed in headline)",
+    "AJ": "Al Jazeera",
+    "RT": "The Rio Times — site discloses an automated AI-newsroom production process",
+    "UN": "United Nations (figure relayed via a secondary outlet, not read directly)",
+    "SLMOD": "Sri Lankan Ministry of Defence (via Newswire.lk)",
+    "OAS": "OAS Secretary General Albert Ramdin",
+    "CEP": "CEP — Provisional Electoral Council",
+    "HTJUST": "Haitian justice system (reported)",
+    "USSEC": "US Secretary of State Marco Rubio"
   },
   "sources": [
     {
@@ -116,6 +124,110 @@
       "c": "30.11.2026",
       "lang": "pt",
       "n": "Secondary Brazilian military-affairs aggregator reposting a Dominican original; not independently verified against a Dominican or wire primary this pass. Figures (650 additional troops, doubled armored patrols, 38km planned wall, 11,000 total mobilized) should be checked before use."
+    },
+    {
+      "id": "S8",
+      "t": "Salvadoran troops in Haiti seize critical infrastructure from gangs",
+      "pub": "Al Jazeera (Al Jazeera Staff, with Reuters and AP)",
+      "o": "Al Jazeera",
+      "ty": "press",
+      "d": "04.12.2026",
+      "r": "A",
+      "url": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs",
+      "c": "10.12.2026",
+      "lang": "en",
+      "n": "Read directly, full text. By sea (Wed 02.12), Salvadoran troops with Haitian forces (PNH confirmed transport; Coast Guard coordinated) and Vectus Global retook the Admiral Killick Coast Guard base and an unnamed power facility in Carrefour. The same day, separately: the GSF reported 40 arrests near the main international airport, and the Haitian Army said it retook the National Penitentiary. No casualty figures given. Same event also logged in Cadre 7 (S49) and Cadre 22."
+    },
+    {
+      "id": "S9",
+      "t": "Haiti Anti-Gang Push Widens to Three Fronts",
+      "pub": "The Rio Times (Mateo Cruz) — relaying AlterPresse",
+      "o": "AlterPresse (via The Rio Times' AI-newsroom relay)",
+      "ty": "press",
+      "d": "07.12.2026",
+      "r": "C",
+      "url": "https://www.riotimesonline.com/haiti-anti-gang-operations-three-fronts-candidate-deadline/",
+      "c": "10.12.2026",
+      "lang": "en",
+      "n": "Read directly; outlet's footer discloses 'automated AI newsroom' production and the underlying facts are themselves a relay of AlterPresse (02-06.12.2026, not independently read). Three fronts: Carrefour (PNH, Task Force, Salvadoran troops), Cul-de-Sac plain (unnamed forces), Pont-Sondé/Artibonite (new GSF forward base). Separately near Gros-Morne (04.12): 5 suspected gang members killed, 6 checkpoints removed, ~22km highway reopened (force's own figures). States UNSC Resolution 2829 gives the GSF a mandate to 31.03.2027. Same event also logged in Cadre 7 (S50)."
+    },
+    {
+      "id": "S10",
+      "t": "Americas Body Chief Warns on Haiti Election",
+      "pub": "The Rio Times (Iolanda Fonseca) — site discloses an automated AI-newsroom production process",
+      "o": "OAS Secretary General Albert Ramdin",
+      "ty": "press",
+      "d": "08.12.2026",
+      "r": "C",
+      "url": "https://riotimesonline.com/haiti-election-oas-chief-march-security-warning",
+      "c": "10.12.2026",
+      "lang": "en",
+      "n": "Read directly; the one direct Ramdin quote is a translation from unnamed Spanish-language coverage, not an original-English primary. Ramdin (Washington, 08.12): absent 'a sufficient decline in the level of security threats' by early March 2027, the 18.07.2027 first round will be hard to hold; ties to the GSF's UNSC Res. 2829 mandate (runs to 31.03.2027). Relays (not independently read by this desk): GSF strength 1,563 of 5,550 authorised personnel on 12.10.2026 (UN, reported 19.10) — the only GSF-strength figure found dated within the Q4 period; voter register 759,257 of ~6.5M on 05.10.2026 (UN, 19.10); and a Q3-period casualty figure, ≥1,167 killed 07-09.2026 per a UN human-rights report published 11.2026 (gangs blamed for >45% of deaths/injuries, 'more than half' during security-force operations) — this last figure describes Q3 events and is NOT entered into this Q4 draft's casualty cell; it may bear on the sealed Cadre 509 Q3 record (v1.5), which this pass does not touch. Flagged for the desk's attention. Same event also logged in Cadre 7 (S51)."
+    },
+    {
+      "id": "S11",
+      "t": "Haiti Gives Election Candidates More Time",
+      "pub": "The Rio Times (Matias Sebastian Lopez)",
+      "o": "CEP — Provisional Electoral Council",
+      "ty": "press",
+      "d": "01.12.2026",
+      "r": "B",
+      "url": "https://www.riotimesonline.com/haiti-extends-candidate-filing-deadline-10-december/",
+      "c": "10.12.2026",
+      "lang": "en",
+      "n": "Read directly. CEP note of 30.11.2026 extends presidential/Senate/deputy candidate filing from 30.11 to 10.12.2026 (today); local-government candidates now due 30.12.2026. No candidate count or voter-registration total given in the article itself. Same event also logged in Cadre 7 (S52)."
+    },
+    {
+      "id": "S12",
+      "t": "Haitian Prime Minister visits Sri Lankan troops deployed in Haiti",
+      "pub": "Newswire.lk (Sri Lanka)",
+      "o": "Sri Lankan Ministry of Defence",
+      "ty": "press",
+      "d": "09.12.2026",
+      "r": "B",
+      "url": "https://www.newswire.lk/2026/12/09/haitian-prime-minister-visits-sri-lankan-troops-deployed-in-haiti/",
+      "c": "10.12.2026",
+      "lang": "en",
+      "n": "Read directly. PM Fils-Aimé visited the Sri Lankan Contingent (SRICON) at its Forward Operating Base in Pont-Sondé on 03.12.2026 (reported 09.12). States SRICON serves 'under the international Gang Suppression Force (GSF)' — names GSF Force Commander Maj. Gen. Erdenebat Batsuuri and UNSOH head Daniela Kroslak. No troop-strength figure given for SRICON. Single Sri Lankan outlet, not cross-checked. Same event also logged in Cadre 7 (S53)."
+    },
+    {
+      "id": "S13",
+      "t": "Wharf Jérémie Massacre: Gang Leader Mikanò and His Accomplices Sent to Criminal Court",
+      "pub": "Le Nouvelliste",
+      "o": "Haitian justice system (reported)",
+      "ty": "press",
+      "d": "undated on site (surfaced via most-read module, early December 2026)",
+      "r": "C",
+      "url": "https://www.lenouvelliste.com/en/article/274730/wharf-jeremie-massacre-gang-leader-mikano-and-his-accomplices-sent-to-criminal-court",
+      "c": "10.12.2026",
+      "lang": "en",
+      "n": "Read via Le Nouvelliste's homepage listing, not the full article body. Headline-level only: a named gang leader and accomplices referred to criminal court for a documented massacre. Exact date not confirmed."
+    },
+    {
+      "id": "S14",
+      "t": "What Alix Didier Fils-Aimé and his allies want to change in the Constitution",
+      "pub": "Le Nouvelliste",
+      "o": "Government of Haiti — Office of the Prime Minister",
+      "ty": "press",
+      "d": "07.12.2026",
+      "r": "C",
+      "url": "https://www.lenouvelliste.com/en/article/274656/what-alix-didier-fils-aime-and-his-allies-want-to-change-in-the-constitution",
+      "c": "10.12.2026",
+      "lang": "en",
+      "n": "Read via Le Nouvelliste's homepage listing, not the full article body. Headline-level only; substance of the proposed constitutional changes not confirmed beyond the headline."
+    },
+    {
+      "id": "S15",
+      "t": "Marco Rubio calls for tackling gangs to save Haiti",
+      "pub": "Le Nouvelliste",
+      "o": "US Secretary of State Marco Rubio",
+      "ty": "press",
+      "d": "undated on site (breaking-news block, early December 2026)",
+      "r": "C",
+      "url": "https://www.lenouvelliste.com/en/article/274752/marco-rubio-calls-for-tackling-gangs-to-save-haiti",
+      "c": "10.12.2026",
+      "lang": "en",
+      "n": "Read via Le Nouvelliste's homepage listing, not the full article body. Headline-level only; exact date not confirmed."
     }
   ],
   "cells": [
@@ -146,12 +258,14 @@
       "state": "Insufficient sourcing",
       "tone": "gray",
       "conf": "Not declared",
-      "orig": 0,
-      "orig_names": [],
+      "orig": 1,
+      "orig_names": ["UN"],
       "scale": ["Dual-sourced", "Insufficient sourcing"],
       "cur": 1,
-      "fill": "A published GSF strength figure dated within Q4 (1 October–31 December 2026). Nothing of that kind was surfaced by this pass; see Cadre 7 for ongoing GSF/command tracking.",
-      "src": [],
+      "fill": "A published GSF strength figure dated within Q4 (1 October–31 December 2026). One single-sourced figure surfaced this pass, relayed (not read directly) via a secondary outlet: 1,563 of 5,550 authorised personnel on 12.10.2026, per the UN (reported 19.10). Still short of this cell's dual-source bar. See Cadre 7 for a separate, higher, later reading (~3,500 of 5,500 by 28.10, restricted World Bank note, not independently confirmed) — the two are not treated as contradictory given the 16-day gap, but both now sit on the record.",
+      "src": [
+        ["S10", "single UN-sourced figure, relayed via a non-primary outlet, 12.10.2026"]
+      ],
       "status": "held"
     },
     {
@@ -162,13 +276,15 @@
       "state": "Insufficient sourcing",
       "tone": "gray",
       "conf": "Not declared",
-      "orig": 1,
-      "orig_names": ["SMB"],
+      "orig": 3,
+      "orig_names": ["SMB", "AJ", "SLMOD"],
       "scale": ["Clear under GSF", "Parallel", "Insufficient sourcing"],
       "cur": 2,
-      "fill": "A published command arrangement placing the Salvadoran contingent, or Dominican border forces, under a stated chain of command — or a dual-sourced statement of their absence. One single, secondary-sourced item this pass (Dominican border reinforcement figures); not independently verified, not about GSF command specifically. See Cadre 7 for the GSF/Salvadoran command cell, which carries fuller Q4 sourcing.",
+      "fill": "A published command arrangement placing the Salvadoran contingent, or Dominican border forces, under a stated chain of command — or a dual-sourced statement of their absence. Three single-sourced items this pass, none corroborating the others on the same specific fact: Dominican border reinforcement figures (not GSF command); a 04.12 operation (Admiral Killick base) where Salvadoran troops and the GSF acted separately, same day, no stated joint command; and a 09.12 report that the Sri Lankan contingent (SRICON) specifically operates under the GSF chain of command, naming its Force Commander. Read together these distinguish contingents rather than settle one answer — not treated as dual-sourcing any single claim. See Cadre 7, which carries fuller Q4 sourcing on this question.",
       "src": [
-        ["S7", "single, secondary source; border posture, not GSF command"]
+        ["S7", "single, secondary source; border posture, not GSF command"],
+        ["S8", "Salvadoran and GSF forces act separately, same day, same operation window — no stated joint command"],
+        ["S12", "Sri Lankan contingent (SRICON) stated under GSF command, Force Commander named"]
       ],
       "status": "held"
     },
@@ -196,12 +312,16 @@
       "state": "Insufficient sourcing",
       "tone": "gray",
       "conf": "Not declared",
-      "orig": 0,
-      "orig_names": [],
+      "orig": 3,
+      "orig_names": ["CEP", "RT", "OAS"],
       "scale": ["Improved", "Deteriorated", "Unchanged", "Insufficient sourcing"],
       "cur": 3,
-      "fill": "Movement in the three Cadre 7 election indicators, dated within Q4. This pass surfaced candidate-registration items (Martine Moïse, Claude Joseph, registration close) but those are logged in Cadre 7, not duplicated here, to avoid double-counting single-sourced, unverified headline claims across two desks.",
-      "src": [],
+      "fill": "Movement in the three Cadre 7 election indicators, dated within Q4. This pass surfaced candidate-registration items (Martine Moïse, Claude Joseph, registration close) but those are logged in Cadre 7, not duplicated here, to avoid double-counting single-sourced, unverified headline claims across two desks. New this pass: the CEP extended candidate filing from 30.11 to 10.12 (S11); reporting frames the GSF's UNSC Res. 2829 mandate (to 31.03.2027) as a practical checkpoint for the 18.07.2027 vote (S9); and the OAS Secretary General named an informal, unpublished security benchmark ('sufficient decline' by early March 2027) without calling for a further postponement (S10). None of this is a stated movement in the three indicators themselves (roads, electorate share, polling-station supply) — those indicators remain unmeasured.",
+      "src": [
+        ["S11", "candidate-deadline extension, procedural"],
+        ["S9", "GSF mandate end-date framed as an election checkpoint"],
+        ["S10", "OAS informal security benchmark, single-sourced, translated quote"]
+      ],
       "status": "held"
     },
     {
@@ -212,13 +332,14 @@
       "state": "No record",
       "tone": "gray",
       "conf": "Not declared",
-      "orig": 1,
-      "orig_names": ["GOH-PM"],
+      "orig": 2,
+      "orig_names": ["GOH-PM", "HTJUST"],
       "scale": ["Dual-sourced", "Insufficient sourcing", "No record"],
       "cur": 1,
-      "fill": "A dual-sourced account of the number of PNH-related files reaching a judge or custody record in Q4, or of the government's response to third-party human-rights reporting on the PNH. One single-sourced, headline-only item this pass: the PM's reported response to Amnesty International's already-known Kenscoff report. Content of the response is not confirmed beyond the headline.",
+      "fill": "A dual-sourced account of the number of PNH-related files reaching a judge or custody record in Q4, or of the government's response to third-party human-rights reporting on the PNH. Two single-sourced, headline-only items, not corroborating each other: the PM's reported response to Amnesty International's Kenscoff report (content unconfirmed), and a named gang leader ('Mikanò') and accomplices reported sent to criminal court for the Wharf Jérémie massacre — the first concrete PNH/justice-pipeline data point surfaced this pass, though not independently verified beyond the headline.",
       "src": [
-        ["S5", "headline only; response's content unconfirmed"]
+        ["S5", "headline only; response's content unconfirmed"],
+        ["S13", "named gang leader referred to criminal court; headline only"]
       ],
       "status": "held"
     },
@@ -230,15 +351,17 @@
       "state": "Insufficient sourcing",
       "tone": "gray",
       "conf": "Not declared",
-      "orig": 2,
-      "orig_names": ["USCONG", "BIZ"],
+      "orig": 4,
+      "orig_names": ["USCONG", "BIZ", "GOH-PM", "USSEC"],
       "scale": ["Instrument in force, dual-sourced", "Partly listed", "Insufficient sourcing"],
       "cur": 2,
-      "fill": "A dual-sourced account of which instruments of political authority (sanctions, Congressional findings, electoral exclusions) are in force within Q4. Three single-sourced, headline-only items this pass, touching the same general Martelly-sanctions thread from three directions (Martelly's own response, a Congressional letter naming him, and a business-association call for sanctioned candidates generally to withdraw) without independently corroborating one another on any single fact.",
+      "fill": "A dual-sourced account of which instruments of political authority (sanctions, Congressional findings, electoral exclusions) are in force within Q4. Five single-sourced, headline-only items this pass, none independently corroborating another on a single fact: three touch the same Martelly-sanctions thread (his own response, a Congressional letter naming him, a business-association call for sanctioned candidates to withdraw); new this pass, the PM is reported discussing a constitutional-reform agenda with declared candidates (substance unconfirmed), and the US Secretary of State is reported calling for 'tackling gangs' (exact statement/venue unconfirmed beyond the headline).",
       "src": [
         ["S3", "Martelly's own statement"],
         ["S4", "Congressional letter, headline only"],
-        ["S6", "business-association statement, headline only"]
+        ["S6", "business-association statement, headline only"],
+        ["S14", "PM's constitutional-reform agenda, headline only"],
+        ["S15", "US Secretary of State statement, headline only"]
       ],
       "status": "held"
     }
@@ -261,6 +384,22 @@
         [
           "These are not treated as corroborating: the figures differ, the originators are different (police vs. elected local official), and the second statement itself says the count may still rise. This note exists so the desk reconciles the two before using either number; a daily-delta candidate staged 2026-11-29 (Acento synthesis) had already repeated the PNH figure without surfacing the Mayor's higher one.",
           ["S1", "S2"]
+        ]
+      ]
+    },
+    {
+      "id": "N-509Q4-002",
+      "cell": "gsf",
+      "q": "What is GSF strength during Q4?",
+      "ans": "One single-sourced figure dated within Q4: 1,563 of 5,550 authorised on 12.10.2026.",
+      "body": [
+        [
+          "A figure relayed (not read directly) via a Rio Times piece on the OAS Secretary General's remarks: the UN reported GSF strength at 1,563 of 5,550 authorised personnel on 12.10.2026 (reported 19.10). This is the only GSF-strength figure dated within the Q4 period (1 October–31 December 2026) surfaced by this pass.",
+          ["S10"]
+        ],
+        [
+          "This is not new data: Cadre 7 already carried this exact figure (1,563 of 5,550, 12.10) from a restricted World Bank note, alongside that note's later reading of ~3,500 of 5,500 by 28.10 (not independently confirmed). S10 is a second, independent chain reaching the same 12.10 number, which corroborates it against the World Bank note — but not against Cadre 22's own primary source for the same date, the Secretary-General's BINUH report itself (read in full), which gives 1,592 of 5,550 on 12.10. A 29-person gap between the one directly-read primary figure and two agreeing secondary relays, on the identical date; not reconciled, flagged for the desk.",
+          ["S10"]
         ]
       ]
     },
@@ -321,6 +460,42 @@
       "e": "Reported via a secondary Brazilian military-affairs aggregator (exact day not confirmed, not independently verified): the Dominican Republic sends more than 650 additional troops to the Haiti border, doubles armored-vehicle patrols, and continues work on 38km of planned border wall, while keeping about 11,000 soldiers mobilized overall.",
       "src": ["S7"],
       "orig": ["SMB"]
+    },
+    {
+      "d": "02.12.2026",
+      "e": "By sea, Salvadoran troops with Haitian forces and Vectus Global retake the Admiral Killick Coast Guard base and a power facility in Carrefour. Separately the same day: the GSF reports 40 arrests near the international airport, and the Haitian Army says it has retaken the National Penitentiary.",
+      "src": ["S8"],
+      "orig": ["AJ"]
+    },
+    {
+      "d": "01.12.2026",
+      "e": "The CEP extends presidential/Senate/deputy candidate filing from 30.11 to 10.12.2026 (today); local-government candidate filing now due 30.12.2026.",
+      "src": ["S11"],
+      "orig": ["CEP"]
+    },
+    {
+      "d": "03.12.2026",
+      "e": "The PM visits the Sri Lankan GSF contingent (SRICON) at its forward base in Pont-Sondé; reporting states SRICON operates under the GSF chain of command and names the GSF Force Commander (Maj. Gen. Erdenebat Batsuuri) and the UNSOH head (Daniela Kroslak).",
+      "src": ["S12"],
+      "orig": ["SLMOD"]
+    },
+    {
+      "d": "04.12.2026",
+      "e": "Reporting frames the push as three fronts (Carrefour, the Cul-de-Sac plain, a new GSF forward base at Pont-Sondé) plus a separate Gros-Morne action (5 reported killed, force's own figures). States the GSF's UNSC Resolution 2829 mandate runs to 31.03.2027.",
+      "src": ["S9"],
+      "orig": ["RT"]
+    },
+    {
+      "d": "07.12.2026",
+      "e": "Reported (headline-level, exact date within the article's window not independently confirmed): the PM discusses a constitutional-reform agenda with declared presidential candidates; a gang leader ('Mikanò') and accomplices are sent to criminal court for the Wharf Jérémie massacre.",
+      "src": ["S14", "S13"],
+      "orig": ["GOH-PM", "HTJUST"]
+    },
+    {
+      "d": "08.12.2026",
+      "e": "OAS Secretary General Albert Ramdin, Washington: absent 'a sufficient decline' in security threats by early March 2027, the 18.07.2027 first round will be hard to hold; relays a UN figure of 1,563 of 5,550 authorised GSF personnel on 12.10.2026.",
+      "src": ["S10"],
+      "orig": ["OAS"]
     }
   ],
   "discrepancies": [
@@ -395,6 +570,11 @@
       "v": "v0.1 draft",
       "d": "30.11.2026",
       "note": "Initial draft. Created in a live, human-directed editorial pass promoting out-of-period items from the 2026-11-30 daily-delta sweep (daily-delta/2026-11-30.json), which could not go into the sealed Q3 2026 record (v1.5). Quarter not yet closed; no BINUH Q4 report exists yet; most sources here are single-sourced, headline-level, and graded C pending fuller verification. Sources S1/S2 (Kenscoff) also logged independently in Cadre 22 (cadre/index.html, S66/S67/C72) since that desk's claims ledger tracks the same attack at commune level."
+    },
+    {
+      "v": "v0.2 draft",
+      "d": "10.12.2026",
+      "note": "Live, human-directed editorial pass (Matt's request, 10.12.2026) adding S8-S15: the 02.12 Carrefour/Admiral Killick operation and the GSF's separate same-day actions (S8); the 'three fronts' framing and the GSF's UNSC Res. 2829 mandate end-date (S9); the OAS Secretary General's informal security benchmark and a relayed UN GSF-strength figure for 12.10 — the first GSF-strength figure dated within Q4 (S10); the CEP's candidate-filing deadline extension to 10.12 (S11); the PM's visit to the Sri Lankan GSF contingent, the first explicit statement that a named contingent operates inside GSF command (S12); a named gang leader's criminal-court referral for the Wharf Jérémie massacre (S13); the PM's constitutional-reform agenda (S14); and a reported Rubio statement on gangs (S15). Added note N-509Q4-002 (GSF strength). Cell orig/src lists updated mechanically; no cell state, tone, or confidence changed — those remain the desk's call. Same material cross-logged in Cadre 7 (S49-S55) and, in part, Cadre 22. The Q3-period casualty figure relayed via S10 (≥1,167 killed 07-09.2026, UN human-rights report published 11.2026) is NOT entered here — it falls in the sealed Q3 record's period, not Q4's — and is flagged for the desk's attention instead of being inserted into either record unasked."
     }
   ]
 }
