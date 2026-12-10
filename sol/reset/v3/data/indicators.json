@@ -1,6 +1,6 @@
 {
   "_about": "Single source for the headline indicators, the indicator register and the roadmap on /sol/reset/v3/. Edit here, then run: python3 sol/reset/v3/build.py. Values are as reported in draft sources; do not change a value without a cleared source.",
-  "as_of": "19 November 2026",
+  "as_of": "10 December 2026",
   "sources": {
     "stocktake": {
       "title": "Humanitarian Reset: Stock-take",
@@ -41,6 +41,16 @@
       "format": "Web page",
       "status": "Published",
       "url": "https://www.eeas.europa.eu/delegations/un-new-york/eu-statement-un-inter-agency-standing-committee-principals-donor-engagement-humanitarian-reset_en"
+    },
+    "iasc-sec-dec26": {
+      "title": "Update to Reset key figures",
+      "short": "IASC Secretariat",
+      "issuer": "IASC Secretariat",
+      "date": "10 December 2026",
+      "version": "Email to the page author, 10 December 2026",
+      "format": "Correspondence",
+      "status": "Provided for IASC graphics · not a published document",
+      "url": null
     }
   },
   "kpi_groups": [
@@ -122,7 +132,7 @@
       "title": "People reached in locations with the most severe needs",
       "value": "41M",
       "unit": "people",
-      "denominator": "66M reached (62%)",
+      "denominator": "66M reached (62% of them)",
       "period": "By October 2026",
       "geographic_scope": "24 operations",
       "definition": "Subset of people reached who were in locations with the most severe needs.",
@@ -152,19 +162,19 @@
       "id": "severity45",
       "pillar": "define",
       "title": "People assisted who are in intersectoral severity 4–5 areas",
-      "value": "62%",
+      "value": "55%",
       "unit": "share of people assisted",
       "denominator": "People receiving assistance and protection",
       "period": "2026 (36% in 2024; 43% in 2025)",
       "geographic_scope": "Operations reporting severity",
       "definition": "Share of people receiving assistance and protection who are in areas of intersectoral severity 4 and 5 (JIAF scale).",
-      "source": "stocktake",
-      "source_section": "Define",
-      "status": "Draft · discrepancy open",
-      "caveat": "The presentation reports 55% for 2026. Both values are shown until the sources are reconciled. Serious protection risks may also exist in severity 3 locations.",
-      "comparison_basis": "Same measure 2024–2026 as reported in the Stocktake.",
+      "source": "iasc-sec-dec26",
+      "source_section": "Update, 10 Dec 2026",
+      "status": "Confirmed by IASC Secretariat",
+      "caveat": "Confirmed by the IASC Secretariat on 10 December 2026, matching the presentation. The October Stocktake draft gave 62%. Serious protection risks may also exist in severity 3 locations.",
+      "comparison_basis": "36% (2024) and 43% (2025) as reported in the Stocktake.",
       "label": "of people assisted are in severity 4–5 areas, 2026",
-      "note": "The presentation reports 55%; not yet reconciled."
+      "note": "The October Stocktake draft gave 62%."
     },
     {
       "id": "transition",
@@ -225,17 +235,17 @@
       "id": "gho",
       "pillar": "define",
       "title": "Funding raised against the GHO 2026",
-      "value": "$14.49bn",
+      "value": "$15.9bn",
       "unit": "US$",
-      "share": 41.3,
-      "denominator": "$35.07bn required (41%)",
-      "period": "End September 2026",
+      "share": 46,
+      "denominator": "46% funded, as reported by the IASC Secretariat",
+      "period": "As of 10 December 2026",
       "geographic_scope": "GHO 2026",
       "definition": "Funds raised against total GHO 2026 requirements, from 61 Member States and public and private sources.",
-      "source": "stocktake",
-      "source_section": "Define",
-      "status": "Draft",
-      "caveat": "The hyper-prioritized plan is 55% funded ($13.63bn of $24.94bn); the two denominators differ.",
+      "source": "iasc-sec-dec26",
+      "source_section": "Update, 10 Dec 2026",
+      "status": "Updated by IASC Secretariat",
+      "caveat": "The October Stocktake draft gave $14.49bn of $35.07bn (41%) at end September. The hyper-prioritized plan figure (55%, $13.63bn of $24.94bn) is still end September; the two denominators differ.",
       "comparison_basis": "Separate from hyper-prioritized plan."
     },
     {

@@ -2,7 +2,7 @@
   "_about": "Source registry v2 for the IASC Humanitarian Reset & Coordination Intelligence Assistant and the Four Ds Explorer. Built only from what /sol/reset/ and /sol/reset/overview/ publish (repository state of 23 Nov 2026, which Cloudflare Pages serves live), /sol/reset/v3/data/indicators.json, and the external pages listed with a URL. Nothing is invented. Edit this file, not the JavaScript, when a figure, status or source changes, then run `python3 sol/assistant/check_registry.py`.",
   "schema_version": 2,
   "generated": "2026-11-23",
-  "content_as_of": "2026-11-23",
+  "content_as_of": "2026-12-10",
   "backend": {
     "enabled": false,
     "endpoint": "/api/assistant",
@@ -48,6 +48,23 @@
       "last_checked": "2026-11-23",
       "context": "reset",
       "note": "Part 1: stocktake highlights by D. Part 2: next phase, key actions for HCs/HCTs, IASC structures, complementarity and donor engagement. Not publicly available."
+    },
+    {
+      "id": "iasc-sec-dec26",
+      "kind": "document",
+      "title": "Update to Reset key figures (severity 4–5 and GHO 2026 funding)",
+      "issuer": "IASC Secretariat",
+      "date": "10 December 2026",
+      "version": "Correspondence, 10 December 2026",
+      "format": "Email",
+      "status": "final",
+      "clearance": "Provided by the IASC Secretariat for IASC graphics · not a published document",
+      "tier": 1,
+      "url": null,
+      "via": "rs-documents",
+      "last_checked": "2026-12-10",
+      "context": "reset",
+      "note": "Supersedes the Stocktake draft for two figures: severity 4–5 (55%, was 62%) and GHO 2026 funding ($15.9bn, 46%, as of 10 Dec; was $14.49bn, 41%, end September)."
     },
     {
       "id": "iasc-membership",
@@ -822,7 +839,7 @@
         "summarize"
       ],
       "plain": "The Humanitarian Reset is the IASC's reform effort, adopted in February 2025. A draft stocktake from October 2026 says progress is real but uneven, and that results for people's lives have not yet been assessed.",
-      "detail": "Adopted in February 2025. The Reset page notes funding fell from $37bn (2024) to $28bn (2025, −24%). It is organized around four Ds: Define (prioritize the most severe needs), Deliver (simplify coordination and expand pooled funding), Devolve (shift participation, resources and decisions toward local actors), Defend (stand by principles and frontline colleagues). The October 2026 Stocktake (draft) reports, for example, 66M of 148M targeted people reached and 62% of people assisted in severity 4–5 areas. Its own conclusion: progress is real but uneven, and 'the IASC is yet to assess outcomes of the Humanitarian Reset for the lives of vulnerable people.'",
+      "detail": "Adopted in February 2025. The Reset page notes funding fell from $37bn (2024) to $28bn (2025, −24%). It is organized around four Ds: Define (prioritize the most severe needs), Deliver (simplify coordination and expand pooled funding), Devolve (shift participation, resources and decisions toward local actors), Defend (stand by principles and frontline colleagues). The October 2026 Stocktake (draft) reports, for example, 66M of 148M targeted people reached and 55% of people assisted in severity 4–5 areas (IASC Secretariat update, 10 Dec 2026). Its own conclusion: progress is real but uneven, and 'the IASC is yet to assess outcomes of the Humanitarian Reset for the lives of vulnerable people.'",
       "technical": "The introduction's '100 million people with collective results' and Deliver's '66M reached of 148M' are different framings; the counting method for 100M is not set out. Both source documents are drafts pending clearance; the page follows the Stocktake where they differ.",
       "points": [
         "Adopted Feb 2025",
@@ -894,21 +911,22 @@
         "hyper-prioritized"
       ],
       "plain": "Help is going more to the worst-hit places, plans are a bit quicker to make, and more plans say how aid will hand over to others.",
-      "detail": "62% of people assisted are in intersectoral severity 4–5 areas in 2026 (36% in 2024, 43% in 2025). 75% of 2026 HNRPs (15 of 20) outline steps towards responsible transition. GHO 2026 is 41% funded ($14.49bn of $35.07bn, end September); the hyper-prioritized plan is 55% funded ($13.63bn of $24.94bn). Median HPC time: 171 days (179 in 2024), 11 days above the 160-day end-2027 target. The Stocktake warns that 'a smaller appeal footprint is a change in planning arrangements, rather than evidence of reduced needs.'",
-      "technical": "62% is the Stocktake figure; the presentation gives 55% for the same indicator. The 17% → 40% → 75% transition series mixes cluster plans (2024–25) and HNRPs (2026), reported separately — not one trend. Serious protection risks may also exist in severity 3 locations.",
+      "detail": "55% of people assisted are in intersectoral severity 4–5 areas in 2026, up 19 points from 36% in 2024 (43% in 2025); the IASC Secretariat confirmed 55% on 10 December 2026. 75% of 2026 HNRPs (15 of 20) outline steps towards responsible transition. GHO 2026 is 46% funded ($15.9bn raised as of 10 December 2026, IASC Secretariat); the hyper-prioritized plan was 55% funded at end September ($13.63bn of $24.94bn). Median HPC time: 171 days (179 in 2024), 11 days above the 160-day end-2027 target. The Stocktake warns that 'a smaller appeal footprint is a change in planning arrangements, rather than evidence of reduced needs.'",
+      "technical": "The October Stocktake draft gave 62% and $14.49bn (41%, end September); the IASC Secretariat updated these to 55% and $15.9bn (46%) on 10 December 2026. The 17% → 40% → 75% transition series mixes cluster plans (2024–25) and HNRPs (2026), reported separately — not one trend. Serious protection risks may also exist in severity 3 locations.",
       "points": [
-        "62% in severity 4–5 (presentation: 55%)",
+        "55% in severity 4–5 (Secretariat, 10 Dec)",
         "75% of HNRPs with transition steps",
-        "GHO 41% funded",
+        "GHO 46% funded ($15.9bn, 10 Dec)",
         "HPC 171 days vs 160 target"
       ],
       "sources": [
+        "iasc-sec-dec26",
         "stocktake",
         "rs-define"
       ],
-      "caveat": "62% vs 55% is an open discrepancy. Planning changes are not evidence of reduced need.",
+      "caveat": "Severity and GHO funding follow the IASC Secretariat's 10 December 2026 update; the October draft said 62% and 41%. Planning changes are not evidence of reduced need.",
       "followups": [
-        "Why 62% vs 55%?",
+        "Why was it 62% before?",
         "Is the transition series a trend?",
         "Deliver — what does it show and not prove?"
       ]
@@ -934,7 +952,7 @@
         "supply chain"
       ],
       "plain": "About 66 million of 148 million targeted people got some help; pooled funds grew a lot; coordination got simpler. That shows activity, not yet whether lives improved.",
-      "detail": "66M reached with some form of assistance and protection of 148M targeted (45%), by October 2026; 41M of them (62%) in the most severe locations, across 24 operations. CBPF: $4.53bn as of 2 Oct 2026 (×4.3 vs $1.05bn in 2024; $3.75bn of it US awards). 79% of operations have started or completed cluster simplification; 14 operations have sub-national area-based coordination. Cash: 23% of total funding (from 19.6%), against a 35% target; multipurpose share 60% (from 46.5%) against 85%. Also: $303M through CERF's Rapid Response Window and $9M through the Underfunded Emergencies Window in 2026; 5 supply-chain pilot countries; a $10M CERF disability and inclusion envelope.",
+      "detail": "66M reached with some form of assistance and protection of 148M targeted (45%), by October 2026; 41M of them (62% of the 66M) in the most severe locations, across 24 operations. CBPF: $4.53bn as of 2 Oct 2026 (×4.3 vs $1.05bn in 2024; $3.75bn of it US awards). 79% of operations have started or completed cluster simplification; 14 operations have sub-national area-based coordination. Cash: 23% of total funding (from 19.6%), against a 35% target; multipurpose share 60% (from 46.5%) against 85%. Also: $303M through CERF's Rapid Response Window and $9M through the Underfunded Emergencies Window in 2026; 5 supply-chain pilot countries; a $10M CERF disability and inclusion envelope.",
       "technical": "What it does not prove: reach does not measure quality, sufficiency or sustained outcomes; contributions are not disbursements; 'started or completed' simplification is not 79% completed; and none of these establish that the Reset caused the change. The Stocktake notes operational contributions depend on award conditions, timely disbursement and access. Presentation figures differ on CBPF ('nearly $4.49bn', end September).",
       "points": [
         "66M of 148M reached (45%)",
@@ -1120,7 +1138,7 @@
         "draft status"
       ],
       "plain": "Read every figure with its date, its base and its definition — and remember the documents are drafts.",
-      "detail": "1) Both source documents are drafts pending clearance. 2) Where they differ, the page follows the Stocktake; differences stay visible (62%/55%, $4.53bn/$4.49bn, 55%/53%, transition series, area-based coordination, 100M/66M). 3) Outputs and reach are not outcomes or proof of causality. 4) The Perception Survey is preliminary and not representative. 5) Defend is qualitative. 6) 2026 local-share data await verification in H1 2027. 7) Partial-year figures (e.g. WLO 5%) are not comparable with full years. 8) Milestones dated in the past need a current status check.",
+      "detail": "1) Both source documents are drafts pending clearance. 2) Where they differ, the page follows the Stocktake; differences stay visible ($4.53bn/$4.49bn, 55%/53%, transition series, area-based coordination, 100M/66M). 3) Outputs and reach are not outcomes or proof of causality. 4) The Perception Survey is preliminary and not representative. 5) Defend is qualitative. 6) 2026 local-share data await verification in H1 2027. 7) Partial-year figures (e.g. WLO 5%) are not comparable with full years. 8) Milestones dated in the past need a current status check. 9) Severity (55%) and GHO funding ($15.9bn, 46%) follow the IASC Secretariat update of 10 December 2026, replacing the draft's 62% and $14.49bn.",
       "technical": "Every indicator in this registry carries period, denominator, status and caveat; use Compare to see conflicts side by side.",
       "points": [
         "Drafts pending clearance",
@@ -1302,18 +1320,21 @@
       "aliases": [
         "severity 4",
         "severity 4-5",
-        "severity 4–5"
+        "severity 4–5",
+        "62%",
+        "55%"
       ],
-      "value": "62%",
+      "value": "55%",
       "denominator": "People receiving assistance and protection",
       "period": "2026 (36% in 2024; 43% in 2025)",
       "definition": "Share of people receiving assistance and protection in JIAF severity 4 and 5 areas.",
       "sources": [
+        "iasc-sec-dec26",
         "stocktake",
         "rs-define"
       ],
-      "status": "Draft · discrepancy open",
-      "caveat": "The presentation reports 55% for 2026. Both values are shown until reconciled. Serious protection risks may also exist in severity 3 locations."
+      "status": "Confirmed by IASC Secretariat, 10 Dec 2026",
+      "caveat": "Confirmed by the IASC Secretariat on 10 December 2026, matching the presentation; the October Stocktake draft gave 62%. Serious protection risks may also exist in severity 3 locations."
     },
     {
       "id": "transition",
@@ -1363,18 +1384,25 @@
       "aliases": [
         "gho",
         "appeal funded",
-        "funding raised"
+        "funding raised",
+        "14.49",
+        "15.9",
+        "46%",
+        "41%",
+        "14.49bn",
+        "15.9bn"
       ],
-      "value": "$14.49bn",
-      "denominator": "$35.07bn required (41%)",
-      "period": "End September 2026",
+      "value": "$15.9bn",
+      "denominator": "46% funded (IASC Secretariat)",
+      "period": "As of 10 December 2026",
       "definition": "Raised from 61 Member States and public and private sources.",
       "sources": [
+        "iasc-sec-dec26",
         "stocktake",
         "rs-define"
       ],
-      "status": "Draft",
-      "caveat": "The hyper-prioritized plan is 55% funded ($13.63bn of $24.94bn): a different denominator."
+      "status": "Updated by IASC Secretariat",
+      "caveat": "The October Stocktake draft gave $14.49bn of $35.07bn (41%) at end September. $15.9bn of $35.07bn would be 45%; the 46% is as reported by the Secretariat. The hyper-prioritized plan (55%, end September) uses a different denominator."
     },
     {
       "id": "cbpf",
@@ -1568,11 +1596,16 @@
         {
           "source": "presentation",
           "value": "55%"
+        },
+        {
+          "source": "iasc-sec-dec26",
+          "value": "55% (confirmed 10 Dec 2026)"
         }
       ],
-      "explanation": "The two draft documents report different shares for the same 2026 indicator. Neither source explains the gap. The Reset page follows the Stocktake as the more detailed document but shows both.",
-      "do_not": "Average them, pick one silently, or describe 62% as confirmed.",
+      "explanation": "The October Stocktake draft gave 62% for 2026; the presentation gave 55%. On 10 December 2026 the IASC Secretariat confirmed 55%, and the Reset pages now use 55% (+19 points since 2024).",
+      "do_not": "Present 62% as the current figure, or average the two.",
       "sources": [
+        "iasc-sec-dec26",
         "stocktake",
         "presentation",
         "rs-notes"
@@ -1740,6 +1773,38 @@
         "rs-key",
         "rs-deliver",
         "rs-notes"
+      ]
+    },
+    {
+      "id": "gho-funding",
+      "label": "GHO 2026 funding raised",
+      "keywords": [
+        "gho",
+        "14.49",
+        "15.9",
+        "41%",
+        "46%",
+        "funded",
+        "appeal",
+        "14.49bn",
+        "15.9bn"
+      ],
+      "values": [
+        {
+          "source": "stocktake",
+          "value": "$14.49bn of $35.07bn (41%), end September"
+        },
+        {
+          "source": "iasc-sec-dec26",
+          "value": "$15.9bn (46%), as of 10 December 2026"
+        }
+      ],
+      "explanation": "Not a conflict but an update: the Secretariat's figure is later. The pages use $15.9bn (46%). Note $15.9bn of $35.07bn would be 45%; the Secretariat reports 46%, which may reflect a revised requirement not stated in the update.",
+      "do_not": "Quote $14.49bn or 41% as current.",
+      "sources": [
+        "iasc-sec-dec26",
+        "stocktake",
+        "rs-define"
       ]
     }
   ],
@@ -2058,7 +2123,7 @@
       "title": "How to read a stocktake figure",
       "minutes": 4,
       "steps": [
-        "Find the period: '62%' means 2026; 36% and 43% are 2024 and 2025.",
+        "Find the period: '55%' means 2026; 36% and 43% are 2024 and 2025.",
         "Find the denominator: 66M is out of 148M targeted, not out of everyone in need.",
         "Find the definition: '79% started or completed' is not '79% completed'.",
         "Find the source and its status: both Reset documents are drafts pending clearance.",
@@ -2095,26 +2160,27 @@
       "title": "When two sources disagree",
       "minutes": 3,
       "steps": [
-        "The Stocktake gives 62% of people assisted in severity 4–5 areas in 2026; the presentation gives 55%.",
-        "Neither explains the gap, and both are drafts.",
-        "The honest move: show both, say which one a page follows and why, and do not average or pick silently."
+        "The October Stocktake draft gave 62% of people assisted in severity 4–5 areas in 2026; the presentation gave 55%.",
+        "Neither draft explained the gap. On 10 December 2026 the IASC Secretariat confirmed 55%.",
+        "The honest move: until a source is confirmed, show both and say which one a page follows; once confirmed, update everywhere and keep a note of the earlier value."
       ],
       "check": {
-        "q": "Is the 2026 severity 4–5 figure the same in the Stocktake and the presentation?",
+        "q": "Which 2026 severity 4–5 figure do the Reset pages use now?",
         "options": [
           {
-            "text": "Yes, both say 62%.",
+            "text": "62%, from the Stocktake draft.",
             "correct": false,
-            "why": "The presentation says 55%."
+            "why": "The IASC Secretariat confirmed 55% on 10 December 2026."
           },
           {
-            "text": "No — 62% vs 55%, an open discrepancy.",
+            "text": "55%, confirmed by the IASC Secretariat.",
             "correct": true,
-            "why": "Both values are shown until the sources are reconciled."
+            "why": "The earlier 62% is kept in the data notes for transparency."
           }
         ]
       },
       "sources": [
+        "iasc-sec-dec26",
         "stocktake",
         "presentation",
         "rs-notes"
@@ -2366,7 +2432,7 @@
         "hpc"
       ],
       "questions": [
-        "Which source defines the 62% — and why does the presentation say 55%?",
+        "Why did the 2026 severity figure change from 62% to 55%?",
         "Is a smaller appeal a sign of lower need, or of different planning?",
         "Are cluster plans and HNRPs the same unit?"
       ],

@@ -134,3 +134,6 @@ How many people were reached? || and in the most severe locations?	indicator:sev
 What does Defend mean? || sources?	topic:defend
 What is the four Ds? || what about Define?	topic:define
 What is the population of Brazil?	none
+How much of the GHO 2026 is funded?	indicator:gho|disc:gho-funding|topic:define
+Why did the severity figure change from 62% to 55%?	disc:severity-45|indicator:severity45
+Is GHO funding still $14.49bn?	disc:gho-funding|indicator:gho

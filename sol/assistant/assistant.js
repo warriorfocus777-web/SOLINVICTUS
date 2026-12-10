@@ -767,7 +767,7 @@
       card({ kind: "Reset · figures with caveats", title: "Headline stocktake figures",
         text: "Each figure keeps its period, base and status. All are from draft documents pending clearance.",
         table: indicatorRows(["reached", "severe41", "severity45", "gho", "cbpf", "clusters", "transition", "local"]),
-        caveat: "62% (Stocktake) vs 55% (presentation); $4.53bn (2 Oct) vs ~$4.49bn (end Sept); local share 55% or 20% depending on the US award. Reach and allocations are not outcomes.",
+        caveat: "Severity 55% and GHO $15.9bn (46%) follow the IASC Secretariat update of 10 Dec 2026 (draft: 62%, $14.49bn); $4.53bn (2 Oct) vs ~$4.49bn (end Sept); local share 55% or 20% depending on the US award. Reach and allocations are not outcomes.",
         sources: ["stocktake", "presentation", "rs-key", "rs-notes"], followups: ["Explain the source differences.", "Outcomes vs implementation — what's the evidence?", "Compare 100M vs 66M vs 41M."] });
       return true;
     }
