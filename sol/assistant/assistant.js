@@ -1,7 +1,7 @@
 /*!
- * IASC Humanitarian Reset & Coordination Intelligence Assistant — v3.1 (ranked retrieval, milestone answers, follow-ups, French questions, show-on-page)
- * Contextual, source-aware learning companion for /sol/reset/overview/, /sol/reset/ and
- * /sol/reset/four-ds/.
+ * IASC Humanitarian Reset & Coordination Intelligence Assistant — v3.2 (portable config, ranked retrieval, milestone answers, follow-ups, French questions, show-on-page)
+ * Contextual, source-aware learning companion. Default host pages: /sol/reset/overview/, /sol/reset/
+ * and /sol/reset/four-ds/ on solinvictus.app; any other site configures it on the mount element.
  *
  * HONESTY NOTE: unless registry.json → backend.enabled is true AND the server endpoint
  * answers, there is NO language model behind this widget. Answers are templated renders of
@@ -19,8 +19,37 @@
 
   var SCRIPT = document.currentScript;
   var BASE = SCRIPT && SCRIPT.src ? SCRIPT.src.replace(/assistant\.js(\?.*)?$/, "") : "/sol/assistant/";
-  var PAGE_CONTEXT = /\/overview\//.test(location.pathname) ? "overview" : "reset";
-  var EXPLORER_URL = "/sol/reset/four-ds/";
+  /* Host-page configuration, read from the mount element (all optional; defaults = solinvictus.app):
+   *   <div id="iasc-assistant-root"
+   *        data-registry="/path/registry.json"     where the knowledge base lives (default: next to this script)
+   *        data-context="overview|reset"           grounding context (default: detected from the URL)
+   *        data-explorer-url="/four-ds/"           Four Ds Explorer link; "" hides it
+   *        data-backend="/api/assistant"            live AI endpoint (still requires backend.enabled or data-live="true")
+   *        data-live="true|false"                   force live mode on/off, overriding registry.backend.enabled
+   *        data-page-base="https://…"              prefix for the registry's on-page source links ("" = leave as is)
+   *        data-page-sources="link|unlinked"        "unlinked" shows explainer-page sources without a link
+   *        data-publisher="independent|iasc">       disclosure wording (see DISCLOSURE below)
+   */
+  var CFG = (function () {
+    var el = document.getElementById("iasc-assistant-root"), d = (el && el.dataset) || {};
+    return {
+      registry: d.registry || BASE + "registry.json",
+      context: d.context === "overview" || d.context === "reset" ? d.context : null,
+      explorer: d.explorerUrl != null ? d.explorerUrl : "/sol/reset/four-ds/",
+      backend: d.backend || null,
+      live: d.live === "true" ? true : d.live === "false" ? false : null,
+      pageBase: d.pageBase || "",
+      pageSources: d.pageSources === "unlinked" ? "unlinked" : "link",
+      publisher: d.publisher === "iasc" ? "iasc" : "independent"
+    };
+  })();
+  var PAGE_CONTEXT = CFG.context || (/\/overview\//.test(location.pathname) ? "overview" : "reset");
+  var EXPLORER_URL = CFG.explorer;
+  /* Disclosure shown on open and on every export. "iasc" wording is a DRAFT for IASC clearance. */
+  var DISCLOSURE = {
+    independent: { short: "Independent learning assistant", line: "Independent learning assistant — not an official IASC spokesperson, policy authority, operational decision-maker or endorsed product. " },
+    iasc: { short: "IASC learning assistant (pilot)", line: "IASC learning assistant (pilot). It explains the IASC and the Humanitarian Reset from the documents cited in each answer; figures from draft documents are marked as drafts. It is not operational, legal or protection guidance and does not replace official IASC communications. " }
+  }[CFG.publisher];
   var MAX_INPUT = 600, RATE_MS = 60000; // per-minute caps: 30 local (demo), 10 live (matches server)
 
   var MODES = [
@@ -310,9 +339,12 @@
     var meta = [s.issuer, s.date, s.version].filter(Boolean).join(" · ");
     var status = s.status + (s.clearance ? " — " + s.clearance : "");
     var links = h("div", { class: "ia-m" });
-    if (s.url) {
-      var ext = /^https?:/.test(s.url);
-      links.appendChild(h("a", { href: s.url, target: ext ? "_blank" : null, rel: ext ? "noopener noreferrer" : null, text: ext ? "Open source ↗" : "Go to section" }));
+    var url = s.url;
+    if (url && s.kind === "page") url = CFG.pageSources === "unlinked" ? null : (/^https?:/.test(url) ? url : CFG.pageBase + url);
+    if (s.kind === "page" && !url) links.appendChild(document.createTextNode("Independent explainer summary used as a secondary source. "));
+    else if (url) {
+      var ext = /^https?:/.test(url);
+      links.appendChild(h("a", { href: url, target: ext ? "_blank" : null, rel: ext ? "noopener noreferrer" : null, text: ext ? "Open source ↗" : "Go to section" }));
     } else {
       links.appendChild(document.createTextNode("Original not publicly available. "));
       var via = s.via && src(s.via);
@@ -490,7 +522,7 @@
         L.push("- " + s.title + " — " + s.issuer + ", " + s.date + " (" + s.version + "). Status: " + s.status + (s.clearance ? ", " + s.clearance : "") + ". " + tierLabel(s.tier) + ". " + u);
       });
     }
-    L.push("", "Generated by an independent learning assistant (" + (S.live && a.liveAnswer ? "live AI" : "demo mode, no AI") + ") on " + fmtDate(new Date()) + ". Not an official IASC communication.");
+    L.push("", "Generated by the " + DISCLOSURE.short + " (" + (S.live && a.liveAnswer ? "live AI" : "registry answer, no AI") + ") on " + fmtDate(new Date()) + ". Not an official IASC communication.");
     return L.join("\n");
   }
   function copyAnswer(a, acts) {
@@ -522,7 +554,7 @@
       points: t.points, caveat: t.caveat, sources: t.sources, followups: t.followups.slice() };
     if (t.table) a.table = t.table;
     if (t.diagram === "structure") a.node = structureDiagram();
-    if (t.diagram === "fourds") { a.node = fourDsDiagram(); a.followups.push({ label: "Open the Four Ds Explorer ↗", onClick: function () { location.href = EXPLORER_URL; } }); }
+    if (t.diagram === "fourds") { a.node = fourDsDiagram(); if (EXPLORER_URL) a.followups.push({ label: "Open the Four Ds Explorer ↗", onClick: function () { location.href = EXPLORER_URL; } }); }
     if (p && p.indicators.length) a.evidence = function () { return table(indicatorRows(p.indicators)); };
     var disc = topicDiscrepancies(t);
     if (disc.length) a.compare = function () { disc.forEach(function (d) { answerDiscrepancy(byId(R.discrepancies, d)); }); };
@@ -661,7 +693,7 @@
       table: { headers: ["Pillar", "Headline", "Indicators on file", "Main caveat"], rows: R.pillars.map(function (p) { return [p.number + " " + p.title, p.headline, p.indicators.length ? String(p.indicators.length) : "None (qualitative)", p.caveat]; }) },
       caveat: "Indicators measure different things across pillars (process, outputs, reach, perception). Do not rank pillars by these numbers.",
       sources: ["stocktake", "rs-define", "rs-deliver", "rs-devolve", "rs-defend"],
-      followups: [{ label: "Open the Four Ds Explorer ↗", onClick: function () { location.href = EXPLORER_URL; } }] });
+      followups: EXPLORER_URL ? [{ label: "Open the Four Ds Explorer ↗", onClick: function () { location.href = EXPLORER_URL; } }] : [] });
   }
   function answerCompare(q) {
     var ql = q.toLowerCase();
@@ -881,7 +913,7 @@
     var w = h("section", { class: "ia-welcome", "aria-label": "Welcome" }, [
       h("h3", { text: "Understand humanitarian coordination." }),
       h("p", { text: "Explore the IASC, understand the Humanitarian Reset, navigate evidence and learn through guided conversations." }),
-      h("p", { class: "ia-disclose", text: "Independent learning assistant — not an official IASC spokesperson, policy authority, operational decision-maker or endorsed product. " + (S.live ? "Answers come from a live AI service constrained to the sources on file; check every citation." : "Demo mode: answers are assembled from a registry of the sources behind these pages. No AI model is connected.") }),
+      h("p", { class: "ia-disclose", text: DISCLOSURE.line + (S.live ? "Answers come from a live AI service constrained to the sources on file; check every citation." : "Demo mode: answers are assembled from a registry of the sources behind these pages. No AI model is connected.") }),
       h("div", { class: "ia-label", text: "Start here" }),
       h("div", { class: "ia-chips" }, CORE_STARTERS.map(function (s) { return h("button", { type: "button", class: "ia-chip", text: s, onclick: function () { ask(s); } }); })),
       h("div", { class: "ia-label", text: S.context === "overview" ? "About the IASC (this page)" : "About the Reset (this page)" }),
@@ -944,11 +976,13 @@
   function init() {
     var root = document.getElementById("iasc-assistant-root");
     if (!root) { root = h("div", { id: "iasc-assistant-root" }); document.body.appendChild(root); }
-    fetch(BASE + "registry.json", { credentials: "omit", cache: "no-cache" })
+    fetch(CFG.registry, { credentials: "omit", cache: "no-cache" })
       .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
       .then(function (j) {
         if (!j || j.schema_version !== 2 || !j.sources) throw new Error("unexpected registry schema");
-        S.reg = R = j; S.live = !!(j.backend && j.backend.enabled && j.backend.endpoint);
+        S.reg = R = j;
+        if (CFG.backend) { R.backend = R.backend || {}; R.backend.endpoint = CFG.backend; }
+        S.live = CFG.live === false ? false : !!(R.backend && R.backend.endpoint && (CFG.live === true || R.backend.enabled));
         build();
       })
       .catch(unavailable);
