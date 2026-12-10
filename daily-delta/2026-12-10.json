@@ -1,0 +1,321 @@
+{
+  "date": "2026-12-10",
+  "candidates": [
+    {
+      "title": "Carrefour, epicenter of the war against Viv Ansanm",
+      "originator": "Le Nouvelliste staff",
+      "publisher": "Le Nouvelliste",
+      "date": "08.12.2026",
+      "url": "https://www.lenouvelliste.com/en/article/274711/carrefour-epicenter-of-the-war-against-viv-ansanm",
+      "lang": "en",
+      "desk_hint": [
+        "cadre7",
+        "cadre509"
+      ],
+      "cell_hint": [
+        "endstate",
+        "casualty"
+      ],
+      "why_new": "New Dec 8 on-the-ground account of the Carrefour offensive against the Viv Ansanm coalition; URL not in the known-URL set. Bears on territorial-control/end-state tracking for the parallel-force desk."
+    },
+    {
+      "title": "These armed civilians defending their neighborhoods against gangs",
+      "originator": "Le Nouvelliste staff",
+      "publisher": "Le Nouvelliste",
+      "date": "08.12.2026",
+      "url": "https://www.lenouvelliste.com/en/article/274724/these-armed-civilians-defending-their-neighborhoods-against-gangs",
+      "lang": "en",
+      "desk_hint": [
+        "cadre22"
+      ],
+      "cell_hint": [
+        null
+      ],
+      "why_new": "New Dec 8 reporting on armed neighborhood self-defense groups operating alongside/outside formal PNH/FAdH/GSF structures; relevant to the security-function-allocation desk's mapping of who is actually doing security work."
+    },
+    {
+      "title": "There is a \"deurbanization\" of areas affected by gang violence, notes Michèle Oriol",
+      "originator": "Michèle Oriol (quoted); Le Nouvelliste staff",
+      "publisher": "Le Nouvelliste",
+      "date": "08.12.2026",
+      "url": "https://www.lenouvelliste.com/en/article/274709/there-is-a-deurbanization-of-areas-affected-by-gang-violence-notes-michele-oriol",
+      "lang": "en",
+      "desk_hint": [
+        "cadre7",
+        "cadre509"
+      ],
+      "cell_hint": [
+        "endstate",
+        null
+      ],
+      "why_new": "New Dec 8 commentary describing lasting depopulation/territorial change in gang-affected zones; relevant to assessing what 'end state' progress against gangs looks like on the ground."
+    },
+    {
+      "title": "Gangs Fall, Their Financiers Sleep",
+      "originator": "Le Nouvelliste staff/editorial",
+      "publisher": "Le Nouvelliste",
+      "date": "08.12.2026",
+      "url": "https://www.lenouvelliste.com/en/article/274668/gangs-fall-their-financiers-sleep",
+      "lang": "en",
+      "desk_hint": [
+        "cadre509"
+      ],
+      "cell_hint": [
+        "authority"
+      ],
+      "why_new": "New Dec 8 piece on gang financiers/political-economy backers evading accountability even as gang fighters are killed or captured; bears on the political-authority-instruments/accountability cell at the quarterly desk."
+    },
+    {
+      "title": "Photo album: Les militaires salvadoriens en patrouille dans le centre de Port-au-Prince",
+      "originator": "Le Nouvelliste (photo desk)",
+      "publisher": "Le Nouvelliste",
+      "date": "08.12.2026",
+      "url": "https://www.lenouvelliste.com/en/album/81/les-militaires-salvadoriens-en-patrouille-dans-le-centre-de-port-au-prince",
+      "lang": "fr",
+      "desk_hint": [
+        "cadre7",
+        "cadre22"
+      ],
+      "cell_hint": [
+        "gsf",
+        "command"
+      ],
+      "why_new": "New Dec 8 photo documentation of Salvadoran GSF troops patrolling central Port-au-Prince (not a peripheral gang-stronghold deployment); may bear on command/area-of-operations tracking for the foreign-force desk."
+    },
+    {
+      "title": "Photo album: Carrefour — des centaines de déplacés fuient vers Laboule 12 via Macaco",
+      "originator": "Le Nouvelliste (photo desk)",
+      "publisher": "Le Nouvelliste",
+      "date": "09.12.2026",
+      "url": "https://www.lenouvelliste.com/en/album/82/carrefour-des-centaines-de-deplaces-fuient-vers-laboule-12-via-macaco",
+      "lang": "fr",
+      "desk_hint": [
+        "cadre7",
+        "cadre509"
+      ],
+      "cell_hint": [
+        "endstate",
+        "casualty"
+      ],
+      "why_new": "New Dec 9 photo documentation of a fresh wave of displacement from the Carrefour operation; bears on humanitarian cost/end-state tracking."
+    },
+    {
+      "title": "Marco Rubio calls for tackling gangs to save Haiti",
+      "originator": "US Secretary of State Marco Rubio (quoted); Le Nouvelliste staff",
+      "publisher": "Le Nouvelliste",
+      "date": "undated on site (breaking-news block; appears alongside confirmed 08-09.12.2026 items)",
+      "url": "https://www.lenouvelliste.com/en/article/274752/marco-rubio-calls-for-tackling-gangs-to-save-haiti",
+      "lang": "en",
+      "desk_hint": [
+        "cadre509"
+      ],
+      "cell_hint": [
+        "authority"
+      ],
+      "why_new": "New US Secretary of State statement on Haiti gangs; bears on the political-authority-instruments cell (international backing/pressure). CAVEAT: exact publication date not shown on site."
+    },
+    {
+      "title": "Alleged Arrest of a Suspected Gang Member in Saint-Marc",
+      "originator": "PNH (reported); Le Nouvelliste staff",
+      "publisher": "Le Nouvelliste",
+      "date": "undated on site (breaking-news block; appears alongside confirmed 08-09.12.2026 items)",
+      "url": "https://www.lenouvelliste.com/en/article/274751/alleged-arrest-of-a-suspected-gang-member-in-saint-marc",
+      "lang": "en",
+      "desk_hint": [
+        "cadre22"
+      ],
+      "cell_hint": [
+        null
+      ],
+      "why_new": "New PNH arrest report in Saint-Marc; bears on PNH operational-tempo tracking for the security-function-allocation desk. CAVEAT: exact date not shown on site."
+    },
+    {
+      "title": "The government announces the continuation of operations in Carrefour",
+      "originator": "Haitian government (reported); Le Nouvelliste staff",
+      "publisher": "Le Nouvelliste",
+      "date": "undated on site (breaking-news block; appears alongside confirmed 08-09.12.2026 items)",
+      "url": "https://www.lenouvelliste.com/en/article/274736/the-government-announces-the-continuation-of-operations-in-carrefour",
+      "lang": "en",
+      "desk_hint": [
+        "cadre7",
+        "cadre22"
+      ],
+      "cell_hint": [
+        "endstate",
+        null
+      ],
+      "why_new": "Official confirmation the Carrefour operation continues past its initial phase; bears on operation-duration/end-state tracking. CAVEAT: exact date not shown on site."
+    },
+    {
+      "title": "Tabarre: the Gangs Suppression Force (FRG) conducts a patrol and searches on 15 October Boulevard",
+      "originator": "Le Nouvelliste staff / FRG (reported)",
+      "publisher": "Le Nouvelliste",
+      "date": "undated on site (breaking-news block; appears alongside confirmed 08-09.12.2026 items)",
+      "url": "https://www.lenouvelliste.com/en/article/274731/tabarre-the-gangs-suppression-force-frg-conducts-a-patrol-and-searches-on-15-october-boulevard",
+      "lang": "en",
+      "desk_hint": [
+        "cadre7"
+      ],
+      "cell_hint": [
+        "gsf",
+        "command"
+      ],
+      "why_new": "New named GSF/FRG patrol-and-search operation in Tabarre; direct evidence of where the GSF is actually operating, relevant to command/area-of-operations tracking. CAVEAT: exact date not shown on site."
+    },
+    {
+      "title": "Wharf Jérémie Massacre: Gang Leader Mikanò and His Accomplices Sent to Criminal Court",
+      "originator": "Haitian justice system (reported); Le Nouvelliste staff",
+      "publisher": "Le Nouvelliste",
+      "date": "undated on site (surfaced via most-read module, early December 2026)",
+      "url": "https://www.lenouvelliste.com/en/article/274730/wharf-jeremie-massacre-gang-leader-mikano-and-his-accomplices-sent-to-criminal-court",
+      "lang": "en",
+      "desk_hint": [
+        "cadre509"
+      ],
+      "cell_hint": [
+        "authority"
+      ],
+      "why_new": "A named gang leader facing an actual criminal referral for a documented massacre; direct data point for the quarterly desk's PNH/justice-accountability cell. CAVEAT: exact publication date not shown on site; verify before use."
+    },
+    {
+      "title": "Petite-Rivière de l'Artibonite: reopening of several schools following police operations",
+      "originator": "Le Nouvelliste staff",
+      "publisher": "Le Nouvelliste",
+      "date": "undated on site (surfaced via homepage listing, early December 2026)",
+      "url": "https://www.lenouvelliste.com/en/article/274714/petite-riviere-de-lartibonite-reopening-of-several-schools-following-police-operations",
+      "lang": "en",
+      "desk_hint": [
+        "cadre22"
+      ],
+      "cell_hint": [
+        null
+      ],
+      "why_new": "Reports a concrete outcome (schools reopening) attributed to PNH operations in Artibonite; evidence of operational effect for the security-function-allocation desk. CAVEAT: exact date not shown on site."
+    },
+    {
+      "title": "South-East: two women arrested for their alleged ties to gangs in Port-au-Prince",
+      "originator": "PNH (reported); Le Nouvelliste staff",
+      "publisher": "Le Nouvelliste",
+      "date": "undated on site (surfaced via homepage listing, early December 2026)",
+      "url": "https://www.lenouvelliste.com/en/article/274701/south-east-two-women-arrested-for-their-alleged-ties-to-gangs-in-port-au-prince",
+      "lang": "en",
+      "desk_hint": [
+        "cadre22"
+      ],
+      "cell_hint": [
+        null
+      ],
+      "why_new": "New PNH arrest report tied to gang networks; operational-tempo data point. CAVEAT: exact date not shown on site."
+    },
+    {
+      "title": "PNH and Task Force Conduct Operation Against Gangs in Martissant",
+      "originator": "PNH / Task Force (reported); Le Nouvelliste staff",
+      "publisher": "Le Nouvelliste",
+      "date": "07.12.2026",
+      "url": "https://www.lenouvelliste.com/en/article/274677/pnh-and-task-force-conduct-operation-against-gangs-in-martissant",
+      "lang": "en",
+      "desk_hint": [
+        "cadre22",
+        "cadre7"
+      ],
+      "cell_hint": [
+        null,
+        "gsf"
+      ],
+      "why_new": "New joint PNH/Task Force operation in Martissant dated Dec 7; relevant to the monthly security-function-allocation desk and to parallel-force command-relationship tracking (the government's own Task Force coordinating alongside the GSF)."
+    },
+    {
+      "title": "Jacky Lumarque officially submits his candidacy for the presidency",
+      "originator": "Le Nouvelliste staff",
+      "publisher": "Le Nouvelliste",
+      "date": "07.12.2026",
+      "url": "https://www.lenouvelliste.com/en/article/274673/jacky-lumarque-officially-submits-his-candidacy-for-the-presidency",
+      "lang": "en",
+      "desk_hint": [
+        "cadre509",
+        "cadre7"
+      ],
+      "cell_hint": [
+        "election"
+      ],
+      "why_new": "New named presidential candidate filing dated Dec 7, additional to already-known filings (Martine Moïse, Claude Joseph, etc.); relevant to the election-condition-movement cell."
+    },
+    {
+      "title": "What Alix Didier Fils-Aimé and his allies want to change in the Constitution",
+      "originator": "Le Nouvelliste staff",
+      "publisher": "Le Nouvelliste",
+      "date": "07.12.2026",
+      "url": "https://www.lenouvelliste.com/en/article/274656/what-alix-didier-fils-aime-and-his-allies-want-to-change-in-the-constitution",
+      "lang": "en",
+      "desk_hint": [
+        "cadre509"
+      ],
+      "cell_hint": [
+        "authority"
+      ],
+      "why_new": "New Dec 7 reporting on the Prime Minister's constitutional-reform agenda; bears on the political-authority-instruments cell (how political power is being reshaped alongside the security track)."
+    },
+    {
+      "title": "Security: the FRG assesses the progress of two new operational bases",
+      "originator": "GSF/FRG spokesperson (reported); Le Nouvelliste staff",
+      "publisher": "Le Nouvelliste",
+      "date": "undated on site (surfaced via most-read module; article-number position suggests it may predate the 36-48h window)",
+      "url": "https://www.lenouvelliste.com/en/article/274484/security-the-frg-assesses-the-progress-of-two-new-operational-bases",
+      "lang": "en",
+      "desk_hint": [
+        "cadre7"
+      ],
+      "cell_hint": [
+        "gsf"
+      ],
+      "why_new": "Reports FRG/GSF progress on two new operational bases — a GSF-strength/infrastructure data point not in the known-URL set, so it appears to have fallen through a prior run's gap. CAVEAT: exact publication date not shown on site; verify before use, may be older than the 36-48h window."
+    },
+    {
+      "title": "The PNH Goes All Out to Open the Southern Exit of Port-au-Prince",
+      "originator": "PNH (reported); Le Nouvelliste staff",
+      "publisher": "Le Nouvelliste",
+      "date": "04.12.2026",
+      "url": "https://www.lenouvelliste.com/en/article/274616/the-pnh-goes-all-out-to-open-the-southern-exit-of-port-au-prince",
+      "lang": "en",
+      "desk_hint": [
+        "cadre22",
+        "cadre7"
+      ],
+      "cell_hint": [
+        null,
+        "endstate"
+      ],
+      "why_new": "Dated Dec 4 PNH operation to reopen a major access corridor out of the capital; URL not in the known-URL set, so it fell through a prior run's gap. Relevant to territorial-control tracking at both desks."
+    },
+    {
+      "title": "Border surveillance is being established, the Haitian government is monitoring and supervising",
+      "originator": "Haitian government (reported); Le Nouvelliste staff",
+      "publisher": "Le Nouvelliste",
+      "date": "04.12.2026",
+      "url": "https://www.lenouvelliste.com/en/article/274596/border-surveillance-is-being-established-the-haitian-government-is-monitoring-and-supervising",
+      "lang": "en",
+      "desk_hint": [
+        "cadre22"
+      ],
+      "cell_hint": [
+        null
+      ],
+      "why_new": "Dated Dec 4 report on new border-surveillance measures; URL not in the known-URL set. Relevant to the security-function-allocation desk's foreign-force/border-control role mapping."
+    },
+    {
+      "title": "France trains about thirty Haitian police officers from specialized units of the PNH",
+      "originator": "Le Nouvelliste staff",
+      "publisher": "Le Nouvelliste",
+      "date": "undated on site (surfaced via homepage listing, early December 2026)",
+      "url": "https://www.lenouvelliste.com/en/article/274551/france-trains-about-thirty-haitian-police-officers-from-specialized-units-of-the-pnh",
+      "lang": "en",
+      "desk_hint": [
+        "cadre22"
+      ],
+      "cell_hint": [
+        null
+      ],
+      "why_new": "Reports a foreign-partner (France) training program for specialized PNH units; URL not in the known-URL set. Relevant to the security-function-allocation desk's foreign-force-role mapping. CAVEAT: exact date not shown on site."
+    }
+  ]
+}
