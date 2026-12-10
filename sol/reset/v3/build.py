@@ -57,7 +57,7 @@ def kpi(i, cat):
     return (f'<li class="kpi"><p class="kcat">{E(cat)}</p>{val}{viz(i)}'
             f'<p class="kl2">{E(i["label"])}</p><p class="kc">{E(i["note"])}</p>'
             f'<p class="src"><span>{E(SRC[i["source"]]["short"])}, {E(i["source_section"])}</span>'
-            f'<span class="tag">{E(i["status"]).upper()}</span><a href="#reg-{i["id"]}">Definition and base</a></p></li>')
+            + (f'<span class="tag">{E(i["status"]).upper()}</span>' if i["status"] else '') + f'<a href="#reg-{i["id"]}">Definition and base</a></p></li>')
 
 
 def gen_kpis():
