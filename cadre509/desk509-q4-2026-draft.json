@@ -1,0 +1,400 @@
+{
+  "meta": {
+    "id": "CADRE 509",
+    "title": "Quarterly Record — Q4 Draft",
+    "place": "Haiti",
+    "quarter": "Q4 2026",
+    "scope": "Security allocation and parallel force",
+    "period": "1 October–31 December 2026",
+    "period_short": "01.10–31.12.2026",
+    "desk": "Independent desk",
+    "sealed": null,
+    "principle": "The record speaks. The desk does not fill its silences.",
+    "basis": "Seeded only from items staged by the 2026-11-30 daily-delta sweep (see ../daily-delta/2026-11-30.json) that fell outside the sealed Q3 2026 record's period and were promoted into this file in a live, human-directed editorial pass on 30.11.2026 — not by the automated sweep itself, which never writes to a desk file. No BINUH quarterly human-rights report for Q4 exists yet (the quarter has not closed), so this draft has none of the quarter-wide BINUH-sourced figures that anchor the sealed v1.5 Q3 record. Treat every cell below as provisional until the desk builds the full Q4 record on the Q3 model.",
+    "kicker": "Quarterly evidentiary record — draft, unsealed",
+    "version": "v0.1 draft · 30.11.2026",
+    "previous": null
+  },
+  "scope_note": "This draft deliberately omits the 'plates' (data-visualization tables keyed to a BINUH quarterly report that does not exist yet for Q4), 'registerB' definitions, and 'movement_rule' sections carried in the sealed Q3 record (v1.5) — they depend on quarter-end reporting this draft does not yet have. 'holders' is carried over unchanged from Q3 because it defines roles and tests, not period data; it still needs the desk's confirmation exactly as marked in Q3.",
+  "originators": {
+    "PNH": "Haitian National Police",
+    "KEN": "Mayor of Kenscoff",
+    "LN": "Le Nouvelliste",
+    "SMB": "Sociedade Militar (sociedademilitar.com.br) — Brazilian military-affairs aggregator",
+    "USCONG": "Members of the U.S. Congress (Democrats)",
+    "GOH-PM": "Government of Haiti — Office of the Prime Minister",
+    "BIZ": "Haitian business associations (unnamed in headline)"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "t": "10 dead and 7 injured in Kenscoff, police announce the hunt for the 'terrorists' behind this attack",
+      "pub": "Le Nouvelliste",
+      "o": "Haitian National Police (PNH)",
+      "ty": "press",
+      "d": "25.11.2026",
+      "r": "B",
+      "url": "https://www.lenouvelliste.com/en/article/274288/10-dead-and-7-injured-in-kenscoff-police-announce-the-hunt-for-the-terrorists-behind-this-attack",
+      "c": "30.11.2026",
+      "lang": "en",
+      "n": "PNH statement relays information from Casec (local communal-section official) Renold Vertus — the PNH's cited informant, not a named suspect. Same source as Cadre 22 S66."
+    },
+    {
+      "id": "S2",
+      "t": "11 dead and several injured in Kenscoff, Jean Max Duvivier calls for vigilance among the population",
+      "pub": "Le Nouvelliste",
+      "o": "Jean Max Duvivier (Mayor, Kenscoff)",
+      "ty": "press",
+      "d": "26.11.2026",
+      "r": "B",
+      "url": "https://www.lenouvelliste.com/en/article/274301/11-dead-and-several-injured-in-kenscoff-jean-max-duvivier-calls-for-vigilance-among-the-population",
+      "c": "30.11.2026",
+      "lang": "en",
+      "n": "Mayor, on Magik9 radio, 26.11: 11 dead, several injured, described as a partial toll that could rise; search for missing persons ongoing. Same source as Cadre 22 S67."
+    },
+    {
+      "id": "S3",
+      "t": "Sanction: Michel Martelly asks Secretary of State Marco Rubio for a 'direct exchange' to present his version",
+      "pub": "Le Nouvelliste",
+      "o": "Michel Martelly (former President)",
+      "ty": "press",
+      "d": "11.2026",
+      "r": "C",
+      "url": "https://www.lenouvelliste.com/en/article/274276/sanction-michel-martelly-asks-secretary-of-state-marco-rubio-for-a-direct-exchange-to-present-his-version",
+      "c": "30.11.2026",
+      "lang": "en",
+      "n": "Headline-level only; article body not independently fetched this pass (fetch-access limit). Exact day within November not confirmed. Listed, not counted."
+    },
+    {
+      "id": "S4",
+      "t": "Criminal Collusion in Haiti: Democrats Urge Trump Administration, Martelly Mentioned",
+      "pub": "Le Nouvelliste",
+      "o": "Members of the U.S. Congress (Democrats)",
+      "ty": "press",
+      "d": "11.2026",
+      "r": "C",
+      "url": "https://www.lenouvelliste.com/en/article/274223/criminal-collusion-in-haiti-democrats-urge-trump-administration-martelly-mentioned",
+      "c": "30.11.2026",
+      "lang": "en",
+      "n": "Headline-level only; article body not independently fetched this pass (fetch-access limit). Exact day within November not confirmed. Listed, not counted."
+    },
+    {
+      "id": "S5",
+      "t": "Prime Minister Alix Didier Fils-Aimé responds to Amnesty International",
+      "pub": "Le Nouvelliste",
+      "o": "Government of Haiti — Office of the Prime Minister",
+      "ty": "press",
+      "d": "11.2026",
+      "r": "C",
+      "url": "https://www.lenouvelliste.com/en/article/274225/prime-minister-alix-didier-fils-aime-responds-to-amnesty-international",
+      "c": "30.11.2026",
+      "lang": "en",
+      "n": "Headline-level only; article body not independently fetched this pass (fetch-access limit), so the substance of the PM's response to Amnesty's Kenscoff report is not confirmed beyond the headline. Exact day within November not confirmed. Listed, not counted."
+    },
+    {
+      "id": "S6",
+      "t": "Business associations call on sanctioned candidates to withdraw from the electoral race",
+      "pub": "Le Nouvelliste",
+      "o": "Haitian business associations (unnamed in headline)",
+      "ty": "press",
+      "d": "11.2026",
+      "r": "C",
+      "url": "https://www.lenouvelliste.com/en/article/274291/business-associations-call-on-sanctioned-candidates-to-withdraw-from-the-electoral-race",
+      "c": "30.11.2026",
+      "lang": "en",
+      "n": "Headline-level only; article body not independently fetched this pass (fetch-access limit); which associations and which candidates are named is not confirmed. Listed, not counted."
+    },
+    {
+      "id": "S7",
+      "t": "Dominican Republic sends more than 650 troops to the Haiti border, doubles armored-vehicle patrols, and prepares 38km of wall while keeping 11,000 soldiers mobilized",
+      "pub": "Sociedade Militar (sociedademilitar.com.br)",
+      "o": "Dominican Armed Forces/MIDE statement (as relayed by a secondary aggregator)",
+      "ty": "press",
+      "d": "11.2026",
+      "r": "C",
+      "url": "https://www.sociedademilitar.com.br/2026/11/republica-dominicana-envia-mais-de-650-militares-a-fronteira-com-o-haiti-duplica-blindados-nas-patrulhas-e-prepara-38-km-de-muro-enquanto-mantem-11-mil-soldados-mobilizados-nbd.html",
+      "c": "30.11.2026",
+      "lang": "pt",
+      "n": "Secondary Brazilian military-affairs aggregator reposting a Dominican original; not independently verified against a Dominican or wire primary this pass. Figures (650 additional troops, doubled armored patrols, 38km planned wall, 11,000 total mobilized) should be checked before use."
+    }
+  ],
+  "cells": [
+    {
+      "n": 1,
+      "id": "casualty",
+      "note": "N-509Q4-001",
+      "label": "Casualty distribution",
+      "state": "Insufficient sourcing",
+      "tone": "gray",
+      "conf": "Not declared",
+      "orig": 2,
+      "orig_names": ["PNH", "KEN"],
+      "scale": ["Dual-sourced", "Insufficient sourcing"],
+      "cur": 1,
+      "fill": "A second originator, independent of the above, publishing a count of people killed and injured between 1 October and 31 December 2026, by actor or context. As in Q3, independent counts exist for single events (Kenscoff, 25–26.11), not for the quarter — and here the two originators (PNH and the Kenscoff mayor) do not even agree with each other on the single-event count (10 vs. 11 dead), so this is not treated as corroboration.",
+      "src": [
+        ["S1", "one event, 25.11"],
+        ["S2", "same event, 26.11, different count"]
+      ],
+      "status": "held"
+    },
+    {
+      "n": 2,
+      "id": "gsf",
+      "note": "N-509Q4-002",
+      "label": "GSF strength",
+      "state": "Insufficient sourcing",
+      "tone": "gray",
+      "conf": "Not declared",
+      "orig": 0,
+      "orig_names": [],
+      "scale": ["Dual-sourced", "Insufficient sourcing"],
+      "cur": 1,
+      "fill": "A published GSF strength figure dated within Q4 (1 October–31 December 2026). Nothing of that kind was surfaced by this pass; see Cadre 7 for ongoing GSF/command tracking.",
+      "src": [],
+      "status": "held"
+    },
+    {
+      "n": 3,
+      "id": "command",
+      "note": "N-509Q4-003",
+      "label": "Written command clarity",
+      "state": "Insufficient sourcing",
+      "tone": "gray",
+      "conf": "Not declared",
+      "orig": 1,
+      "orig_names": ["SMB"],
+      "scale": ["Clear under GSF", "Parallel", "Insufficient sourcing"],
+      "cur": 2,
+      "fill": "A published command arrangement placing the Salvadoran contingent, or Dominican border forces, under a stated chain of command — or a dual-sourced statement of their absence. One single, secondary-sourced item this pass (Dominican border reinforcement figures); not independently verified, not about GSF command specifically. See Cadre 7 for the GSF/Salvadoran command cell, which carries fuller Q4 sourcing.",
+      "src": [
+        ["S7", "single, secondary source; border posture, not GSF command"]
+      ],
+      "status": "held"
+    },
+    {
+      "n": 4,
+      "id": "endstate",
+      "note": "N-509Q4-004",
+      "label": "Parallel-force end-state",
+      "state": "Insufficient sourcing",
+      "tone": "gray",
+      "conf": "Not declared",
+      "orig": 0,
+      "orig_names": [],
+      "scale": ["Published and met", "Published, not met", "Unpublished"],
+      "cur": 2,
+      "fill": "A published end-state for any parallel force operating in Haiti, dated within Q4. Nothing of that kind was surfaced by this pass; see Cadre 7.",
+      "src": [],
+      "status": "held"
+    },
+    {
+      "n": 5,
+      "id": "election",
+      "note": "N-509Q4-005",
+      "label": "Election-condition movement",
+      "state": "Insufficient sourcing",
+      "tone": "gray",
+      "conf": "Not declared",
+      "orig": 0,
+      "orig_names": [],
+      "scale": ["Improved", "Deteriorated", "Unchanged", "Insufficient sourcing"],
+      "cur": 3,
+      "fill": "Movement in the three Cadre 7 election indicators, dated within Q4. This pass surfaced candidate-registration items (Martine Moïse, Claude Joseph, registration close) but those are logged in Cadre 7, not duplicated here, to avoid double-counting single-sourced, unverified headline claims across two desks.",
+      "src": [],
+      "status": "held"
+    },
+    {
+      "n": 6,
+      "id": "pnh",
+      "note": "N-509Q4-006",
+      "label": "PNH accountability",
+      "state": "No record",
+      "tone": "gray",
+      "conf": "Not declared",
+      "orig": 1,
+      "orig_names": ["GOH-PM"],
+      "scale": ["Dual-sourced", "Insufficient sourcing", "No record"],
+      "cur": 1,
+      "fill": "A dual-sourced account of the number of PNH-related files reaching a judge or custody record in Q4, or of the government's response to third-party human-rights reporting on the PNH. One single-sourced, headline-only item this pass: the PM's reported response to Amnesty International's already-known Kenscoff report. Content of the response is not confirmed beyond the headline.",
+      "src": [
+        ["S5", "headline only; response's content unconfirmed"]
+      ],
+      "status": "held"
+    },
+    {
+      "n": 7,
+      "id": "authority",
+      "note": "N-509Q4-007",
+      "label": "Political-authority instruments",
+      "state": "Insufficient sourcing",
+      "tone": "gray",
+      "conf": "Not declared",
+      "orig": 2,
+      "orig_names": ["USCONG", "BIZ"],
+      "scale": ["Instrument in force, dual-sourced", "Partly listed", "Insufficient sourcing"],
+      "cur": 2,
+      "fill": "A dual-sourced account of which instruments of political authority (sanctions, Congressional findings, electoral exclusions) are in force within Q4. Three single-sourced, headline-only items this pass, touching the same general Martelly-sanctions thread from three directions (Martelly's own response, a Congressional letter naming him, and a business-association call for sanctioned candidates generally to withdraw) without independently corroborating one another on any single fact.",
+      "src": [
+        ["S3", "Martelly's own statement"],
+        ["S4", "Congressional letter, headline only"],
+        ["S6", "business-association statement, headline only"]
+      ],
+      "status": "held"
+    }
+  ],
+  "notes": [
+    {
+      "id": "N-509Q4-001",
+      "cell": "casualty",
+      "q": "Is there an independently verified Q4 casualty count, or even a reconciled single-event count for the Kenscoff/Bonga attack of 25–26.11?",
+      "ans": "No. Two originators, two different counts, neither independently corroborated.",
+      "body": [
+        [
+          "The PNH, relaying local Casec Renold Vertus, reported 10 killed and 7 injured in an attack on the Bonga market in Kenscoff early on 25 November 2026, describing the attackers as a 'group of terrorists' and announcing mobilisation of forces and a helicopter to pursue them.",
+          ["S1"]
+        ],
+        [
+          "The Mayor of Kenscoff, speaking on Magik9 radio on 26 November, gave 11 dead and 'several' injured for what appears to be the same attack, explicitly describing it as a partial toll with search for other missing persons still under way.",
+          ["S2"]
+        ],
+        [
+          "These are not treated as corroborating: the figures differ, the originators are different (police vs. elected local official), and the second statement itself says the count may still rise. This note exists so the desk reconciles the two before using either number; a daily-delta candidate staged 2026-11-29 (Acento synthesis) had already repeated the PNH figure without surfacing the Mayor's higher one.",
+          ["S1", "S2"]
+        ]
+      ]
+    },
+    {
+      "id": "N-509Q4-006",
+      "cell": "pnh",
+      "q": "Has the government responded to outside human-rights reporting on the PNH during Q4?",
+      "ans": "Reportedly yes, but content not confirmed this pass.",
+      "body": [
+        [
+          "Le Nouvelliste's homepage (fetched 30.11.2026) carries a headline that the Prime Minister 'responds to Amnesty International' — presumably to Amnesty's already-known Kenscoff report. The article body could not be independently fetched this pass (a fetch-access limit affected most of this batch of articles), so what the PM actually said, and whether it bears on PNH accountability specifically, is not confirmed.",
+          ["S5"]
+        ]
+      ]
+    },
+    {
+      "id": "N-509Q4-007",
+      "cell": "authority",
+      "q": "What political-authority-instrument developments touch Q4?",
+      "ans": "Three single-sourced, headline-only items on the same general Martelly-sanctions thread; none independently verified beyond the headline.",
+      "body": [
+        [
+          "Michel Martelly is reported asking Secretary of State Marco Rubio for a 'direct exchange' to present his version, following his earlier US sanctions designation (sanctions themselves already known to this desk from Q3).",
+          ["S3"]
+        ],
+        [
+          "Congressional Democrats are reported urging the Trump administration on 'criminal collusion' in Haiti, naming Martelly.",
+          ["S4"]
+        ],
+        [
+          "Unnamed Haitian business associations are reported calling on sanctioned candidates generally to withdraw from the electoral race.",
+          ["S6"]
+        ]
+      ]
+    }
+  ],
+  "chronology": [
+    {
+      "d": "25.11.2026",
+      "e": "PNH statement, relaying Casec Renold Vertus: gang attack on the Bonga market, Kenscoff — 10 killed, 7 injured; forces and a helicopter mobilised to pursue the attackers.",
+      "src": ["S1"],
+      "orig": ["PNH"]
+    },
+    {
+      "d": "26.11.2026",
+      "e": "Mayor of Kenscoff, on Magik9 radio: same general attack put at 11 dead, several injured, described as a partial and possibly rising toll.",
+      "src": ["S2"],
+      "orig": ["KEN"]
+    },
+    {
+      "d": "11.2026",
+      "e": "Reported (exact day not confirmed, headline-level only): Michel Martelly asks Secretary of State Rubio for a direct exchange over his sanctions designation; Congressional Democrats separately urge the Trump administration on Haiti gang-collusion accountability, naming Martelly; Haitian business associations call on sanctioned candidates generally to withdraw from the electoral race; the Prime Minister responds to Amnesty International's Kenscoff report.",
+      "src": ["S3", "S4", "S5", "S6"],
+      "orig": ["USCONG", "GOH-PM", "BIZ"]
+    },
+    {
+      "d": "11.2026",
+      "e": "Reported via a secondary Brazilian military-affairs aggregator (exact day not confirmed, not independently verified): the Dominican Republic sends more than 650 additional troops to the Haiti border, doubles armored-vehicle patrols, and continues work on 38km of planned border wall, while keeping about 11,000 soldiers mobilized overall.",
+      "src": ["S7"],
+      "orig": ["SMB"]
+    }
+  ],
+  "discrepancies": [
+    {
+      "id": "D-509Q4-01",
+      "k": "Kenscoff/Bonga attack, 25–26.11, killed",
+      "a": "10 killed, 7 injured — S1 (PNH, relaying Casec Renold Vertus), 25.11",
+      "b": "11 killed, several injured — S2 (Mayor of Kenscoff), 26.11, explicitly described as partial/rising",
+      "st": "Not reconciled. Different originators, one day apart, describing what appears to be the same attack; the second count is stated by its own source to be incomplete."
+    }
+  ],
+  "held_single": [],
+  "errors": [],
+  "holders": [
+    {
+      "h": "PNH",
+      "who": "Haitian National Police",
+      "job": "Public order under Haitian law, with arrests that reach a judge.",
+      "not": "Hold people or files outside a judicial or custody record.",
+      "test": "Number of PNH-related files that reached a judge or a custody record in the quarter.",
+      "prov": "Carried over unchanged from the sealed Q3 record (v1.5), where it was drafted for 509 from Cadre 22 lane \"order\" and indicator I-1. Desk to confirm, as in Q3."
+    },
+    {
+      "h": "GSF",
+      "who": "UN-authorised",
+      "job": "Temporary gang suppression under stated mandate (current end 31 March 2027 unless renewed).",
+      "not": "Absorbing or being absorbed by a parallel force without a published command arrangement.",
+      "test": "Dual-sourced statement (or documented absence) of whether any parallel contingent is under GSF command.",
+      "prov": "Carried over unchanged from the sealed Q3 record (v1.5); Cadre 7, verbatim."
+    },
+    {
+      "h": "Parallel force",
+      "who": "Salvadoran or other",
+      "job": "Only the tasks set out in a published instrument.",
+      "not": "Open-ended presence or independent operations whose end-state is not written.",
+      "test": "Published end-state and command line, and whether the end-state was met.",
+      "prov": "Carried over unchanged from the sealed Q3 record (v1.5). Desk to confirm."
+    },
+    {
+      "h": "Election condition",
+      "who": "July 2027 vote",
+      "job": "Countable measure of usable space for a July 2027 vote.",
+      "not": "Treating troop numbers as a substitute for voter access.",
+      "test": "Movement in three indicators — main roads under sustained observation, % of electorate outside gang-controlled territory, number of polling stations supplyable without airlift.",
+      "prov": "Carried over unchanged from the sealed Q3 record (v1.5); Cadre 7, verbatim."
+    },
+    {
+      "h": "Political authority",
+      "who": "Haitian executive and legislature",
+      "job": "Exercise authority under an instrument legally in force.",
+      "not": "Exercise authority whose legal basis is unwritten or expired.",
+      "test": "Instruments legally in force during the quarter, each dual-sourced.",
+      "prov": "Carried over unchanged from the sealed Q3 record (v1.5). Desk to confirm."
+    }
+  ],
+  "method": [
+    "Two independent originators or empty.",
+    "A republication of the same report is not corroboration; one originator through two channels counts once.",
+    "Candidate: a cell that meets the originator test but has no declared confidence. It is shown, unsigned, until the desk signs or strikes it.",
+    "Confidence declared before claim; never raised after.",
+    "Sources graded A (official or primary), B (established press or monitor), C (not yet graded: listed, never counted).",
+    "Every judgment marked signed or unsigned.",
+    "Empty is a result. An empty cell is never filled by inference.",
+    "Errors struck through, never deleted.",
+    "Quarterly unit: 1 October–31 December 2026.",
+    "No policy recommendations. No targeting lists. No operational advice.",
+    "One question per note. Objects over narrative."
+  ],
+  "cell_order_note": "Candidate: two independent originators, one dated in the quarter; awaiting the desk's confidence and signature.",
+  "revisions": [
+    {
+      "v": "v0.1 draft",
+      "d": "30.11.2026",
+      "note": "Initial draft. Created in a live, human-directed editorial pass promoting out-of-period items from the 2026-11-30 daily-delta sweep (daily-delta/2026-11-30.json), which could not go into the sealed Q3 2026 record (v1.5). Quarter not yet closed; no BINUH Q4 report exists yet; most sources here are single-sourced, headline-level, and graded C pending fuller verification. Sources S1/S2 (Kenscoff) also logged independently in Cadre 22 (cadre/index.html, S66/S67/C72) since that desk's claims ledger tracks the same attack at commune level."
+    }
+  ]
+}
