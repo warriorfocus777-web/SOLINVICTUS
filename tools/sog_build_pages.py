@@ -17,7 +17,7 @@ Edit only sog/index.html; the copies are overwritten.
 import json, os, re, html
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'sog')
 BASE = 'https://solinvictus.app/sog/'
-UPDATED = '2026-12-08'
+UPDATED = '2026-12-10'
 PUBLISHED = '2026-12-04'
 SERIES = 'S.O.G · Shadows of Governance'
 PUBLISHER = {"@type": "Organization", "name": "Sol Invictus", "url": "https://solinvictus.app/"}
