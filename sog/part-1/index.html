@@ -542,7 +542,7 @@ footer p{font-size:13.5px;color:var(--mid);margin:0 0 10px}
   <p><span class="tag o">Open question</span>No published instrument says under what rules a foreign force outside the GSF would help secure Haiti’s polls, or who would answer for its conduct on election day.</p>
   <div class="mod"><h3>The mandate ends 109 days before the vote</h3><p class="sub">From today to the second round, at true time scale. No outcome is implied.</p>
    <div style="overflow-x:auto"><div class="cal" id="cal" style="min-width:560px"></div></div>
-   <p class="cap">Dates: CEP calendar of 28 October 2026 (final candidate list expected in January, per AP via WLRN); Resolution 2829. Gold: no authorised GSF mandate, unless renewed.</p></div>
+   <p class="cap"><span class="swipe-hint">Swipe sideways for both rounds. </span>Dates: CEP calendar of 28 October 2026 (final candidate list expected in January, per AP via WLRN); Resolution 2829. Gold: no authorised GSF mandate, unless renewed.</p></div>
   <h2 id="p3-c">The access <em>question</em></h2>
   <p><span class="tag">Interpretation</span>An election is itself an access operation. Registration kits, ballots and polling staff must reach the same communes that aid convoys struggle to reach. A state that cannot guarantee a ballot box in a gang-held commune cannot guarantee a food distribution there either.</p>
   <div class="mod ledger" id="p3-l"><h3>Fact ledger</h3><p class="sub">The claims this part rests on, each with its evidence class. Corroborated means two or more independent sources agree.</p><ol class="lgr"><li><span class="lg-c">The 1987 constitution was approved by referendum on 29 March 1987 by more than 90 per cent of voters.</span><span class="as s-d">Documented</span><span class="lg-s"><a href="https://www.usip.org/sites/default/files/1.pdf">USIP</a></span></li><li><span class="lg-c">No national election has been held since November 2016.</span><span class="as s-c">Corroborated</span><span class="lg-s"><a href="https://www.csis.org/analysis/cycle-instability-haitis-constitutional-crisis">CSIS</a> · <a href="https://www.wlrn.org/americas/2026-11-17/haiti-revs-up-for-elections-as-enrollment-closes-for-presidential-and-parliamentary-candidates">AP</a></span></li><li><span class="lg-c">The Prime Minister has held sole executive authority since 7 February 2026.</span><span class="as s-c">Corroborated</span><span class="lg-s"><a href="https://lenouvelliste.com/en/article/264119/alix-didier-fils-aime-assumes-sole-executive-authority">Le Nouvelliste</a> · <a href="https://diplomatie.gouv.fr/en/presse-et-ressources/decouvrir-et-informer/actualites/haiti-fin-du-mandat-du-conseil-presidentiel-de-transition">French MFA</a> · <a href="https://www.csis.org/analysis/haiti-embarks-another-rocky-political-transition">CSIS</a></span></li><li><span class="lg-c">First round set for 18 July 2027, after an earlier proposal of 13 December 2026.</span><span class="as s-c">Corroborated</span><span class="lg-s"><a href="https://lenouvelliste.com/en/article/273410/the-first-round-of-elections-set-for-july-18-2027">Le Nouvelliste, Oct.</a> · <a href="https://lenouvelliste.com/en/article/270258/cep-proposes-december-13-2026-for-the-first-round-and-february-21-2027-for-the-runoff">Le Nouvelliste, Jul.</a> · <a href="https://www.wlrn.org/americas/2026-11-17/haiti-revs-up-for-elections-as-enrollment-closes-for-presidential-and-parliamentary-candidates">AP</a></span></li><li><span class="lg-c">The GSF mandate expires on 31 March 2027, 109 days before the first round.</span><span class="as s-d">Documented</span><span class="lg-s"><a href="https://www.un.org/german/sites/default/files/2026-10/sr2829.pdf">S/RES/2829</a></span></li></ol></div>
@@ -2546,6 +2546,53 @@ footer a{display:inline-block;padding:12px 0;margin:-12px 0}
 </style>
 <script>
 {const gl=document.querySelector('.gl');if(gl){const f=()=>gl.classList.toggle('off',scrollY>innerHeight*.75&&!document.querySelector('#glc')?.dataset.busy);addEventListener('scroll',f,{passive:true});f()}}
+</script>
+
+<style id="mobile">
+/* ——— mobile fit, 11 Dec 2026 ——— */
+/* stat sources: nested spans stay inline (they had inherited the block rule) */
+.stats span span{display:inline;margin:0;padding:0;border:0;font-size:inherit;line-height:inherit}
+/* labels: the gold marker never shrinks under its text */
+.lbl i{flex:none}
+/* grade chips in the surge map sit on their own line, centred */
+.sm ul .as{display:flex;align-items:center;width:max-content;margin-top:6px;line-height:1}
+/* swipe hint only where the figure scrolls */
+.swipe-hint{display:none;color:var(--gold)}
+/* horizontal scrollers fade at the edge that has more */
+.hsc{--fl:0px;--fr:0px;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 var(--fl),#000 calc(100% - var(--fr)),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 var(--fl),#000 calc(100% - var(--fr)),transparent 100%)}
+.hsc.hs-l{--fl:28px}.hsc.hs-r{--fr:28px}
+@media(hover:none){.calrow img{filter:none}}
+@media(max-width:1100px){.pat svg{min-width:1000px}}
+@media(max-width:720px){
+ .swipe-hint{display:inline}
+ .notes .ng{white-space:normal;max-width:100%;height:auto;line-height:1.3}
+ .pat svg{min-width:1100px}
+ .p.fill{grid-column:1/-1;aspect-ratio:2/1}
+ .chips,.adims{flex-wrap:wrap!important;overflow:visible!important;margin-left:0!important;margin-right:0!important;padding-left:0!important;padding-right:0!important;width:auto!important}
+ .cfigs span{letter-spacing:.08em}
+ .chips button{letter-spacing:.08em;padding-left:12px;padding-right:12px;max-width:100%;white-space:normal;line-height:1.3;padding-top:8px;padding-bottom:8px;text-align:left}
+ .cfigs b{font-size:46px}
+}
+@media(max-width:600px){
+ .gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 10px;margin-top:32px}
+ .calrow{display:flex;flex-wrap:wrap;justify-content:center;gap:22px 12px}
+ .calrow a{flex:0 0 calc((100% - 24px)/3);max-width:none}
+}
+@media(orientation:landscape) and (max-height:500px){
+ .mont,.mont.st{aspect-ratio:auto!important;height:88vh}
+ .gal{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+ .plate .zw>img{max-height:86vh;object-fit:contain}
+}
+</style>
+<script>
+{
+/* montages on phones: an odd square panel spans the row instead of leaving a hole */
+const fill=()=>document.querySelectorAll('.mont').forEach(m=>{const sq=[...m.querySelectorAll(':scope > .p')].filter(p=>!p.classList.contains('h')&&!p.classList.contains('wd'));sq.forEach(p=>p.classList.remove('fill'));if(sq.length%2)sq[sq.length-1].classList.add('fill')});
+/* horizontal scrollers: mark which edge has more to see */
+const hs=()=>document.querySelectorAll('.pat-sc,#cal,.cnav .in,[data-v="canon"] nav .in').forEach(el=>{const sc=el.id==='cal'?el.parentElement:el;if(!sc)return;sc.classList.add('hsc');const f=()=>{sc.classList.toggle('hs-l',sc.scrollLeft>4);sc.classList.toggle('hs-r',sc.scrollLeft+sc.clientWidth<sc.scrollWidth-4)};if(!sc.dataset.hs){sc.dataset.hs=1;sc.addEventListener('scroll',f,{passive:true})}f()});
+const endPat=()=>document.querySelectorAll('.pat-sc').forEach(sc=>{if(!sc.dataset.moved){sc.scrollLeft=sc.scrollWidth;}});document.querySelectorAll('.pat-sc').forEach(sc=>['pointerdown','touchstart','wheel','keydown'].forEach(t=>sc.addEventListener(t,()=>sc.dataset.moved=1,{passive:true,once:true})));
+const run=()=>{fill();endPat();hs()};run();addEventListener('resize',run);addEventListener('hashchange',()=>setTimeout(hs,60));addEventListener('popstate',()=>setTimeout(hs,60));setTimeout(hs,600);
+}
 </script>
 </body>
 </html>
