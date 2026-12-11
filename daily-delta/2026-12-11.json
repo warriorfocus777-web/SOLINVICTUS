@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-11",
+  "candidates": [
+    {
+      "title": "Haiti gang suppression mission: Sri Lanka deploys final 244 personnel",
+      "originator": "Sri Lanka Ministry of Defence",
+      "publisher": "Newswire (newswire.lk)",
+      "date": "10.12.2026",
+      "url": "https://www.newswire.lk/2026/12/10/haiti-gang-suppression-mission-sri-lanka-deploys-final-244-personnel/",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["gsf_strength", "foreign_force_role"],
+      "why_new": "Gives a specific, sourced troop-strength breakdown (101 Army, 2 Air Force, 140 STF, 1 Police) for Sri Lanka's now-complete GSF contingent, not previously staged."
+    },
+    {
+      "title": "Rubio Backs UN Gang Suppression Force in Haiti",
+      "originator": "US Secretary of State Marco Rubio (State Dept. press conference, Dec 9)",
+      "publisher": "Wisevoter",
+      "date": "10.12.2026",
+      "url": "https://wisevoter.com/world/2026/12/10/rubio-backs-haiti-gang-suppression-force",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["political-authority", "command", "endstate"],
+      "why_new": "First-hand US statement (quoted) on GSF progress -- retaking a stadium and a key hospital -- plus a reported US push to coordinate the five forces on the ground over friendly-fire concerns; bears on command clarity and political-authority instruments."
+    },
+    {
+      "title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
+      "originator": "Evens Sanon and Danica Coto",
+      "publisher": "Associated Press (via Click2Houston/KPRC)",
+      "date": "09.12.2026",
+      "url": "https://www.click2houston.com/business/2026/12/09/hundreds-flee-critical-crossroads-in-haiti-as-forces-intensify-attack-on-gangs/",
+      "lang": "en",
+      "desk_hint": ["cadre7"],
+      "cell_hint": ["foreign_force_role", "endstate"],
+      "why_new": "AP wire account of the Carrefour exodus naming the gang (Krisla/Ti Bois) and explicitly naming Vectus Global alongside Salvadoran troops and the GSF in the operation -- an English-wire corroboration of the Le Nouvelliste Carrefour coverage already staged, with added detail on the private contractor's role."
+    },
+    {
+      "title": "Haitian and Salvadoran movements sound the alarm as Bukele celebrates troop deployment to Haiti",
+      "originator": "Tet Kole Ti Peyizan Ayisyen (Haiti) / Bloque de Resistencia y Rebeldia Popular (El Salvador)",
+      "publisher": "BreakThrough News",
+      "date": "08.12.2026",
+      "url": "https://breakthroughnews.org/2026/12/08/haitian-and-salvadoran-movements-sound-the-alarm-as-bukele-celebrates-troop-deployment-to-haiti/",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["political-authority", "command"],
+      "why_new": "Civil-society voices (not previously staged) calling the deployment's legal basis opaque, questioning the transitional government's mandate to sign it, and demanding publication of the bilateral agreement, personnel numbers and chain of command -- directly bears on command-clarity and political-authority-instrument tracking from a critical angle the desk otherwise lacks."
+    },
+    {
+      "title": "Bukele Says Haiti Gangs Use Human Shields",
+      "originator": "Nayib Bukele (statement on X)",
+      "publisher": "The Rio Times",
+      "date": "10.12.2026",
+      "url": "https://riotimesonline.com/bukele-says-haiti-gangs-use-human-shields",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["foreign_force_role", "casualty"],
+      "why_new": "New, unverified Bukele claim that Carrefour gangs are deliberately using civilians as shields, plus his statement that forces will \"introduce several new techniques\" -- an unconfirmed allegation relevant to the casualty/civilian-harm picture around the ongoing Carrefour operation."
+    }
+  ]
+}
