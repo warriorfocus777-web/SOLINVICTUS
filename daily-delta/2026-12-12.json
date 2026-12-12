@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-12",
+  "candidates": [
+    {
+      "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+      "originator": "OCHA / IOM (cited in UN News brief)",
+      "publisher": "UN News",
+      "date": "11.12.2026",
+      "url": "https://news.un.org/en/story/2026/12/1168993",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["endstate", null],
+      "why_new": "OCHA/IOM figures not previously staged: ~2,600 displaced in Carrefour since Nov 30, armed groups blocking humanitarian access and recruiting children -- bears on the civilian-impact/endstate picture of the ongoing Carrefour operation."
+    },
+    {
+      "title": "Battle against armed gangs leaves Haitian neighbourhood under siege",
+      "originator": "Al Jazeera staff, with AFP/AP; quotes resident \"Edson\" and HRW's Nathalye Cotrino",
+      "publisher": "Al Jazeera",
+      "date": "11.12.2026",
+      "url": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["foreign_force_role", "endstate"],
+      "why_new": "First staged account with OCHA's own 'largely insufficient' verdict on the Carrefour aid response plus an on-record HRW critique -- an independent-accountability angle on the ongoing offensive not yet in the desk."
+    },
+    {
+      "title": "Sri Lanka sends final group of 244 to Haiti's anti-gang force",
+      "originator": "Sri Lanka Ministry of Defence (reported by Maria Garcia)",
+      "publisher": "Antigua News",
+      "date": "11.12.2026",
+      "url": "https://antigua.news/2026/12/11/sri-lanka-244-haiti-gang-suppression-force-gonaives-artibonite",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["gsf_strength", "foreign_force_role"],
+      "why_new": "Adds a deployment destination (Gonaives/Artibonite) and stated mission role (road and aid-convoy protection) for Sri Lanka's final GSF contingent, beyond the bare troop-count breakdown already staged on 2026-12-10."
+    },
+    {
+      "title": "Rubio Says Real Progress Is Being Made in Haiti as International Force Operates Under UN Mandate",
+      "originator": "US Secretary of State Marco Rubio (State Dept. briefing, Dec 11)",
+      "publisher": "Wisevoter",
+      "date": "11.12.2026",
+      "url": "https://wisevoter.com/world/2026/12/11/rubio-haiti-progress-international-force",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["gsf_strength", "command", "casualty"],
+      "why_new": "First reported GSF active-strength estimate (roughly 1,500-2,000 troops from Chad, El Salvador, Guatemala, Jamaica, Mongolia, Sri Lanka) plus a new Rubio statement that the four Salvadoran technicians missing since Oct 18 'may have been killed' -- a status change on an open casualty question; also notes Resolution 2829 extended the GSF mandate to 31 March 2027."
+    }
+  ]
+}
