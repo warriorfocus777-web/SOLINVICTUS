@@ -33,6 +33,13 @@
   --serif:"Libre Caslon Text",Georgia,serif;
   --ease:cubic-bezier(.2,.7,.2,1);
 }
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:.34s var(--ease) both vt-out}
+::view-transition-new(root){animation:.55s var(--ease) both vt-in}
+@keyframes vt-out{to{opacity:0}}
+@keyframes vt-in{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation-duration:0s}}
+.wordmark img{view-transition-name:sun-mark}
 *{box-sizing:border-box}
 html{background:var(--bg);color:var(--text);font-family:var(--ui);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
 body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
@@ -49,12 +56,12 @@ main .shell{padding:6vh 0 8vh}
 .eyebrow::before{content:"";width:28px;height:1px;background:var(--accent);opacity:.6}
 h1{font-family:var(--display);font-weight:400;font-size:clamp(44px,6vw,72px);line-height:1;letter-spacing:-.02em;margin:0 0 14px}
 .lede{font-family:var(--serif);font-style:italic;font-size:19px;color:var(--muted);margin:0 0 56px;max-width:34em}
-.toc{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.sec{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:30px 0;border-bottom:1px solid var(--line)}
+.toc{list-style:none;margin:0;padding:0;border-top:.5px solid var(--line)}
+.sec{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:30px 0;border-bottom:.5px solid var(--line)}
 .sec>h2{font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin:6px 0 0}
 .sec>h2 span{display:block;margin-top:6px;color:var(--muted);letter-spacing:.14em}
 .rows{list-style:none;margin:0;padding:0}
-.rows li+li{border-top:1px solid var(--line)}
+.rows li+li{border-top:.5px solid var(--line)}
 .row{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:18px;padding:14px 0;transition:color .3s}
 .row b{font-family:var(--display);font-weight:400;font-size:24px;letter-spacing:-.01em;line-height:1.15}
 .row i{display:block;font-style:normal;font-size:14px;color:var(--muted);margin-top:4px;max-width:46em}
