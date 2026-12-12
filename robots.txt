@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /sol/undac/
+Disallow: /sol/reset/
+Disallow: /sol/assistant/
+Disallow: /socosig/
+Disallow: /socosig-clair/
+Disallow: /socosig-reunion/
+Disallow: /gremlin/
+Disallow: /tools/
+
+Sitemap: https://solinvictus.app/sitemap.xml

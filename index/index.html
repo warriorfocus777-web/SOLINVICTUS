@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Index · Sol Invictus</title>
+<meta name="description" content="Every door on solinvictus.app, in one list: Seekers of Light, the three Cadre desks on Haiti, Solar Financial, S.O.G, and the profile.">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://solinvictus.app/index/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sol Invictus">
+<meta property="og:title" content="Index · Sol Invictus">
+<meta property="og:description" content="Every door on solinvictus.app, in one list.">
+<meta property="og:url" content="https://solinvictus.app/index/">
+<meta property="og:image" content="https://solinvictus.app/assets/sun/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/sun/sun-64.png">
+<link rel="apple-touch-icon" href="/assets/sun/sun-180.png">
+<link rel="preload" href="/matthieu/fonts/libre-caslon-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Outfit";font-weight:400;font-display:swap;src:url(/matthieu/fonts/outfit-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Outfit";font-weight:500;font-display:swap;src:url(/matthieu/fonts/outfit-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Libre Caslon Display";font-weight:400;font-display:swap;src:url(/matthieu/fonts/libre-caslon-display-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Libre Caslon Text";font-style:italic;font-weight:400;font-display:swap;src:url(/matthieu/fonts/libre-caslon-text-latin-400-italic.woff2) format("woff2")}
+:root{
+  --bg:#000;--text:#e8e2d4;--muted:#9a958d;--accent:#c9a86c;
+  --line:rgba(232,226,212,.12);--line-strong:rgba(201,168,108,.45);
+  --ui:"Outfit",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --display:"Libre Caslon Display",Georgia,serif;
+  --serif:"Libre Caslon Text",Georgia,serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:.34s var(--ease) both vt-out}
+::view-transition-new(root){animation:.55s var(--ease) both vt-in}
+@keyframes vt-out{to{opacity:0}}
+@keyframes vt-in{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation-duration:0s}}
+.wordmark img{view-transition-name:sun-mark}
+*{box-sizing:border-box}
+html{background:var(--bg);color:var(--text);font-family:var(--ui);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+a{color:inherit;text-decoration:none}
+.shell{width:min(1120px,100% - 48px);margin:0 auto}
+header .shell{display:flex;align-items:center;justify-content:space-between;height:72px}
+.wordmark{display:flex;align-items:center;gap:12px;font-size:14px;letter-spacing:.04em}
+.wordmark:hover{color:var(--accent)}
+.lbl{font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+a.lbl:hover{color:var(--text)}
+main{flex:1}
+main .shell{padding:6vh 0 8vh}
+.eyebrow{display:inline-flex;align-items:center;gap:14px;font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin:0 0 18px}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--accent);opacity:.6}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(44px,6vw,72px);line-height:1;letter-spacing:-.02em;margin:0 0 14px}
+.lede{font-family:var(--serif);font-style:italic;font-size:19px;color:var(--muted);margin:0 0 56px;max-width:34em}
+.toc{list-style:none;margin:0;padding:0;border-top:.5px solid var(--line)}
+.sec{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:30px 0;border-bottom:.5px solid var(--line)}
+.sec>h2{font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin:6px 0 0}
+.sec>h2 span{display:block;margin-top:6px;color:var(--muted);letter-spacing:.14em}
+.rows{list-style:none;margin:0;padding:0}
+.rows li+li{border-top:.5px solid var(--line)}
+.row{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:18px;padding:14px 0;transition:color .3s}
+.row b{font-family:var(--display);font-weight:400;font-size:24px;letter-spacing:-.01em;line-height:1.15}
+.row i{display:block;font-style:normal;font-size:14px;color:var(--muted);margin-top:4px;max-width:46em}
+.row .ar{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);white-space:nowrap;transition:color .3s,transform .5s var(--ease)}
+a.row:hover b{color:var(--accent)}
+a.row:hover .ar{color:var(--accent);transform:translateX(4px)}
+a.row:focus-visible{outline:1px solid var(--accent);outline-offset:6px}
+.sub{list-style:none;margin:6px 0 14px;padding:0 0 0 18px;border-left:1px solid var(--line)}
+.sub li{padding:7px 0}
+.sub a{display:flex;align-items:baseline;gap:12px;font-size:15px}
+.sub a:hover{color:var(--accent)}
+.sub .k{font-size:11px;font-weight:500;letter-spacing:.18em;color:var(--accent);min-width:3ch}
+.sub i{font-style:normal;color:var(--muted);font-size:13px}
+.lk{width:12px;height:12px;vertical-align:-1px;margin-right:6px;opacity:.7}
+.note{font-size:13px;color:var(--muted);margin:18px 0 0;max-width:46em}
+footer .shell{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding:26px 0 max(26px,env(safe-area-inset-bottom));border-top:1px solid var(--line);font-size:11px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+footer .shell>:last-child{text-align:right}
+footer a:hover{color:var(--text)}
+@media (max-width:760px){
+  .sec{grid-template-columns:1fr;gap:12px;padding:24px 0}
+  .row b{font-size:21px}
+  .lede{margin-bottom:40px}
+  footer .shell{grid-template-columns:1fr;text-align:center}
+  footer .shell>:last-child{text-align:center}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="shell">
+    <a class="wordmark" href="/" aria-label="Sol Invictus, home">
+      <img src="/assets/sun/sun-mark.webp" alt="" width="26" height="26">
+      <span>solinvictus.app</span>
+    </a>
+    <a class="lbl" href="/">Hub →</a>
+  </div>
+</header>
+
+<main>
+  <div class="shell">
+    <p class="eyebrow">Every door</p>
+    <h1>Index</h1>
+    <p class="lede">Everything published on this address, in one list. Nothing here is hidden; what is locked says so.</p>
+
+    <ul class="toc">
+      <li class="sec">
+        <h2>I <span>Contemplative</span></h2>
+        <ul class="rows">
+          <li><a class="row" href="/sol/"><span><b>Seekers of Light</b><i>Solar alchemy, in four stages: Nigredo, Albedo, Citrinitas, Rubedo.</i></span><span class="ar">Enter →</span></a></li>
+        </ul>
+      </li>
+
+      <li class="sec">
+        <h2>II <span>Analytical</span></h2>
+        <ul class="rows">
+          <li>
+            <a class="row" href="/cadres/"><span><b>Cadre</b><i>Three desks on Haiti, read at three cadences.</i></span><span class="ar">Enter →</span></a>
+            <ul class="sub">
+              <li><a href="/cadre/"><span class="k">22</span><span>Cadre 22 <i>· signed judgements</i></span></a></li>
+              <li><a href="/cadre7/"><span class="k">7</span><span>Cadre 7 <i>· the monthly board</i></span></a></li>
+              <li><a href="/cadre509/"><span class="k">509</span><span>Cadre 509 <i>· the quarterly record</i></span></a></li>
+            </ul>
+          </li>
+          <li><a class="row" href="/sog/"><span><b>S.O.G — Shadows of Governance</b><i>A crash course on Haiti in three parts: who holds the force, and who answers for it. With a canon and a register of twenty-one actors.</i></span><span class="ar">Read →</span></a></li>
+        </ul>
+      </li>
+
+      <li class="sec">
+        <h2>III <span>Financial</span></h2>
+        <ul class="rows">
+          <li><a class="row" href="/finance/"><span><b>Solar Financial</b><i>How money works, in five desks. A free school. EN · edition 001.</i></span><span class="ar">Enter →</span></a></li>
+        </ul>
+      </li>
+
+      <li class="sec">
+        <h2>M7 <span>Person</span></h2>
+        <ul class="rows">
+          <li><a class="row" href="/matthieu/"><span><b>Profile</b><i>Humanitarian coordination, policy and analysis. Curriculum vitae.</i></span><span class="ar">Open →</span></a></li>
+        </ul>
+      </li>
+
+      <li class="sec">
+        <h2>Coordination <span>Password required</span></h2>
+        <ul class="rows">
+          <li><a class="row" href="/sol/reset/overview/"><span><b><svg class="lk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="1"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>IASC</b><i>Humanitarian coordination.</i></span><span class="ar">Locked</span></a></li>
+          <li>
+            <span class="row"><span><b><svg class="lk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="1"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>UNDAC</b><i>Training and knowledge.</i></span><span class="ar">Locked</span></span>
+            <ul class="sub">
+              <li><a href="/sol/undac/kenya-2026/"><span>Induction Course <i>· Kenya, Nov 2026</i></span></a></li>
+              <li><a href="/sol/undac/gateway/"><span>UNDAC Gateway <i>· UNDAC only</i></span></a></li>
+              <li><a href="/sol/undac/rb-ers/"><span>RB/ERS Gateway <i>· UNDAC and EER</i></span></a></li>
+            </ul>
+          </li>
+          <li><a class="row" href="/socosig/"><span><b>SOCOSIG</b><i>Client work · preview.</i></span><span class="ar">Preview →</span></a></li>
+        </ul>
+      </li>
+    </ul>
+
+    <p class="note">The hub also lets coins fall from the sun. Three of them are keys; the rest only whisper their names.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="shell">
+    <span>Sol Invictus · 2026</span>
+    <span>Port-au-Prince</span>
+    <a href="/">Hub →</a>
+  </div>
+</footer>
+</body>
+</html>
