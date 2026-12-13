@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-13",
+  "candidates": [
+    {
+      "title": "Haiti Plans Food Aid as Families Flee",
+      "originator": "Interior Minister Paul Antoine Bien-Aimé (announcement), casualty figures per EFE and the Haitian League for Human Rights (RNDDH)",
+      "publisher": "The Rio Times",
+      "date": "10.12.2026",
+      "url": "https://riotimesonline.com/haiti-food-aid-plan-carrefour-families-flee",
+      "lang": "en",
+      "desk_hint": ["cadre509", "cadre7"],
+      "cell_hint": ["casualty", "endstate"],
+      "why_new": "Reports Haiti's government relief plan (announced Dec 9) for Carrefour evacuees -- 10,000-15,000 food kits, three community restaurants due within days (two more planned), civil-protection teams for Gressier/Léogâne -- and carries the first staged independent-attribution casualty figures for the current Carrefour operation: at least 100 suspected gang members killed per EFE (not independently verified), versus 8 armed men killed Dec 3-4 per the Haitian League for Human Rights. Neither figure, nor the aid-plan details, appear in any staged file or desk ledger."
+    },
+    {
+      "title": "Prime Minister Vows Safe Vote in Haiti",
+      "originator": "PM Alix Didier Fils-Aimé (Dec 7 remarks, per Le Nouvelliste); registration/voting-center figures per Le National/RHINEWS and Rezo Nòdwès citing the Miami Herald",
+      "publisher": "The Rio Times",
+      "date": "08.12.2026",
+      "url": "https://www.riotimesonline.com/haiti-prime-minister-pledges-secure-elections/",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["election", null],
+      "why_new": "Recap of PM Fils-Aimé's Dec 7 security/election pledge carries two concrete election-condition figures not found in any staged file or desk ledger: only 1,035,639 of an estimated 6.5 million potential voters registered as of Nov 25 (~16%), and 117 voting centers reported unable to be activated because of gang violence (Rezo Nòdwès, 27 Nov, citing Miami Herald). Also situates the already-known first-round date (18 July 2027) and Dec 26 preliminary-candidate-list target in one place."
+    },
+    {
+      "title": "Human rights situation in Haiti (OHCHR press briefing note)",
+      "originator": "Marta Hurtado, Spokesperson for the UN High Commissioner for Human Rights",
+      "publisher": "OHCHR",
+      "date": "17.11.2026",
+      "url": "https://www.ohchr.org/en/press-briefing-notes/2026/11/human-rights-situation-haiti",
+      "lang": "en",
+      "desk_hint": ["cadre509", "cadre7"],
+      "cell_hint": ["election", null],
+      "why_new": "URL not in the known-URL set; surfaced only in this sweep. The briefing's casualty topline (4,595 killed/2,050 injured Jan-Oct; 514 killed/235 injured in security-force operations Jul-Sep; 44 extrajudicial killings by police) matches figures already staged via a different Nov 17 article, but two details are not staged anywhere: (1) an alleged Cité Soleil gang leader compiling his own candidate list for municipal posts, with two residents shot dead after denouncing it -- a direct election-interference data point; (2) Q3-specific sexual-violence figures (340 women/girls Jul-Sep, 1,497 cases Jan-Sep), distinct from the already-published Mar-May 2026 figures (825 incidents/853 victims) on cadre/index.html. Dated outside the usual 36-48h window; flagged because it only surfaced now and bears on cells not yet covered by the already-staged coverage of this same report."
+    }
+  ]
+}
