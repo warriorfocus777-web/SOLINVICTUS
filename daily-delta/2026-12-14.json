@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-14",
+  "candidates": [
+    {
+      "title": "PNH Announces Arrest of Alleged Gang Chief 'Bèf' in Saint-Marc",
+      "originator": "Haitian National Police (PNH) communique (Dec 9), as reported by Le Nouvelliste and Rezo Nòdwès",
+      "publisher": "The Rio Times",
+      "date": "11.12.2026",
+      "url": "https://riotimesonline.com/haiti-police-seize-gang-suspect-saint-marc",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre509"],
+      "cell_hint": ["pnh_operations", "pnh_accountability"],
+      "why_new": "Reports the PNH's Dec 8 arrest in Kadye (Cadiers), Saint-Marc, Artibonite of Dieunel Edouard, alias 'Bèf,' described in the PNH communique as an active member of an armed group operating in Croix-des-Bouquets, fleeing the Plaine; no charge has been announced and no report links him to Ti Lapli. Neither the arrest nor the individual appear in any staged file or desk ledger."
+    },
+    {
+      "title": "Haiti Evacuates Thousands From Carrefour as Forces Battle Gangs",
+      "originator": "AP and Reuters wire reporting; IOM (displacement figure); unnamed Haitian migration-body officials (Léogâne shelter plan)",
+      "publisher": "Al Jazeera",
+      "date": "13.12.2026",
+      "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["foreign_force_role", "endstate"],
+      "why_new": "Reports a scale escalation in the ongoing Carrefour operation: thousands evacuated by boat on Dec 12 via the Kwawolli port to Port-au-Prince's main port and onward to Léogâne, where schools are being used as shelters -- with 'no official estimates' of the total given. Explicitly ties the current offensive to a joint grouping of Haitian police/soldiers, Salvadoran troops, and Vectus Global (Erik Prince's private security firm) operating together, and quotes residents criticizing the operation for not having captured gang leader 'Krisla' of the Ti Bois group. The boat-evacuation mechanism, Léogâne shelter detail, and this explicit joint-command framing for the current operation are not in any staged file."
+    }
+  ]
+}
