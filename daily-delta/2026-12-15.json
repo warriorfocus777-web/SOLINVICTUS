@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-15",
+  "candidates": [
+    {
+      "title": "Bangladesh to Deploy 317 Military and Police Personnel to Haiti's Gang Suppression Force",
+      "originator": "Bangladesh Armed Forces Division / Defense Adviser AKM Shamsul Islam (Dhaka Cantonment briefing, Dec 12-13); UN Security Council Resolution 2793 cited as the force's authorizing instrument",
+      "publisher": "The Defense Post",
+      "date": "14.12.2026",
+      "url": "https://thedefensepost.com/2026/12/14/bangladesh-troops-haiti/",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre7", "cadre509"],
+      "cell_hint": ["foreign_force_role", "gsf_strength"],
+      "why_new": "Bangladesh's main 317-person army/police contingent departed Dhaka Dec 14 on a UN-chartered flight (an 87-member advance team already in-country), and Sri Lanka separately completed its own deployment with a final 244 personnel the same week. Neither Bangladesh nor this completed Sri Lankan tranche appears as a contributing-nation entry in any staged file or desk ledger, so this adds a new troop-contributing country and a fresh total/composition data point for GSF strength."
+    },
+    {
+      "title": "Four Days on Foot, $150 to Get Out: Inside the Exodus From Carrefour, Haiti",
+      "originator": "Carrefour residents Marc Antoine Simon and Mariange Salomon (named interviewees); figures attributed to IOM/UN migration chief Gregoire Goodstein (Dec 1), Interior Minister Paul Antoine Bien-Aime (Dec 9, via Rio Times/Juno7), and an unverified EFE-sourced casualty claim",
+      "publisher": "Latin Post",
+      "date": "14.12.2026",
+      "url": "https://www.latinpost.com/articles/167884/20261214/four-days-foot-150-get-out-inside-exodus-carrefour-haiti.htm",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["foreign_force_role", "casualty", null],
+      "why_new": "First-person accounts not in any staged file: named residents describing multi-day walks and paying armed groups ($150-$200+) to leave Carrefour during the ongoing Haitian police/Salvadoran-troop operation against the Ti Bois gang. Also carries an EFE-sourced, unverified claim of 'at least 100 gang members killed' in the operation -- a casualty figure not attributed elsewhere in staged material -- alongside the Dec 9 announcement of 10,000-15,000 food kits for displaced families."
+    }
+  ]
+}
