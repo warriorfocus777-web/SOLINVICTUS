@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-16",
+  "candidates": [
+    {
+      "title": "UN Documents 297 Deaths in Nine-Day Anti-Gang Offensive in Carrefour, Haiti",
+      "originator": "UN Human Rights Office / BINUH, statement dated 15.12.2026 attributed to High Commissioner Volker Türk's office; toll also carried via AFP/Reuters wire (CTV News, Channels Television, Caribbean360, TRT World) and Noovo Info",
+      "publisher": "The Rio Times",
+      "date": "15.12.2026",
+      "url": "https://riotimesonline.com/haiti-gang-offensive-kills-297-un-says",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre7", "cadre509"],
+      "cell_hint": ["casualty", "foreign_force_role", null],
+      "why_new": "BINUH/OHCHR puts a formal, dated figure on the Carrefour operation for the first time -- 297 killed and 150 injured between 02-10.12, with Türk calling the real toll 'probably higher' and wanting a rapid independent probe -- a sourced casualty count well beyond the unverified ~100-gang-members-killed EFE claim already staged on 15.12; also newly names PNH/Salvadoran forces vs. the Ti Bois gang (leader 'Krisla') and over 16,000 displaced by 13.12. Note: the Rio Times piece is attributed to that outlet's automated/AI-assisted newsroom (editorial oversight credited to Matthias Camenzind), so a human reviewer should weigh sourcing before grading."
+    },
+    {
+      "title": "Three Salvadoran Soldiers Killed, Two Injured in Gang Clash in Haiti",
+      "originator": "Fuerza Armada de El Salvador (Salvadoran armed forces statement, Tuesday 15.12.2026)",
+      "publisher": "Reuters (via Investing.com)",
+      "date": "15.12.2026",
+      "url": "https://www.investing.com/news/world-news/three-salvadoran-soldiers-killed-in-haiti-gang-raid-5088534",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["casualty", "foreign_force_role"],
+      "why_new": "First reported Salvadoran combat fatalities since the 20-21.11 explosives-handling deaths already on record; Reuters frames this explicitly as a gang clash (not an accident) -- three dead, two injured, Tuesday 15.12 -- a distinct new casualty event for the Salvadoran contingent not yet in any staged file or desk ledger. No location or unit is named in the wire copy."
+    }
+  ]
+}
