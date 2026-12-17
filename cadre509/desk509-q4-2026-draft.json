@@ -12,8 +12,8 @@
     "principle": "The record speaks. The desk does not fill its silences.",
     "basis": "Seeded only from items staged by the 2026-11-30 daily-delta sweep (see ../daily-delta/2026-11-30.json) that fell outside the sealed Q3 2026 record's period and were promoted into this file in a live, human-directed editorial pass on 30.11.2026 — not by the automated sweep itself, which never writes to a desk file. No BINUH quarterly human-rights report for Q4 exists yet (the quarter has not closed), so this draft has none of the quarter-wide BINUH-sourced figures that anchor the sealed v1.5 Q3 record. Treat every cell below as provisional until the desk builds the full Q4 record on the Q3 model.",
     "kicker": "Quarterly evidentiary record — draft, unsealed",
-    "version": "v0.2 draft · 10.12.2026",
-    "previous": "v0.1 draft · 30.11.2026"
+    "version": "v0.3 draft · 17.12.2026",
+    "previous": "v0.2 draft · 10.12.2026"
   },
   "scope_note": "This draft deliberately omits the 'plates' (data-visualization tables keyed to a BINUH quarterly report that does not exist yet for Q4), 'registerB' definitions, and 'movement_rule' sections carried in the sealed Q3 record (v1.5) — they depend on quarter-end reporting this draft does not yet have. 'holders' is carried over unchanged from Q3 because it defines roles and tests, not period data; it still needs the desk's confirmation exactly as marked in Q3.",
   "originators": {
@@ -31,7 +31,15 @@
     "OAS": "OAS Secretary General Albert Ramdin",
     "CEP": "CEP — Provisional Electoral Council",
     "HTJUST": "Haitian justice system (reported)",
-    "USSEC": "US Secretary of State Marco Rubio"
+    "USSEC": "US Secretary of State Marco Rubio",
+    "OHCHR": "UN Human Rights Office / BINUH (statement attributed to High Commissioner Volker Türk's office)",
+    "EFE": "EFE — Spanish news agency, relaying a figure Haitian authorities are said to have given (not independently verified)",
+    "LDH": "The Haitian League for Human Rights (Ligue des Droits Humains) — local rights group",
+    "FAES": "Fuerza Armada de El Salvador — Salvadoran armed forces (own statement)",
+    "OCHA": "UN Office for the Coordination of Humanitarian Affairs",
+    "IOM": "International Organization for Migration",
+    "HRW": "Human Rights Watch (Nathalye Cotrino quoted)",
+    "BDMOD": "Bangladesh Armed Forces Division (reported)"
   },
   "sources": [
     {
@@ -228,6 +236,162 @@
       "c": "10.12.2026",
       "lang": "en",
       "n": "Read via Le Nouvelliste's homepage listing, not the full article body. Headline-level only; exact date not confirmed."
+    },
+    {
+      "id": "S16",
+      "t": "UN Documents 297 Deaths in Nine-Day Anti-Gang Offensive in Carrefour, Haiti",
+      "pub": "The Rio Times — site discloses an automated AI-newsroom production process",
+      "o": "UN Human Rights Office / BINUH (High Commissioner Volker Türk's office)",
+      "ty": "press",
+      "d": "15.12.2026",
+      "r": "B",
+      "url": "https://riotimesonline.com/haiti-gang-offensive-kills-297-un-says",
+      "c": "17.12.2026",
+      "lang": "en",
+      "n": "Per the 16.12.2026 daily-delta note (daily-delta/2026-12-16.json); the originating OHCHR/BINUH statement itself and the Rio Times write-up were not independently re-read this session (a fetch-access limitation affected several domains this pass; see revision note). As relayed: 297 killed, 150 injured in a nine-day Haitian-police/Salvadoran-forces operation against the Ti Bois gang (leader 'Krisla') in Carrefour, 02-10.12.2026; Türk calls the real toll 'probably higher' and wants a rapid independent investigation; over 16,000 displaced by 13.12.2026. This is well above the unverified ~100-gang-members-killed EFE claim (S18) for a similar period — the two are not reconciled here."
+    },
+    {
+      "id": "S17",
+      "t": "Three Salvadoran Soldiers Killed, Two Injured in Gang Clash in Haiti",
+      "pub": "Reuters (via Investing.com)",
+      "o": "Fuerza Armada de El Salvador (Salvadoran armed forces statement, Tue 15.12.2026)",
+      "ty": "press",
+      "d": "15.12.2026",
+      "r": "A",
+      "url": "https://www.investing.com/news/world-news/three-salvadoran-soldiers-killed-in-haiti-gang-raid-5088534",
+      "c": "17.12.2026",
+      "lang": "en",
+      "n": "Per the 16.12.2026 daily-delta note; corroborated the same day by Al Jazeera, France 24 and other wire-relay outlets (not independently re-read this session). Three Salvadoran soldiers killed and two injured in a gang clash, Tuesday 15.12.2026 — framed explicitly as combat, not the earlier (20-21.11) explosives-handling deaths. No location or unit named in the relayed copy."
+    },
+    {
+      "id": "S18",
+      "t": "Haiti Plans Food Aid as Families Flee",
+      "pub": "The Rio Times — site discloses an automated AI-newsroom production process",
+      "o": "Interior Minister Paul Antoine Bien-Aimé (relief announcement, 09.12.2026); casualty figures per EFE (citing Haitian authorities) and the Haitian League for Human Rights (LDH)",
+      "ty": "press",
+      "d": "10.12.2026",
+      "r": "B",
+      "url": "https://www.riotimesonline.com/haiti-food-aid-plan-carrefour-families-flee/",
+      "c": "17.12.2026",
+      "lang": "en",
+      "n": "Read directly this session (full page, no truncation). Interior Minister Bien-Aimé presented a relief package on 09.12 (10,000-15,000 food kits via Juno7; three community restaurants due, two more planned; civil-protection teams for Gressier/Léogâne; no distribution schedule given). Casualty figures, as the article itself attributes them (correcting the daily-delta sweep's note, which had misattributed the 8-killed count to RNDDH): 'at least 100 suspected gang members... killed,' per Haitian authorities as reported by EFE, 'not independently verified'; separately, the Haitian League for Human Rights (LDH, not RNDDH) counted '8 armed men killed on December 3 and 4.' RNDDH (Pierre Espérance) appears only urging police to take control of Carrefour — a different, non-casualty statement. No official civilian-casualty count exists per the article. Road reopening 'only partial' as of 08.12."
+    },
+    {
+      "id": "S19",
+      "t": "World News in Brief: Violence escalates in Haiti...",
+      "pub": "UN News",
+      "o": "OCHA / IOM (cited in UN News brief)",
+      "ty": "official",
+      "d": "11.12.2026",
+      "r": "B",
+      "url": "https://news.un.org/en/story/2026/12/1168993",
+      "c": "17.12.2026",
+      "lang": "en",
+      "n": "Per the 12.12.2026 daily-delta note; fetch blocked this session (see revision note) and not independently re-read. As relayed: approximately 2,600 people displaced from Carrefour since 30.11.2026 per OCHA/IOM; armed groups reported blocking humanitarian access and recruiting children."
+    },
+    {
+      "id": "S20",
+      "t": "Battle against armed gangs leaves Haitian neighbourhood under siege",
+      "pub": "Al Jazeera (staff, with AFP/AP)",
+      "o": "Al Jazeera, quoting resident 'Edson' and HRW's Nathalye Cotrino",
+      "ty": "press",
+      "d": "11.12.2026",
+      "r": "B",
+      "url": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege",
+      "c": "17.12.2026",
+      "lang": "en",
+      "n": "Headline and publication date (11.12.2026) confirmed by direct fetch this session; full body text not retrieved (a second fetch of the same URL this session was refused — see revision note), so the content below is per the 12.12.2026 daily-delta note, not independently re-read in full. As relayed: OCHA's own 'largely insufficient' verdict on the Carrefour aid response, plus an on-record HRW critique — an independent-accountability angle on the offensive."
+    },
+    {
+      "id": "S21",
+      "t": "Haiti evacuates thousands from city near capital as forces battle gangs",
+      "pub": "Al Jazeera, AP and Reuters wire reporting",
+      "o": "IOM (displacement figure); unnamed Haitian migration-body officials (Léogâne shelter plan)",
+      "ty": "press",
+      "d": "13.12.2026",
+      "r": "B",
+      "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs",
+      "c": "17.12.2026",
+      "lang": "en",
+      "n": "Per the 14.12.2026 daily-delta note; fetch blocked this session, not independently re-read. As relayed: thousands evacuated by boat 12.12 via the Kwawolli port to Port-au-Prince's main port and on to Léogâne, where schools are used as shelters; no official total given. Names a joint Haitian police/soldiers, Salvadoran-troop and Vectus Global (private security contractor) grouping operating together; residents quoted criticising the operation for not yet capturing gang leader 'Krisla' of the Ti Bois group."
+    },
+    {
+      "id": "S22",
+      "t": "Four Days on Foot, $150 to Get Out: Inside the Exodus From Carrefour, Haiti",
+      "pub": "Latin Post",
+      "o": "Named Carrefour residents (Marc Antoine Simon, Mariange Salomon); figures per IOM/Gregoire Goodstein (01.12) and Interior Minister Bien-Aimé (09.12)",
+      "ty": "press",
+      "d": "14.12.2026",
+      "r": "C",
+      "url": "https://www.latinpost.com/articles/167884/20261214/four-days-foot-150-get-out-inside-exodus-carrefour-haiti.htm",
+      "c": "17.12.2026",
+      "lang": "en",
+      "n": "Per the 15.12.2026 daily-delta note; fetch blocked this session, not independently re-read. As relayed: first-person accounts of multi-day walks and payments ($150-200+) to armed groups to leave Carrefour; repeats the unverified EFE 'at least 100 gang members killed' claim (see S18) alongside the 10,000-15,000 food-kit announcement."
+    },
+    {
+      "id": "S23",
+      "t": "PNH Announces Arrest of Alleged Gang Chief 'Bèf' in Saint-Marc",
+      "pub": "The Rio Times — site discloses an automated AI-newsroom production process",
+      "o": "Haitian National Police (PNH communique, 09.12.2026)",
+      "ty": "press",
+      "d": "11.12.2026",
+      "r": "C",
+      "url": "https://riotimesonline.com/haiti-police-seize-gang-suspect-saint-marc",
+      "c": "17.12.2026",
+      "lang": "en",
+      "n": "Per the 14.12.2026 daily-delta note; fetch blocked this session, not independently re-read. As relayed: PNH arrest on 08.12 in Kadye (Cadiers), Saint-Marc, Artibonite, of Dieunel Edouard, alias 'Bèf,' described as an active member of an armed group operating in Croix-des-Bouquets, fleeing the Plaine; no charge announced; no stated link to any other named gang leader. First concrete Q4 PNH-accountability-adjacent arrest item beyond the two headline-only Q4 items already on record (S13, S5)."
+    },
+    {
+      "id": "S24",
+      "t": "Haiti gang suppression mission: Sri Lanka deploys final 244 personnel",
+      "pub": "Newswire (newswire.lk)",
+      "o": "Sri Lanka Ministry of Defence",
+      "ty": "press",
+      "d": "10.12.2026",
+      "r": "C",
+      "url": "https://www.newswire.lk/2026/12/10/haiti-gang-suppression-mission-sri-lanka-deploys-final-244-personnel/",
+      "c": "17.12.2026",
+      "lang": "en",
+      "n": "Per the 11.12.2026 daily-delta note; fetch blocked this session (see revision note), not independently re-read — grade held at C pending direct verification. As relayed: a reported breakdown (101 Army, 2 Air Force, 140 Special Task Force, 1 Police) for a final 244-person tranche completing Sri Lanka's GSF contingent."
+    },
+    {
+      "id": "S25",
+      "t": "Bangladesh to deploy 317 military and police personnel to Haiti's Gang Suppression Force",
+      "pub": "The Defense Post",
+      "o": "Bangladesh Armed Forces Division (Defense Adviser AKM Shamsul Islam, Dhaka briefing)",
+      "ty": "press",
+      "d": "14.12.2026",
+      "r": "C",
+      "url": "https://thedefensepost.com/2026/12/14/bangladesh-troops-haiti/",
+      "c": "17.12.2026",
+      "lang": "en",
+      "n": "Per the 15.12.2026 daily-delta note; fetch blocked this session, not independently re-read — grade held at C pending direct verification. As relayed: a 317-person main Bangladeshi army/police contingent departed Dhaka 14.12 on a UN-chartered flight, with an 87-member advance team already in-country; cited as authorised under UNSC Resolution 2793. Not previously entered as a contributing GSF nation in any desk ledger."
+    },
+    {
+      "id": "S26",
+      "t": "Rubio Says Real Progress Is Being Made in Haiti as International Force Operates Under UN Mandate",
+      "pub": "Wisevoter",
+      "o": "US Secretary of State Marco Rubio (State Dept. briefing, 11.12.2026)",
+      "ty": "statement",
+      "d": "11.12.2026",
+      "r": "C",
+      "url": "https://wisevoter.com/world/2026/12/11/rubio-haiti-progress-international-force",
+      "c": "17.12.2026",
+      "lang": "en",
+      "n": "Per the 12.12.2026 daily-delta note; fetch blocked this session, not independently re-read — grade held at C pending direct verification. As relayed: a reported GSF active-strength estimate of roughly 1,500-2,000 troops (Chad, El Salvador, Guatemala, Jamaica, Mongolia, Sri Lanka), and a reported statement that the four Salvadoran technicians missing since 18.10 'may have been killed' — a status change on a previously open casualty question (see Cadre 7 N-001 and the endstate cell)."
+    },
+    {
+      "id": "S27",
+      "t": "Haiti Gives Election Candidates More Context: PM Vows Safe Vote",
+      "pub": "The Rio Times — site discloses an automated AI-newsroom production process",
+      "o": "PM Alix Didier Fils-Aimé (07.12.2026 remarks); registration/voting-centre figures per Le National/RHINEWS and Rezo Nòdwès (citing the Miami Herald, 27.11)",
+      "ty": "press",
+      "d": "08.12.2026",
+      "r": "C",
+      "url": "https://www.riotimesonline.com/haiti-prime-minister-pledges-secure-elections/",
+      "c": "17.12.2026",
+      "lang": "en",
+      "n": "Per the 13.12.2026 daily-delta note; fetch blocked this session, not independently re-read — grade held at C pending direct verification. As relayed: only 1,035,639 of an estimated 6.5 million potential voters registered as of 25.11 (about 16%), and 117 voting centres reported unable to be activated because of gang violence. New election-condition figures not elsewhere on this record; relevant to the election cell's unmeasured indicators."
     }
   ],
   "cells": [
@@ -239,14 +403,42 @@
       "state": "Insufficient sourcing",
       "tone": "gray",
       "conf": "Not declared",
-      "orig": 2,
-      "orig_names": ["PNH", "KEN"],
-      "scale": ["Dual-sourced", "Insufficient sourcing"],
+      "orig": 6,
+      "orig_names": [
+        "EFE",
+        "FAES",
+        "KEN",
+        "LDH",
+        "OHCHR",
+        "PNH"
+      ],
+      "scale": [
+        "Dual-sourced",
+        "Insufficient sourcing"
+      ],
       "cur": 1,
       "fill": "A second originator, independent of the above, publishing a count of people killed and injured between 1 October and 31 December 2026, by actor or context. As in Q3, independent counts exist for single events (Kenscoff, 25–26.11), not for the quarter — and here the two originators (PNH and the Kenscoff mayor) do not even agree with each other on the single-event count (10 vs. 11 dead), so this is not treated as corroboration.",
       "src": [
-        ["S1", "one event, 25.11"],
-        ["S2", "same event, 26.11, different count"]
+        [
+          "S1",
+          "one event, 25.11"
+        ],
+        [
+          "S2",
+          "same event, 26.11, different count"
+        ],
+        [
+          "S16",
+          "Carrefour nine-day operation, 297 killed/150 injured, UN/OHCHR, dated 15.12 — a new, higher-authority figure distinct from the single-event Kenscoff pair already on record"
+        ],
+        [
+          "S18",
+          "two further, mutually inconsistent Carrefour casualty claims for an overlapping window (EFE-relayed ~100; LDH 8), neither corroborating S16 or each other"
+        ],
+        [
+          "S17",
+          "three Salvadoran soldiers killed in a separate gang clash, 15.12 — a new foreign-force casualty event"
+        ]
       ],
       "status": "held"
     },
@@ -258,13 +450,36 @@
       "state": "Insufficient sourcing",
       "tone": "gray",
       "conf": "Not declared",
-      "orig": 1,
-      "orig_names": ["UN"],
-      "scale": ["Dual-sourced", "Insufficient sourcing"],
+      "orig": 4,
+      "orig_names": [
+        "BDMOD",
+        "SLMOD",
+        "UN",
+        "USSEC"
+      ],
+      "scale": [
+        "Dual-sourced",
+        "Insufficient sourcing"
+      ],
       "cur": 1,
       "fill": "A published GSF strength figure dated within Q4 (1 October–31 December 2026). One single-sourced figure surfaced this pass, relayed (not read directly) via a secondary outlet: 1,563 of 5,550 authorised personnel on 12.10.2026, per the UN (reported 19.10). Still short of this cell's dual-source bar. See Cadre 7 for a separate, higher, later reading (~3,500 of 5,500 by 28.10, restricted World Bank note, not independently confirmed) — the two are not treated as contradictory given the 16-day gap, but both now sit on the record.",
       "src": [
-        ["S10", "single UN-sourced figure, relayed via a non-primary outlet, 12.10.2026"]
+        [
+          "S10",
+          "single UN-sourced figure, relayed via a non-primary outlet, 12.10.2026"
+        ],
+        [
+          "S24",
+          "Sri Lanka contingent completion claim (244), not independently verified this session"
+        ],
+        [
+          "S25",
+          "Bangladesh contingent (317 main + 87 advance), new contributing nation, not independently verified this session"
+        ],
+        [
+          "S26",
+          "Rubio-stated GSF active-strength estimate (~1,500-2,000), relayed, not independently verified this session"
+        ]
       ],
       "status": "held"
     },
@@ -277,14 +492,31 @@
       "tone": "gray",
       "conf": "Not declared",
       "orig": 3,
-      "orig_names": ["SMB", "AJ", "SLMOD"],
-      "scale": ["Clear under GSF", "Parallel", "Insufficient sourcing"],
+      "orig_names": [
+        "SMB",
+        "AJ",
+        "SLMOD"
+      ],
+      "scale": [
+        "Clear under GSF",
+        "Parallel",
+        "Insufficient sourcing"
+      ],
       "cur": 2,
       "fill": "A published command arrangement placing the Salvadoran contingent, or Dominican border forces, under a stated chain of command — or a dual-sourced statement of their absence. Three single-sourced items this pass, none corroborating the others on the same specific fact: Dominican border reinforcement figures (not GSF command); a 04.12 operation (Admiral Killick base) where Salvadoran troops and the GSF acted separately, same day, no stated joint command; and a 09.12 report that the Sri Lankan contingent (SRICON) specifically operates under the GSF chain of command, naming its Force Commander. Read together these distinguish contingents rather than settle one answer — not treated as dual-sourcing any single claim. See Cadre 7, which carries fuller Q4 sourcing on this question.",
       "src": [
-        ["S7", "single, secondary source; border posture, not GSF command"],
-        ["S8", "Salvadoran and GSF forces act separately, same day, same operation window — no stated joint command"],
-        ["S12", "Sri Lankan contingent (SRICON) stated under GSF command, Force Commander named"]
+        [
+          "S7",
+          "single, secondary source; border posture, not GSF command"
+        ],
+        [
+          "S8",
+          "Salvadoran and GSF forces act separately, same day, same operation window — no stated joint command"
+        ],
+        [
+          "S12",
+          "Sri Lankan contingent (SRICON) stated under GSF command, Force Commander named"
+        ]
       ],
       "status": "held"
     },
@@ -296,12 +528,38 @@
       "state": "Insufficient sourcing",
       "tone": "gray",
       "conf": "Not declared",
-      "orig": 0,
-      "orig_names": [],
-      "scale": ["Published and met", "Published, not met", "Unpublished"],
+      "orig": 4,
+      "orig_names": [
+        "HRW",
+        "IOM",
+        "LDH",
+        "OCHA"
+      ],
+      "scale": [
+        "Published and met",
+        "Published, not met",
+        "Unpublished"
+      ],
       "cur": 2,
       "fill": "A published end-state for any parallel force operating in Haiti, dated within Q4. Nothing of that kind was surfaced by this pass; see Cadre 7.",
-      "src": [],
+      "src": [
+        [
+          "S19",
+          "OCHA/IOM displacement and access-blocking figures for the ongoing Carrefour operation"
+        ],
+        [
+          "S20",
+          "OCHA 'largely insufficient' verdict and an on-record HRW critique of the response"
+        ],
+        [
+          "S21",
+          "scaled evacuation (boat transfer, Léogâne shelters), joint force composition named, gang leader not reported captured"
+        ],
+        [
+          "S22",
+          "first-person exodus accounts corroborating the scale and manner of displacement"
+        ]
+      ],
       "status": "held"
     },
     {
@@ -312,15 +570,38 @@
       "state": "Insufficient sourcing",
       "tone": "gray",
       "conf": "Not declared",
-      "orig": 3,
-      "orig_names": ["CEP", "RT", "OAS"],
-      "scale": ["Improved", "Deteriorated", "Unchanged", "Insufficient sourcing"],
+      "orig": 4,
+      "orig_names": [
+        "CEP",
+        "GOH-PM",
+        "OAS",
+        "RT"
+      ],
+      "scale": [
+        "Improved",
+        "Deteriorated",
+        "Unchanged",
+        "Insufficient sourcing"
+      ],
       "cur": 3,
       "fill": "Movement in the three Cadre 7 election indicators, dated within Q4. This pass surfaced candidate-registration items (Martine Moïse, Claude Joseph, registration close) but those are logged in Cadre 7, not duplicated here, to avoid double-counting single-sourced, unverified headline claims across two desks. New this pass: the CEP extended candidate filing from 30.11 to 10.12 (S11); reporting frames the GSF's UNSC Res. 2829 mandate (to 31.03.2027) as a practical checkpoint for the 18.07.2027 vote (S9); and the OAS Secretary General named an informal, unpublished security benchmark ('sufficient decline' by early March 2027) without calling for a further postponement (S10). None of this is a stated movement in the three indicators themselves (roads, electorate share, polling-station supply) — those indicators remain unmeasured.",
       "src": [
-        ["S11", "candidate-deadline extension, procedural"],
-        ["S9", "GSF mandate end-date framed as an election checkpoint"],
-        ["S10", "OAS informal security benchmark, single-sourced, translated quote"]
+        [
+          "S11",
+          "candidate-deadline extension, procedural"
+        ],
+        [
+          "S9",
+          "GSF mandate end-date framed as an election checkpoint"
+        ],
+        [
+          "S10",
+          "OAS informal security benchmark, single-sourced, translated quote"
+        ],
+        [
+          "S27",
+          "voter-registration (~16% of estimated electorate) and voting-centre-activation figures, relayed, not independently verified this session"
+        ]
       ],
       "status": "held"
     },
@@ -332,14 +613,32 @@
       "state": "No record",
       "tone": "gray",
       "conf": "Not declared",
-      "orig": 2,
-      "orig_names": ["GOH-PM", "HTJUST"],
-      "scale": ["Dual-sourced", "Insufficient sourcing", "No record"],
+      "orig": 3,
+      "orig_names": [
+        "GOH-PM",
+        "HTJUST",
+        "PNH"
+      ],
+      "scale": [
+        "Dual-sourced",
+        "Insufficient sourcing",
+        "No record"
+      ],
       "cur": 1,
       "fill": "A dual-sourced account of the number of PNH-related files reaching a judge or custody record in Q4, or of the government's response to third-party human-rights reporting on the PNH. Two single-sourced, headline-only items, not corroborating each other: the PM's reported response to Amnesty International's Kenscoff report (content unconfirmed), and a named gang leader ('Mikanò') and accomplices reported sent to criminal court for the Wharf Jérémie massacre — the first concrete PNH/justice-pipeline data point surfaced this pass, though not independently verified beyond the headline.",
       "src": [
-        ["S5", "headline only; response's content unconfirmed"],
-        ["S13", "named gang leader referred to criminal court; headline only"]
+        [
+          "S5",
+          "headline only; response's content unconfirmed"
+        ],
+        [
+          "S13",
+          "named gang leader referred to criminal court; headline only"
+        ],
+        [
+          "S23",
+          "first concrete Q4 PNH arrest item beyond the two headline-only items already on record; no charge announced"
+        ]
       ],
       "status": "held"
     },
@@ -352,16 +651,40 @@
       "tone": "gray",
       "conf": "Not declared",
       "orig": 4,
-      "orig_names": ["USCONG", "BIZ", "GOH-PM", "USSEC"],
-      "scale": ["Instrument in force, dual-sourced", "Partly listed", "Insufficient sourcing"],
+      "orig_names": [
+        "USCONG",
+        "BIZ",
+        "GOH-PM",
+        "USSEC"
+      ],
+      "scale": [
+        "Instrument in force, dual-sourced",
+        "Partly listed",
+        "Insufficient sourcing"
+      ],
       "cur": 2,
       "fill": "A dual-sourced account of which instruments of political authority (sanctions, Congressional findings, electoral exclusions) are in force within Q4. Five single-sourced, headline-only items this pass, none independently corroborating another on a single fact: three touch the same Martelly-sanctions thread (his own response, a Congressional letter naming him, a business-association call for sanctioned candidates to withdraw); new this pass, the PM is reported discussing a constitutional-reform agenda with declared candidates (substance unconfirmed), and the US Secretary of State is reported calling for 'tackling gangs' (exact statement/venue unconfirmed beyond the headline).",
       "src": [
-        ["S3", "Martelly's own statement"],
-        ["S4", "Congressional letter, headline only"],
-        ["S6", "business-association statement, headline only"],
-        ["S14", "PM's constitutional-reform agenda, headline only"],
-        ["S15", "US Secretary of State statement, headline only"]
+        [
+          "S3",
+          "Martelly's own statement"
+        ],
+        [
+          "S4",
+          "Congressional letter, headline only"
+        ],
+        [
+          "S6",
+          "business-association statement, headline only"
+        ],
+        [
+          "S14",
+          "PM's constitutional-reform agenda, headline only"
+        ],
+        [
+          "S15",
+          "US Secretary of State statement, headline only"
+        ]
       ],
       "status": "held"
     }
@@ -375,15 +698,22 @@
       "body": [
         [
           "The PNH, relaying local Casec Renold Vertus, reported 10 killed and 7 injured in an attack on the Bonga market in Kenscoff early on 25 November 2026, describing the attackers as a 'group of terrorists' and announcing mobilisation of forces and a helicopter to pursue them.",
-          ["S1"]
+          [
+            "S1"
+          ]
         ],
         [
           "The Mayor of Kenscoff, speaking on Magik9 radio on 26 November, gave 11 dead and 'several' injured for what appears to be the same attack, explicitly describing it as a partial toll with search for other missing persons still under way.",
-          ["S2"]
+          [
+            "S2"
+          ]
         ],
         [
           "These are not treated as corroborating: the figures differ, the originators are different (police vs. elected local official), and the second statement itself says the count may still rise. This note exists so the desk reconciles the two before using either number; a daily-delta candidate staged 2026-11-29 (Acento synthesis) had already repeated the PNH figure without surfacing the Mayor's higher one.",
-          ["S1", "S2"]
+          [
+            "S1",
+            "S2"
+          ]
         ]
       ]
     },
@@ -395,11 +725,15 @@
       "body": [
         [
           "A figure relayed (not read directly) via a Rio Times piece on the OAS Secretary General's remarks: the UN reported GSF strength at 1,563 of 5,550 authorised personnel on 12.10.2026 (reported 19.10). This is the only GSF-strength figure dated within the Q4 period (1 October–31 December 2026) surfaced by this pass.",
-          ["S10"]
+          [
+            "S10"
+          ]
         ],
         [
           "This is not new data: Cadre 7 already carried this exact figure (1,563 of 5,550, 12.10) from a restricted World Bank note, alongside that note's later reading of ~3,500 of 5,500 by 28.10 (not independently confirmed). S10 is a second, independent chain reaching the same 12.10 number, which corroborates it against the World Bank note — but not against Cadre 22's own primary source for the same date, the Secretary-General's BINUH report itself (read in full), which gives 1,592 of 5,550 on 12.10. A 29-person gap between the one directly-read primary figure and two agreeing secondary relays, on the identical date; not reconciled, flagged for the desk.",
-          ["S10"]
+          [
+            "S10"
+          ]
         ]
       ]
     },
@@ -411,7 +745,9 @@
       "body": [
         [
           "Le Nouvelliste's homepage (fetched 30.11.2026) carries a headline that the Prime Minister 'responds to Amnesty International' — presumably to Amnesty's already-known Kenscoff report. The article body could not be independently fetched this pass (a fetch-access limit affected most of this batch of articles), so what the PM actually said, and whether it bears on PNH accountability specifically, is not confirmed.",
-          ["S5"]
+          [
+            "S5"
+          ]
         ]
       ]
     },
@@ -423,15 +759,21 @@
       "body": [
         [
           "Michel Martelly is reported asking Secretary of State Marco Rubio for a 'direct exchange' to present his version, following his earlier US sanctions designation (sanctions themselves already known to this desk from Q3).",
-          ["S3"]
+          [
+            "S3"
+          ]
         ],
         [
           "Congressional Democrats are reported urging the Trump administration on 'criminal collusion' in Haiti, naming Martelly.",
-          ["S4"]
+          [
+            "S4"
+          ]
         ],
         [
           "Unnamed Haitian business associations are reported calling on sanctioned candidates generally to withdraw from the electoral race.",
-          ["S6"]
+          [
+            "S6"
+          ]
         ]
       ]
     }
@@ -440,62 +782,190 @@
     {
       "d": "25.11.2026",
       "e": "PNH statement, relaying Casec Renold Vertus: gang attack on the Bonga market, Kenscoff — 10 killed, 7 injured; forces and a helicopter mobilised to pursue the attackers.",
-      "src": ["S1"],
-      "orig": ["PNH"]
+      "src": [
+        "S1"
+      ],
+      "orig": [
+        "PNH"
+      ]
     },
     {
       "d": "26.11.2026",
       "e": "Mayor of Kenscoff, on Magik9 radio: same general attack put at 11 dead, several injured, described as a partial and possibly rising toll.",
-      "src": ["S2"],
-      "orig": ["KEN"]
+      "src": [
+        "S2"
+      ],
+      "orig": [
+        "KEN"
+      ]
     },
     {
       "d": "11.2026",
       "e": "Reported (exact day not confirmed, headline-level only): Michel Martelly asks Secretary of State Rubio for a direct exchange over his sanctions designation; Congressional Democrats separately urge the Trump administration on Haiti gang-collusion accountability, naming Martelly; Haitian business associations call on sanctioned candidates generally to withdraw from the electoral race; the Prime Minister responds to Amnesty International's Kenscoff report.",
-      "src": ["S3", "S4", "S5", "S6"],
-      "orig": ["USCONG", "GOH-PM", "BIZ"]
+      "src": [
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "orig": [
+        "USCONG",
+        "GOH-PM",
+        "BIZ"
+      ]
     },
     {
       "d": "11.2026",
       "e": "Reported via a secondary Brazilian military-affairs aggregator (exact day not confirmed, not independently verified): the Dominican Republic sends more than 650 additional troops to the Haiti border, doubles armored-vehicle patrols, and continues work on 38km of planned border wall, while keeping about 11,000 soldiers mobilized overall.",
-      "src": ["S7"],
-      "orig": ["SMB"]
+      "src": [
+        "S7"
+      ],
+      "orig": [
+        "SMB"
+      ]
     },
     {
       "d": "02.12.2026",
       "e": "By sea, Salvadoran troops with Haitian forces and Vectus Global retake the Admiral Killick Coast Guard base and a power facility in Carrefour. Separately the same day: the GSF reports 40 arrests near the international airport, and the Haitian Army says it has retaken the National Penitentiary.",
-      "src": ["S8"],
-      "orig": ["AJ"]
+      "src": [
+        "S8"
+      ],
+      "orig": [
+        "AJ"
+      ]
     },
     {
       "d": "01.12.2026",
       "e": "The CEP extends presidential/Senate/deputy candidate filing from 30.11 to 10.12.2026 (today); local-government candidate filing now due 30.12.2026.",
-      "src": ["S11"],
-      "orig": ["CEP"]
+      "src": [
+        "S11"
+      ],
+      "orig": [
+        "CEP"
+      ]
     },
     {
       "d": "03.12.2026",
       "e": "The PM visits the Sri Lankan GSF contingent (SRICON) at its forward base in Pont-Sondé; reporting states SRICON operates under the GSF chain of command and names the GSF Force Commander (Maj. Gen. Erdenebat Batsuuri) and the UNSOH head (Daniela Kroslak).",
-      "src": ["S12"],
-      "orig": ["SLMOD"]
+      "src": [
+        "S12"
+      ],
+      "orig": [
+        "SLMOD"
+      ]
     },
     {
       "d": "04.12.2026",
       "e": "Reporting frames the push as three fronts (Carrefour, the Cul-de-Sac plain, a new GSF forward base at Pont-Sondé) plus a separate Gros-Morne action (5 reported killed, force's own figures). States the GSF's UNSC Resolution 2829 mandate runs to 31.03.2027.",
-      "src": ["S9"],
-      "orig": ["RT"]
+      "src": [
+        "S9"
+      ],
+      "orig": [
+        "RT"
+      ]
     },
     {
       "d": "07.12.2026",
       "e": "Reported (headline-level, exact date within the article's window not independently confirmed): the PM discusses a constitutional-reform agenda with declared presidential candidates; a gang leader ('Mikanò') and accomplices are sent to criminal court for the Wharf Jérémie massacre.",
-      "src": ["S14", "S13"],
-      "orig": ["GOH-PM", "HTJUST"]
+      "src": [
+        "S14",
+        "S13"
+      ],
+      "orig": [
+        "GOH-PM",
+        "HTJUST"
+      ]
     },
     {
       "d": "08.12.2026",
       "e": "OAS Secretary General Albert Ramdin, Washington: absent 'a sufficient decline' in security threats by early March 2027, the 18.07.2027 first round will be hard to hold; relays a UN figure of 1,563 of 5,550 authorised GSF personnel on 12.10.2026.",
-      "src": ["S10"],
-      "orig": ["OAS"]
+      "src": [
+        "S10"
+      ],
+      "orig": [
+        "OAS"
+      ]
+    },
+    {
+      "d": "09-11.12.2026",
+      "e": "Rubio statements (State Dept. briefings): GSF retaking a stadium and a key hospital reported (09.12); GSF active strength estimated at roughly 1,500-2,000 troops across six contributing nations, and the four Salvadoran technicians missing since 18.10 reportedly 'may have been killed' (11.12).",
+      "src": [
+        "S26"
+      ],
+      "orig": [
+        "USSEC"
+      ]
+    },
+    {
+      "d": "10-14.12.2026",
+      "e": "GSF troop-contributing roster grows: Sri Lanka completes its contingent with a final 244 personnel (10.12, reported breakdown unverified this session); Bangladesh's main 317-person contingent departs Dhaka (14.12), an 87-member advance team already in country.",
+      "src": [
+        "S24",
+        "S25"
+      ],
+      "orig": [
+        "SLMOD",
+        "BDMOD"
+      ]
+    },
+    {
+      "d": "11.12.2026",
+      "e": "OCHA/IOM: about 2,600 displaced from Carrefour since 30.11; armed groups reported blocking humanitarian access and recruiting children. Separately, OCHA calls the aid response 'largely insufficient'; HRW's Nathalye Cotrino offers an on-record critique.",
+      "src": [
+        "S19",
+        "S20"
+      ],
+      "orig": [
+        "OCHA",
+        "HRW"
+      ]
+    },
+    {
+      "d": "08-09.12.2026",
+      "e": "PNH arrests Dieunel Edouard, alias 'Bèf,' in Saint-Marc (08.12, per PNH communique); Interior Minister Bien-Aimé announces a Carrefour relief package — 10,000-15,000 food kits, community restaurants, civil-protection support for Gressier/Léogâne (09.12).",
+      "src": [
+        "S23",
+        "S18"
+      ],
+      "orig": [
+        "PNH",
+        "GOH-PM"
+      ]
+    },
+    {
+      "d": "12-14.12.2026",
+      "e": "Carrefour evacuation scales up: thousands moved by boat via the Kwawolli port to Léogâne, where schools shelter the displaced (12.12); first-person accounts describe multi-day walks and payments to armed groups to leave (reported 14.12). A joint Haitian police/soldiers, Salvadoran-troop and Vectus Global grouping is named operating together; gang leader 'Krisla' (Ti Bois) not reported captured.",
+      "src": [
+        "S21",
+        "S22"
+      ],
+      "orig": [
+        "IOM",
+        "LDH"
+      ]
+    },
+    {
+      "d": "02-10.12.2026",
+      "e": "BINUH/OHCHR documents 297 killed and 150 injured in a nine-day Haitian-police/Salvadoran-forces operation against the Ti Bois gang in Carrefour; High Commissioner Volker Türk calls the toll 'probably higher' and seeks a rapid independent investigation; over 16,000 displaced by 13.12. Separately, two lower, earlier casualty claims for an overlapping period remain unreconciled with this figure and with each other: EFE/Haitian authorities' unverified 'at least 100 suspected gang members killed,' and the Haitian League for Human Rights' count of 8 armed men killed 03-04.12.",
+      "src": [
+        "S16",
+        "S18"
+      ],
+      "orig": [
+        "OHCHR",
+        "EFE",
+        "LDH"
+      ]
+    },
+    {
+      "d": "15.12.2026",
+      "e": "Three Salvadoran soldiers killed and two injured in a gang clash, per a Salvadoran armed-forces statement — the first reported Salvadoran combat fatalities since the 20-21.11 explosives-handling deaths.",
+      "src": [
+        "S17"
+      ],
+      "orig": [
+        "FAES"
+      ]
     }
   ],
   "discrepancies": [
@@ -575,6 +1045,11 @@
       "v": "v0.2 draft",
       "d": "10.12.2026",
       "note": "Live, human-directed editorial pass (Matt's request, 10.12.2026) adding S8-S15: the 02.12 Carrefour/Admiral Killick operation and the GSF's separate same-day actions (S8); the 'three fronts' framing and the GSF's UNSC Res. 2829 mandate end-date (S9); the OAS Secretary General's informal security benchmark and a relayed UN GSF-strength figure for 12.10 — the first GSF-strength figure dated within Q4 (S10); the CEP's candidate-filing deadline extension to 10.12 (S11); the PM's visit to the Sri Lankan GSF contingent, the first explicit statement that a named contingent operates inside GSF command (S12); a named gang leader's criminal-court referral for the Wharf Jérémie massacre (S13); the PM's constitutional-reform agenda (S14); and a reported Rubio statement on gangs (S15). Added note N-509Q4-002 (GSF strength). Cell orig/src lists updated mechanically; no cell state, tone, or confidence changed — those remain the desk's call. Same material cross-logged in Cadre 7 (S49-S55) and, in part, Cadre 22. The Q3-period casualty figure relayed via S10 (≥1,167 killed 07-09.2026, UN human-rights report published 11.2026) is NOT entered here — it falls in the sealed Q3 record's period, not Q4's — and is flagged for the desk's attention instead of being inserted into either record unasked."
+    },
+    {
+      "v": "v0.3 draft",
+      "d": "17.12.2026",
+      "note": "Live, human-directed editorial pass (Matt's request, 'update platforms,' 17.12.2026), catching up the six days of daily-delta candidates staged 11-16.12.2026 that had not yet been reviewed. Adds S16-S27. Headline development: BINUH/OHCHR's first dated, UN-attributed casualty figure for the Carrefour operation (297 killed/150 injured, 02-10.12; Türk calls it 'probably higher,' seeks an independent investigation) — a materially higher and more authoritative figure than the two single-outlet claims already circulating for an overlapping window (EFE-relayed ~100; the Haitian League for Human Rights' 8), none of which are reconciled here. Also new: three Salvadoran soldiers killed 15.12 (first combat fatalities since the Oct explosives-handling deaths); Sri Lanka's contingent reported complete and Bangladesh added as a new contributing GSF nation (neither independently verified this session); a Rubio-stated GSF strength estimate and a reported status change on the four missing Salvadoran technicians ('may have been killed'); a first concrete Q4 PNH arrest (no charge announced); OCHA/IOM displacement and access figures and an on-record HRW critique of the aid response; and new voter-registration/voting-centre figures. CORRECTION: the 11.12.2026 daily-delta note misattributed the '8 armed men killed 03-04.12' figure to RNDDH — the source (S18, read directly in full this session) attributes it to the Haitian League for Human Rights (LDH); RNDDH appears in that same article only urging police to take control of Carrefour, a separate statement. FETCH-ACCESS LIMITATION, flagged for the desk: of roughly a dozen fetch attempts this session, only two succeeded (S18 in full; S20's headline/date only) — most new-domain sources (newswire.lk, wisevoter.com, thedefensepost.com, click2houston.com, news.un.org, a second aljazeera.com URL) were refused by a fetch-permission gate this session with no live approval available to clear it. Sources S16, S19, S21-S22, S24-S27 are therefore carried at the provenance of the daily-delta sweep's own note, not independently re-read this pass, and are graded accordingly (several held at C); the desk should treat these as a lower evidentiary tier than a direct read until re-verified. As before: cell src/orig lists updated mechanically; no cell state, tone, or confidence changed — those remain the desk's call. Same underlying Carrefour-casualty and GSF-roster material is cross-logged in Cadre 7 this same pass; Cadre 22 was NOT touched this pass (recommend a dedicated pass given the file's size and the desk's own integrity-check convention for that page)."
     }
   ]
 }
