@@ -584,6 +584,7 @@ requestAnimationFrame(frame);
    and FAM (S), burning and struck with the map of Haiti, opens S.O.G — Shadows of Governance at /sog/. Add ?coins=sog to release the burning coin at once.
    Each key shows up at random, and never stays away longer than 44 seconds.
    UNDAC, in blue enamel and struck with the map of Kenya, opens the UNDAC Induction Course 2026 page (password protected). Add ?coins=undac to release it at once.
+   UNDAC again, in blue enamel and struck with a field tent, opens the UNDAC partner camp (password protected). Add ?coins=camp to release it at once.
    Touching any other coin only whispers its name. Add ?coins=now to the address to release both keys at once. */
 (() => {
   const layer = document.getElementById('coinlayer'), cv = document.getElementById('sparks'), cx = cv.getContext('2d');
@@ -596,8 +597,9 @@ requestAnimationFrame(frame);
   const SILVER = { file: 'k07-GJ-silver', name: 'GED', num: 'VII', href: 'https://juanmontesenterprises.com/#contact', ext: true, silver: true, label: 'Silver coin' };
   const BURN = { file: 'k17-haiti-burn', name: 'FAM', num: 'XVII', href: '/sog/', burn: true, label: 'Burning coin with the map of Haiti: S.O.G, Shadows of Governance' };
   const UNDAC = { file: 'k-undac', name: 'UNDAC', num: 'MMXXVI', href: '/sol/undac/kenya-2026/', undac: true, label: 'Blue coin with the map of Kenya: UNDAC Induction Course 2026' };
+  const CAMP = { file: 'k-undac-camp', name: 'UNDAC', num: 'XII', href: '/sol/undac/partner-camp/', undac: true, label: 'Blue coin with a field tent: UNDAC partner camp' };
   const DECOYS = K.filter(k => k[0] !== 'k11-M' && k[0] !== 'k07-GJ' && k[0] !== 'k17-S').map(k => ({ file: k[0], name: k[2], num: k[3], label: 'Coin ' + k[2] }));
-  [GOLD, SILVER, BURN, UNDAC].forEach(c => { const i = new Image(); i.src = SRC(c.file); });
+  [GOLD, SILVER, BURN, UNDAC, CAMP].forEach(c => { const i = new Image(); i.src = SRC(c.file); });
 
   let W = 0, H = 0, dpr = 1;
   const size = () => { dpr = Math.min(2, devicePixelRatio || 1); W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; };
@@ -606,7 +608,7 @@ requestAnimationFrame(frame);
   const coins = [], sparks = [], ptr = { x: -1e4, y: -1e4 };
   addEventListener('pointermove', e => { ptr.x = e.clientX; ptr.y = e.clientY; }, { passive: true });
   addEventListener('pointerdown', e => { ptr.x = e.clientX; ptr.y = e.clientY; }, { passive: true });
-  let running = false, last = 0, sinceGold = 0, sinceSilver = 0, sinceBurn = 1, sinceUndac = 2;
+  let running = false, last = 0, sinceGold = 0, sinceSilver = 0, sinceBurn = 1, sinceUndac = 2, sinceCamp = 2;
 
   function origin() {
     const b = emblem && emblem.getBoundingClientRect();
@@ -621,7 +623,7 @@ requestAnimationFrame(frame);
     wake();
   }
   function release(c, opts = {}) {
-    const o = origin(), key = c === GOLD || c === SILVER || c === BURN || c === UNDAC;
+    const o = origin(), key = c === GOLD || c === SILVER || c === BURN || c === UNDAC || c === CAMP;
     const far = !key && Math.random() < .45;
     const s = key ? (small() ? 84 : 100) : (far ? 34 + Math.random() * 16 : 50 + Math.random() * 22) * (small() ? .85 : 1);
     const el = document.createElement('a');
@@ -665,18 +667,20 @@ requestAnimationFrame(frame);
   }
   function remove(coin) { coin.el.remove(); const i = coins.indexOf(coin); if (i >= 0) coins.splice(i, 1); }
   function pick() {                                       // returns the coins for this beat
-    sinceGold++; sinceSilver++; sinceBurn++; sinceUndac++;
+    sinceGold++; sinceSilver++; sinceBurn++; sinceUndac++; sinceCamp++;
     const out = [];
     if (sinceGold >= MAX_GAP) { sinceGold = 0; out.push(GOLD); }
     if (sinceSilver >= MAX_GAP) { sinceSilver = 0; out.push(SILVER); }
     if (sinceBurn >= MAX_GAP && out.length < 2) { sinceBurn = 0; out.push(BURN); }
     if (sinceUndac >= MAX_GAP && out.length < 2) { sinceUndac = 0; out.push(UNDAC); }
+    if (sinceCamp >= MAX_GAP && out.length < 3) { sinceCamp = 0; out.push(CAMP); }
     if (out.length) return out;
     const r = Math.random();
     if (r < .12) { sinceGold = 0; return [GOLD]; }
     if (r < .24) { sinceSilver = 0; return [SILVER]; }
     if (r < .36) { sinceBurn = 0; return [BURN]; }
     if (r < .48) { sinceUndac = 0; return [UNDAC]; }
+    if (r < .6) { sinceCamp = 0; return [CAMP]; }
     return [DECOYS[(Math.random() * DECOYS.length) | 0]];
   }
   function drop() {
@@ -733,10 +737,11 @@ requestAnimationFrame(frame);
     if (coins.length || sparks.length) requestAnimationFrame(step); else { running = false; cx.clearRect(0, 0, W, H); }
   }
 
-  if (/[?&]coins=now/.test(location.search)) { setTimeout(() => release(GOLD, { dir: -1 }), 900); setTimeout(() => release(SILVER, { dir: 1 }), 1900); setTimeout(() => release(BURN, { dir: -1 }), 2900); setTimeout(() => release(UNDAC, { dir: 1 }), 3900); }
+  if (/[?&]coins=now/.test(location.search)) { setTimeout(() => release(GOLD, { dir: -1 }), 900); setTimeout(() => release(SILVER, { dir: 1 }), 1900); setTimeout(() => release(BURN, { dir: -1 }), 2900); setTimeout(() => release(UNDAC, { dir: 1 }), 3900); setTimeout(() => release(CAMP, { dir: -1 }), 4900); }
   if (/[?&]coins=undac/.test(location.search)) { setTimeout(() => { sinceUndac = 0; release(UNDAC); }, 900); }
+  if (/[?&]coins=camp/.test(location.search)) { setTimeout(() => { sinceCamp = 0; release(CAMP); }, 900); }
   if (/[?&]coins=sog/.test(location.search)) { setTimeout(() => { sinceBurn = 0; release(BURN); }, 900); }
-  setTimeout(() => { if (!/[?&]coins=(now|sog|undac)/.test(location.search)) { const r = Math.random(), f = r < 1 / 3 ? GOLD : r < 2 / 3 ? SILVER : BURN; if (f === GOLD) sinceGold = 0; else if (f === SILVER) sinceSilver = 0; else sinceBurn = 0; release(f); } }, 5000);
+  setTimeout(() => { if (!/[?&]coins=(now|sog|undac|camp)/.test(location.search)) { const r = Math.random(), f = r < 1 / 3 ? GOLD : r < 2 / 3 ? SILVER : BURN; if (f === GOLD) sinceGold = 0; else if (f === SILVER) sinceSilver = 0; else sinceBurn = 0; release(f); } }, 5000);
   setInterval(drop, EVERY);
 
   /* the emblem leans gently toward the pointer */
