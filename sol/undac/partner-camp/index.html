@@ -46,7 +46,7 @@ button:disabled{opacity:.7;cursor:progress}
 </main>
 <script>
 (function () {
-  var SALT = "v0Ckv1f0rdAp4A6CTQHpQw==", ITER = 600000;
+  var SALT = "4bw1XrJ6ASqlM4CmJNYbBA==", ITER = 2000000;
   var f = document.getElementById('f'), pw = document.getElementById('pw'), go = document.getElementById('go'), msg = document.getElementById('msg');
   function say(t, ok) { msg.textContent = t; msg.className = ok ? 'ok' : ''; }
   function b64(s) { return Uint8Array.from(atob(s), function (c) { return c.charCodeAt(0); }); }
