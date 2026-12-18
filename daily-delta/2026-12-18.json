@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-18",
+  "candidates": [
+    {
+      "title": "Gang Attack Kills At Least 13 in Rural Gros-Morne (Acul/Charbe), Artibonite",
+      "originator": "Mayor Hubert Céneac (statement to Le Nouvelliste, cited by The Rio Times and Antigua News); Caribbean Television Network (local toll estimate)",
+      "publisher": "The Rio Times; Antigua News",
+      "date": "16.12.2026",
+      "url": "https://www.riotimesonline.com/haiti-gang-attack-kills-13-gros-morne/",
+      "lang": "en",
+      "desk_hint": ["cadre509", "cadre7"],
+      "cell_hint": ["casualty", "foreign_force_role"],
+      "why_new": "Reports a distinct new casualty event not in any staged file or desk ledger: on Monday 14.12.2026, the Kokorat San Ras gang (described as based in/branch of Ti Bwadòm/Tibwadòm) killed at least 13 civilians (CTN local estimate ~15) in Acul/Charbe, a hard-to-reach rural section of Gros-Morne, Artibonite -- separate from the already-staged 04.12.2026 Gros-Morne GSF/police operation (5 gang members killed, 2026-12-08.json) and from the earlier 28.09.2026 incident. Antigua News frames it explicitly as gang retaliation for a clash with an international force two days earlier, alongside a GSF patrol's own report of killing 2 suspected gang members north of Gros-Morne on Saturday 12.12 -- a direct GSF-engagement/retaliation linkage not previously staged. Also carries an unstaged Dec 7 incident (Kokorat San Ras hijacked two trucks on National Route 5 near Acul, kidnapped both drivers; mayor says negotiation secured release, CTN sources say a ransom was paid) and a municipal-level casualty baseline from the mayor (45 violence deaths in the commune over the past 12-15 months) plus his appeal for additional government support including helicopters. The two outlets differ on the exact site name (Acul vs. Charbe) and on gang-description wording; neither has been reconciled against a primary PNH/GSF statement."
+    },
+    {
+      "title": "Haitian Party EDE Calls for Elections by End of 2027, Casts PM as Unelected",
+      "originator": "Les Engagés pour le Développement (EDE), executive bureau communiqué dated 15.12.2026",
+      "publisher": "The Rio Times",
+      "date": "17.12.2026",
+      "url": "https://www.riotimesonline.com/haiti-ede-party-elections-end-2027/",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["election", "political-authority"],
+      "why_new": "First staged instance of a named political party publicly framing the current government's authority/mandate in direct connection with the election timeline: EDE's communiqué calls PM Alix Didier Fils-Aimé the head of an 'unelected interim government' and asks him to prepare a free, honest, inclusive and democratic vote by end of 2027 -- roughly five months later than the CEP's standing 18.07.2027 first-round / 04.10.2027 second-round calendar (both already staged) -- and to open talks 'quickly' with political forces and civil society. Also notes EDE now says it has met the CEP's 30,000-member registration threshold, and that EDE had separately called the now-superseded 13.12.2026 election date unrealistic back on 31.08.2026. None of this -- the communiqué, its unelected-government framing, or EDE's registration claim -- appears in any staged file or desk ledger. CAVEAT: outlet discloses the piece as produced by its 'automated AI newsroom'; the underlying EDE communiqué and CEP figures have not been independently fetched/verified."
+    }
+  ]
+}
