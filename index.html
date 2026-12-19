@@ -223,58 +223,6 @@ footer .shell>:last-child{text-align:right}
 @media (prefers-reduced-motion:reduce){.hg{transform:none;transition:none}.hg canvas{transition:none}}
 
 
-/* SOCOSIG behind the seal: press and hold to open the door */
-.coord{display:flex;flex-direction:column;align-items:center;margin:46px 0 8px;min-height:150px}
-.seal{position:relative;display:none;flex-direction:column;align-items:center;gap:8px;padding:6px 18px 4px;border:0;background:none;color:var(--accent);cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
-.js .seal{display:flex}
-.seal svg{width:96px;height:96px;overflow:visible;transition:transform .6s var(--ease),filter .6s var(--ease)}
-.seal circle{fill:none;stroke:currentColor;vector-effect:non-scaling-stroke}
-.s-out{stroke-width:1;opacity:.22}.s-trk{stroke-width:1;opacity:.12}
-.s-prg{stroke-width:1.6;stroke-dasharray:1;stroke-dashoffset:1;stroke-linecap:round;transition:stroke-dashoffset .45s var(--ease)}
-.s-gl circle{stroke-width:1.1;opacity:.85;transition:transform .7s var(--ease),opacity .6s}
-.s-lbl{font:500 10px/1.3 var(--ui);letter-spacing:.22em;text-transform:uppercase;color:var(--text);opacity:.78}
-.s-hint{font:400 10px/1.3 var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);transition:color .3s,opacity .3s}
-.seal::before{content:"";position:absolute;left:50%;top:54px;width:150px;height:150px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(201,168,108,.14),transparent);opacity:.35;transition:opacity .6s var(--ease);pointer-events:none}
-.seal:hover::before,.seal:focus-visible::before{opacity:.75}
-.seal:hover .s-l,.seal:focus-visible .s-l{transform:translateX(-2px)}.seal:hover .s-r,.seal:focus-visible .s-r{transform:translateX(2px)}
-.seal:hover .s-hint,.seal:focus-visible .s-hint{color:var(--accent)}
-.seal.holding .s-prg{stroke-dashoffset:0;transition:stroke-dashoffset var(--hold,.75s) linear}
-.seal.holding .s-l{transform:translateX(-9px);transition-duration:var(--hold,.75s)}.seal.holding .s-r{transform:translateX(9px);transition-duration:var(--hold,.75s)}
-.seal.holding svg{transform:scale(.96);filter:drop-shadow(0 0 14px rgba(201,168,108,.28))}
-.seal.nudge svg{animation:nudge .5s var(--ease)}
-@keyframes nudge{30%{transform:rotate(-5deg)}60%{transform:rotate(4deg)}}
-.seal.done{pointer-events:none}
-.seal.done svg{transform:scale(1.18);filter:drop-shadow(0 0 22px rgba(201,168,108,.45))}
-.seal.done .s-l{transform:translateX(-30px);opacity:0}.seal.done .s-r{transform:translateX(30px);opacity:0}
-.seal.done,.seal.done .s-lbl,.seal.done .s-hint{transition:opacity .5s var(--ease) .15s}
-.seal.done{opacity:0}
-.seal.gone{display:none}
-.cdoor{display:grid;grid-template-columns:minmax(0,1fr);width:min(100%,340px);border:1px solid var(--line);background:rgba(0,0,0,.28);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-.js .cdoor{display:none}
-.js .cdoor.open{display:grid}
-.cdoor.open .cbtn{animation:doorIn 1s var(--ease) both}
-.cdoor.open .cbtn:nth-child(2){animation-delay:.12s}.cdoor.open .cbtn:nth-child(3){animation-delay:.24s}
-.cdoor.still .cbtn{animation:none}
-@keyframes doorIn{from{opacity:0;transform:translateY(12px) scale(.97);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
-.cbtn{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:30px 20px 26px;text-decoration:none;transition:background .3s}
-.cbtn+.cbtn{border-left:1px solid var(--line)}
-.cbtn::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:var(--accent);transform:scaleX(0);transition:transform .6s var(--ease)}
-.cell:hover,.cell:focus-visible{background:rgba(201,168,108,.05)}
-.cell:hover::before,.cell:focus-visible::before{transform:scaleX(1)}
-.cbtn em{font:italic 400 13px/1.35 var(--serif);color:var(--muted);text-align:center;max-width:16ch;transition:color .3s}
-.cell:hover em,.cell:focus-visible em{color:var(--text)}
-.gold-mark{display:block;background:linear-gradient(180deg,#fbf3dc 0%,#e2c993 30%,#a5843f 62%,#d9bd84 100%);opacity:.82;transition:opacity .3s}
-.cbtn:hover .gold-mark,.cbtn:focus-visible .gold-mark{opacity:1}
-.cbtn small{display:flex;align-items:center;gap:7px;color:var(--muted);font:500 10px/1.4 var(--ui);letter-spacing:.18em;text-transform:uppercase;transition:color .3s}
-.cbtn:hover small,.cbtn:focus-visible small{color:var(--accent)}
-.cbtn .lk{width:10px;height:10px;opacity:.75;flex:none}
-/* Client work: SOCOSIG sits behind the seal, in gold */
-.socosig-mark{width:46px;height:48px;-webkit-mask:url(/assets/images/socosig-mark-hd.png) center/contain no-repeat;mask:url(/assets/images/socosig-mark-hd.png) center/contain no-repeat}
-
-
-
-@media (max-width:520px){.coord{margin-top:34px}.cdoor{width:100%}.cbtn{padding:22px 12px 18px}.cbtn small{font-size:9.5px;letter-spacing:.14em}}
-@media (prefers-reduced-motion:reduce){.seal svg,.s-gl circle,.s-prg{transition:none!important}.seal.holding .s-prg{transition:stroke-dashoffset var(--hold,.75s) linear!important}.cdoor.open .cbtn,.seal.nudge svg{animation:none}}
 :focus-visible{outline:2px solid var(--accent);outline-offset:4px}
 
 
@@ -349,6 +297,8 @@ footer .shell>:last-child{text-align:right}
 .kc.undac.near img{filter:drop-shadow(0 8px 16px rgba(0,0,0,.7)) drop-shadow(0 0 38px rgba(80,160,240,.85)) brightness(1.12)}
 .kc.gate{--glow:rgba(40,200,165,.6)}
 .kc.gate.near img{filter:drop-shadow(0 8px 16px rgba(0,0,0,.7)) drop-shadow(0 0 38px rgba(40,200,165,.85)) brightness(1.12)}
+.kc.soc{--glow:rgba(95,211,224,.6)}
+.kc.soc.near img{filter:drop-shadow(0 8px 16px rgba(0,0,0,.7)) drop-shadow(0 0 38px rgba(95,211,224,.85)) brightness(1.12)}
 .whisper.burn{color:#ffc58a;text-shadow:0 0 12px rgba(255,100,20,.9)}
 .kc.key{--aura:28px}
 .kc:focus-visible{outline:1px solid var(--accent);outline-offset:8px}
@@ -453,27 +403,6 @@ footer .shell>:last-child{text-align:right}
         </a>
       </li>
     </ul>
-
-    <section class="coord rise" style="--d:1.48s" aria-label="Client work: SOCOSIG">
-      <button class="seal" id="seal" type="button" aria-expanded="false" aria-controls="coordDoors" aria-describedby="sealHint">
-        <svg viewBox="0 0 120 120" aria-hidden="true">
-          <circle class="s-out" cx="60" cy="60" r="57"/>
-          <circle class="s-trk" cx="60" cy="60" r="49"/>
-          <circle class="s-prg" cx="60" cy="60" r="49" pathLength="1" transform="rotate(-90 60 60)"/>
-          <g class="s-gl"><circle class="s-l" cx="52" cy="60" r="17"/><circle class="s-r" cx="68" cy="60" r="17"/></g>
-        </svg>
-        <span class="s-lbl">Coordination</span>
-        <span class="s-hint" id="sealHint">Press and hold</span>
-      </button>
-      <div class="cdoor" id="coordDoors">
-        
-        <a class="cbtn cell work-btn" href="/socosig/" aria-label="SOCOSIG website, preview">
-          <span class="gold-mark socosig-mark" aria-hidden="true"></span>
-          <small>SOCOSIG</small>
-          <em>Client work · preview</em>
-        </a>
-      </div>
-    </section>
 
   </div>
 </main>
@@ -587,45 +516,6 @@ function frame(now){
 requestAnimationFrame(frame);
 })();
 </script>
-<script>
-/* Seal: press and hold to open the client-work door.
-   Keyboard (Enter/Space) and assistive-technology clicks open it at once; a quick tap shows the hint. */
-(function(){
-  var seal=document.getElementById('seal'),doors=document.getElementById('coordDoors'),hint=document.getElementById('sealHint');
-  if(!seal||!doors)return;
-  var HOLD=750,t=null,down=false,opened=false;
-  seal.style.setProperty('--hold',HOLD+'ms');
-  function store(){try{sessionStorage.setItem('sol-coord','1')}catch(e){}}
-  function open(instant){
-    if(opened)return;opened=true;clearTimeout(t);down=false;
-    seal.classList.remove('holding');seal.setAttribute('aria-expanded','true');store();
-    if(instant){seal.classList.add('gone');doors.classList.add('open','still');return}
-    seal.classList.add('done');
-    try{navigator.vibrate&&navigator.vibrate(12)}catch(e){}
-    setTimeout(function(){seal.classList.add('gone');doors.classList.add('open');
-      var first=doors.querySelector('a');if(first&&document.activeElement===seal)first.focus({preventScroll:true})},520);
-  }
-  function cancel(){if(!down)return;down=false;clearTimeout(t);seal.classList.remove('holding')}
-  var held=false;
-  seal.addEventListener('pointerdown',function(e){
-    if(opened||e.button>0)return;down=true;held=true;seal.classList.remove('nudge');
-    try{seal.setPointerCapture(e.pointerId)}catch(err){}
-    void seal.offsetWidth;seal.classList.add('holding');
-    t=setTimeout(function(){open(false)},HOLD);
-  });
-  seal.addEventListener('pointerup',function(){if(down&&!opened){cancel();seal.classList.add('nudge');hint.textContent='Keep holding'}});
-  seal.addEventListener('pointercancel',cancel);seal.addEventListener('lostpointercapture',cancel);
-  seal.addEventListener('contextmenu',function(e){e.preventDefault()});
-  seal.addEventListener('click',function(e){
-    if(opened)return;
-    if(held){held=false;return}           /* pointer users: the hold decides */
-    open(false);                           /* keyboard and screen readers: open at once */
-  });
-  seal.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();held=false;open(false)}});
-  seal.addEventListener('animationend',function(){seal.classList.remove('nudge')});
-  try{if(sessionStorage.getItem('sol-coord')==='1')open(true)}catch(e){}
-})();
-</script>
 <div class="coinlayer" id="coinlayer"><canvas id="sparks"></canvas></div>
 <script>
 /* Kelley coins. Every 11 seconds the sun lets a coin go, chosen at random from Kelley's 22.
@@ -635,6 +525,7 @@ requestAnimationFrame(frame);
    UNDAC, in blue enamel and struck with the map of Kenya, opens the UNDAC Induction Course 2026 page (password protected). Add ?coins=undac to release it at once.
    UNDAC again, in blue enamel and struck with a field tent, opens the UNDAC partner camp (password protected). Add ?coins=camp to release it at once.
    RB/ERS, in teal enamel and struck with a gateway arch, opens the RB/ERS Knowledge Gateway prototype (password protected). Add ?coins=gateway to release it at once.
+   SOCOSIG, in navy enamel and struck with the SOCOSIG emblem, opens the SOCOSIG website preview at /socosig/. Add ?coins=socosig to release it at once.
    Touching any other coin only whispers its name. Add ?coins=now to the address to release both keys at once. */
 (() => {
   const layer = document.getElementById('coinlayer'), cv = document.getElementById('sparks'), cx = cv.getContext('2d');
@@ -649,8 +540,9 @@ requestAnimationFrame(frame);
   const UNDAC = { file: 'k-undac', name: 'UNDAC', num: 'MMXXVI', href: '/sol/undac/kenya-2026/', undac: true, label: 'Blue coin with the map of Kenya: UNDAC Induction Course 2026' };
   const CAMP = { file: 'k-undac-camp', name: 'UNDAC', num: 'XII', href: '/sol/undac/partner-camp/', undac: true, label: 'Blue coin with a field tent: UNDAC partner camp' };
   const GATE = { file: 'k-gateway', name: 'RB/ERS', num: 'MMXXVI', href: '/sol/undac/rb-ers/', gate: true, label: 'Teal coin with a gateway arch: RB/ERS Knowledge Gateway, prototype (password protected)' };
+  const SOC = { file: 'k-socosig', name: 'SOCOSIG', num: 'MMXVII', href: '/socosig/', soc: true, label: 'Navy coin with the SOCOSIG emblem: SOCOSIG website, preview' };
   const DECOYS = K.filter(k => k[0] !== 'k11-M' && k[0] !== 'k07-GJ' && k[0] !== 'k17-S').map(k => ({ file: k[0], name: k[2], num: k[3], label: 'Coin ' + k[2] }));
-  [GOLD, SILVER, BURN, UNDAC, CAMP, GATE].forEach(c => { const i = new Image(); i.src = SRC(c.file); });
+  [GOLD, SILVER, BURN, UNDAC, CAMP, GATE, SOC].forEach(c => { const i = new Image(); i.src = SRC(c.file); });
 
   let W = 0, H = 0, dpr = 1;
   const size = () => { dpr = Math.min(2, devicePixelRatio || 1); W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; };
@@ -659,7 +551,7 @@ requestAnimationFrame(frame);
   const coins = [], sparks = [], ptr = { x: -1e4, y: -1e4 };
   addEventListener('pointermove', e => { ptr.x = e.clientX; ptr.y = e.clientY; }, { passive: true });
   addEventListener('pointerdown', e => { ptr.x = e.clientX; ptr.y = e.clientY; }, { passive: true });
-  let running = false, last = 0, sinceGold = 0, sinceSilver = 0, sinceBurn = 1, sinceUndac = 2, sinceCamp = 2, sinceGate = 4;
+  let running = false, last = 0, sinceGold = 0, sinceSilver = 0, sinceBurn = 1, sinceUndac = 2, sinceCamp = 2, sinceGate = 4, sinceSoc = 3;
 
   function origin() {
     const b = emblem && emblem.getBoundingClientRect();
@@ -674,11 +566,11 @@ requestAnimationFrame(frame);
     wake();
   }
   function release(c, opts = {}) {
-    const o = origin(), key = c === GOLD || c === SILVER || c === BURN || c === UNDAC || c === CAMP || c === GATE;
+    const o = origin(), key = c === GOLD || c === SILVER || c === BURN || c === UNDAC || c === CAMP || c === GATE || c === SOC;
     const far = !key && Math.random() < .45;
     const s = key ? (small() ? 84 : 100) : (far ? 34 + Math.random() * 16 : 50 + Math.random() * 22) * (small() ? .85 : 1);
     const el = document.createElement('a');
-    el.className = 'kc' + (key ? ' key' : '') + (c.silver ? ' silver' : '') + (c.burn ? ' burn' : '') + (c.undac ? ' undac' : '') + (c.gate ? ' gate' : '') + (far ? ' far' : '');
+    el.className = 'kc' + (key ? ' key' : '') + (c.silver ? ' silver' : '') + (c.burn ? ' burn' : '') + (c.undac ? ' undac' : '') + (c.gate ? ' gate' : '') + (c.soc ? ' soc' : '') + (far ? ' far' : '');
     el.href = c.href || '#';
     el.setAttribute('aria-label', c.label);
     if (!key) el.tabIndex = -1;
@@ -718,7 +610,7 @@ requestAnimationFrame(frame);
   }
   function remove(coin) { coin.el.remove(); const i = coins.indexOf(coin); if (i >= 0) coins.splice(i, 1); }
   function pick() {                                       // returns the coins for this beat
-    sinceGold++; sinceSilver++; sinceBurn++; sinceUndac++; sinceCamp++; sinceGate++;
+    sinceGold++; sinceSilver++; sinceBurn++; sinceUndac++; sinceCamp++; sinceGate++; sinceSoc++;
     const out = [];
     if (sinceGold >= MAX_GAP) { sinceGold = 0; out.push(GOLD); }
     if (sinceSilver >= MAX_GAP) { sinceSilver = 0; out.push(SILVER); }
@@ -726,14 +618,16 @@ requestAnimationFrame(frame);
     if (sinceUndac >= MAX_GAP && out.length < 2) { sinceUndac = 0; out.push(UNDAC); }
     if (sinceCamp >= MAX_GAP && out.length < 3) { sinceCamp = 0; out.push(CAMP); }
     if (sinceGate >= MAX_GAP + 1 && out.length < 3) { sinceGate = 0; out.push(GATE); }
+    if (sinceSoc >= MAX_GAP + 1 && out.length < 3) { sinceSoc = 0; out.push(SOC); }
     if (out.length) return out;
     const r = Math.random();
-    if (r < .12) { sinceGold = 0; return [GOLD]; }
-    if (r < .24) { sinceSilver = 0; return [SILVER]; }
-    if (r < .36) { sinceBurn = 0; return [BURN]; }
-    if (r < .48) { sinceUndac = 0; return [UNDAC]; }
-    if (r < .6) { sinceCamp = 0; return [CAMP]; }
-    if (r < .72) { sinceGate = 0; return [GATE]; }
+    if (r < .1) { sinceGold = 0; return [GOLD]; }
+    if (r < .2) { sinceSilver = 0; return [SILVER]; }
+    if (r < .3) { sinceBurn = 0; return [BURN]; }
+    if (r < .4) { sinceUndac = 0; return [UNDAC]; }
+    if (r < .5) { sinceCamp = 0; return [CAMP]; }
+    if (r < .6) { sinceGate = 0; return [GATE]; }
+    if (r < .7) { sinceSoc = 0; return [SOC]; }
     return [DECOYS[(Math.random() * DECOYS.length) | 0]];
   }
   function drop() {
@@ -790,12 +684,13 @@ requestAnimationFrame(frame);
     if (coins.length || sparks.length) requestAnimationFrame(step); else { running = false; cx.clearRect(0, 0, W, H); }
   }
 
-  if (/[?&]coins=now/.test(location.search)) { setTimeout(() => release(GOLD, { dir: -1 }), 900); setTimeout(() => release(SILVER, { dir: 1 }), 1900); setTimeout(() => release(BURN, { dir: -1 }), 2900); setTimeout(() => release(UNDAC, { dir: 1 }), 3900); setTimeout(() => release(CAMP, { dir: -1 }), 4900); setTimeout(() => release(GATE, { dir: 1 }), 5900); }
+  if (/[?&]coins=now/.test(location.search)) { setTimeout(() => release(GOLD, { dir: -1 }), 900); setTimeout(() => release(SILVER, { dir: 1 }), 1900); setTimeout(() => release(BURN, { dir: -1 }), 2900); setTimeout(() => release(UNDAC, { dir: 1 }), 3900); setTimeout(() => release(CAMP, { dir: -1 }), 4900); setTimeout(() => release(GATE, { dir: 1 }), 5900); setTimeout(() => release(SOC, { dir: -1 }), 6900); }
   if (/[?&]coins=undac/.test(location.search)) { setTimeout(() => { sinceUndac = 0; release(UNDAC); }, 900); }
+  if (/[?&]coins=socosig/.test(location.search)) { setTimeout(() => { sinceSoc = 0; release(SOC); }, 900); }
   if (/[?&]coins=gateway/.test(location.search)) { setTimeout(() => { sinceGate = 0; release(GATE); }, 900); }
   if (/[?&]coins=camp/.test(location.search)) { setTimeout(() => { sinceCamp = 0; release(CAMP); }, 900); }
   if (/[?&]coins=sog/.test(location.search)) { setTimeout(() => { sinceBurn = 0; release(BURN); }, 900); }
-  setTimeout(() => { if (!/[?&]coins=(now|sog|undac|camp|gateway)/.test(location.search)) { const r = Math.random(), f = r < 1 / 3 ? GOLD : r < 2 / 3 ? SILVER : BURN; if (f === GOLD) sinceGold = 0; else if (f === SILVER) sinceSilver = 0; else sinceBurn = 0; release(f); } }, 5000);
+  setTimeout(() => { if (!/[?&]coins=(now|sog|undac|camp|gateway|socosig)/.test(location.search)) { const r = Math.random(), f = r < 1 / 3 ? GOLD : r < 2 / 3 ? SILVER : BURN; if (f === GOLD) sinceGold = 0; else if (f === SILVER) sinceSilver = 0; else sinceBurn = 0; release(f); } }, 5000);
   setInterval(drop, EVERY);
 
   /* the emblem leans gently toward the pointer */
