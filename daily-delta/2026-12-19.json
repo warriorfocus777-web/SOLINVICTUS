@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-19",
+  "candidates": [
+    {
+      "title": "AP: Police in Haiti Tout Victories Against Gangs as Human Rights Concerns Escalate",
+      "originator": "PNH spokesman Michel-Ange Louis Jeune (Thursday 17.12.2026 statement); Salvadoran President Nayib Bukele (same-day statement naming the dead); analyst Romain Le Cour, Global Initiative Against Transnational Organized Crime",
+      "publisher": "Associated Press (via ABC News)",
+      "date": "17.12.2026",
+      "url": "https://abcnews.com/International/wireStory/police-haiti-tout-victories-gangs-human-rights-concerns-139018852",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre7", "cadre509"],
+      "cell_hint": ["pnh_operations", "foreign_force_role", "casualty"],
+      "why_new": "First AP wire carrying PNH's own operational tally for the current nationwide push, not previously staged: more than 2,700 arrests since September, at least 31 large-scale anti-gang operations, and 6,000+ patrols across Port-au-Prince, Grand'Anse 'and beyond,' plus spokesman Louis Jeune's claim that 'dozens of suspected gang members' have been killed as forces try to hold retaken communities (distinct from, and not a breakdown of, BINUH's already-staged 297-killed Carrefour figure). Also the first staged identification of the three Salvadoran soldiers killed 15.12 (already staged as an unnamed casualty event on 2026-12-16.json): Sub-Sgt. Fernando José Cruz Linares, and soldiers Yoni Alfredo García García and Julio César Ordoñez Rivas, named by Bukele, who announced a $1 million family fund ($200,000 immediate per family, remainder monthly) and said any soldier who wants to leave Haiti 'will not have to justify their decision, nor will they be sanctioned for it.' Also newly stages: Vectus Global (Erik Prince's private security firm) named alongside PNH/Salvadoran forces as 'under scrutiny' from the UN and rights experts over the Carrefour operation; a UN figure of 30,000+ people fled the capital since 30.11 (distinct scope from the already-staged 16,000 Carrefour-specific displacement figure); ~90% of capital-area schools closed as of 14.12, affecting 127,000+ children and 4,200 teachers; barge evacuations from Carrefour to Léogâne; a nationwide displacement figure of 1.5 million; and analyst Le Cour's on-record caution that reintegration/DDR steps for departing gang members are 'not clearly defined.' None of these specific figures, names, or quotes appear in any staged file or desk ledger."
+    },
+    {
+      "title": "OHCHR: Türk Decries High Death Toll in Haiti Anti-Gang Operation, Cites Legal Standards and Calls for Arms-Embargo Enforcement",
+      "originator": "Volker Türk, UN High Commissioner for Human Rights (press release, 15.12.2026, Geneva)",
+      "publisher": "OHCHR",
+      "date": "15.12.2026",
+      "url": "https://www.ohchr.org/en/press-releases/2026/12/haiti-turk-decries-high-death-toll-operation-against-gangs-and-abuses-gangs",
+      "lang": "en",
+      "desk_hint": ["cadre509", "cadre22", "cadre7"],
+      "cell_hint": ["casualty", "pnh_accountability", "foreign_force_role"],
+      "why_new": "The primary UN source behind the already-staged 297-killed/150-injured Carrefour figure (02-10.12, staged via a secondary Rio Times recap on 2026-12-16.json); this original press release carries specifics not in that recap: it frames the operation under international-law standards of legality, necessity, proportionality, precaution and accountability, and states lethal force 'may only be used when strictly unavoidable to protect life'; it describes the methods used for the first time in a primary source -- 'both ground and aerial operations,' including helicopter gunfire and armed drones -- and names the operation's legal basis as a 'bilateral agreement' between Haiti and El Salvador for the Salvadoran military's role, alongside PNH specialized units and 'a private military company' (not named -- AP/Latin Times separately identify this as Vectus Global, staged in the companion AP-wire entry above). Also calls explicitly for 'full enforcement of the Security Council sanctions, including the arms embargo' and accountability for those who 'finance, facilitate and benefit from criminal networks' -- a Security-Council-enforcement angle not present in any staged file. Confirms the 16,000-displaced-from-Carrefour figure as of 13.12 as sourced to UN estimates cited in Türk's own statement, and that gangs controlled Carrefour 'since 2024' and forcibly recruited residents, including children, to build barricades or confront security forces."
+    },
+    {
+      "title": "OCID Watchdog: Gangs Weigh on 33 of 43 Monitored Towns Ahead of Haiti's Vote; CEP Administration Head Replaced",
+      "originator": "OCID (Citoyen Observatoire pour l'Institutionnalisation de la Démocratie -- a consortium of Initiative de la Société Civile, Centre Ecuménique des Droits Humains, JURIMÉDIA), communiqué dated 15.12.2026; Haitian cabinet (17.12.2026 administrative appointment, noted separately by the outlet)",
+      "publisher": "The Rio Times",
+      "date": "18.12.2026",
+      "url": "https://www.riotimesonline.com/haiti-watchdog-election-offices-empty-gangs-december-2026/",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["election", "political-authority"],
+      "why_new": "First staged instance of a civil-society field audit of election infrastructure: OCID monitors visited 153 CEP structures (10 departmental offices, 49 communal offices, 94 voter-registration offices) across 43 communes in all ten departments between 20.10 and 14.11.2026, finding 144/153 (94%) open but 55 (~36%) with no visitors, citing premises/equipment/staffing problems (examples: a registration office under a tree in Miragoâne, one in a corridor in Port-au-Prince). Headline finding not previously staged: armed-group influence on political activity reported in 33 of 43 communes (77%), at medium-or-high level in 11, with all seven observed Artibonite communes affected and risks also flagged in Tabarre and Cité Soleil -- plus secondary OCID findings that local electoral-structure functioning is compromised (medium/high level) in 27 of 43 communes and party activity depressed in 16. OCID calls for protective measures prioritizing Artibonite and the capital region, full CEP office staffing, and civic education. Separately, and not mentioned in OCID's communiqué per the outlet, the cabinet replaced the CEP's director of administration on 17.12.2026, naming Élysé Colagène in place of Uder Antoine -- a political-authority/CEP-leadership change not in any staged file or desk ledger. CAVEAT: outlet discloses the piece as produced by its 'automated AI newsroom'; neither the underlying OCID communiqué (available in French via haitilibre.com/rezonodwes.com per the article) nor the cabinet appointment has been independently fetched/verified."
+    }
+  ]
+}
