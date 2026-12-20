@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-20",
+  "candidates": [
+    {
+      "title": "Bangladesh, Haiti Sign Status Protections Agreement to Facilitate GSF Operations",
+      "originator": "Ambassador Shanchita Haque, Charg\u00e9 d'Affaires, Bangladesh Permanent Mission to the UN; Ambassador Pierre Ericq Pierre, Haiti's Permanent Representative to the UN (agreement signed in New York)",
+      "publisher": "The Daily Times of Bangladesh (tob.news)",
+      "date": "19.12.2026",
+      "url": "https://tob.news/bangladesh-haiti-sign-deal-to-facilitate-gsf-operations-in-haiti/",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre22", "cadre509"],
+      "cell_hint": ["command", "foreign_force_role", "gsf_strength"],
+      "why_new": "First staged instance of a bilateral legal instrument for a specific GSF troop-contributing country: a 'Status Protections Agreement' signed in New York defining 'the legal status, privileges and immunities of GSF personnel along with the terms and conditions governing their operations in Haiti' for the Bangladesh contingent, framed as facilitating 'the urgent deployment of the GSF to support the Haitian National Police (HNP) and the Armed Forces of Haiti (FAd'H)' (Haque, quoted). States the agreement 'will facilitate the participation of more than 1,500 personnel from the Bangladesh Armed Forces and Police in the operations of the GSF' -- a specific troop-commitment figure for Bangladesh not found in any staged file or desk ledger (existing records track only an initial ~50-person Bangladeshi advance team from mid-October and references UNGA pledges of up to 1,600, but not this named legal instrument or the 1,500+ operational figure tied to it). Cites UNSC Resolution 2793 (2025) as the GSF's authorizing basis. No casualty or election content. Not independently corroborated beyond this outlet; the signatory's exact title (Charg\u00e9 d'Affaires vs. Ambassador) is inconsistent within the source article itself."
+    },
+    {
+      "title": "NY Carib News: 31 of 33 Registered Presidential Hopefuls Submit Documents; Revised CEP Calendar Sets 26.12 Preliminary List, 18.01.2027 Final List",
+      "originator": "Provisional Electoral Council (CEP) process reporting, via Le Nouvelliste (11.12.2026), relayed by NY Carib News",
+      "publisher": "NY Carib News",
+      "date": "14.12.2026",
+      "url": "https://nycaribnews.com/haiti-31-candidates-submitted-to-run-for-president/",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["election", null],
+      "why_new": "Reports a document-submission milestone and calendar detail not previously staged: of the 33 individuals on the CEP's preliminary presidential registry (already known), 31 submitted the required supporting documents by the extended 10.12.2026 filing deadline (two registered hopefuls did not file in time); only 3 of the 33 are women. Names confirmed among the filers include Michel Martelly, Jocelerme Privert, Marie \u00c9tienne Martine Mo\u00efse and Garry Bodeau -- none of these specific individual confirmations appear in any staged file. New calendar specifics not found in any desk ledger or staged file: CEP is slated to publish its preliminary candidate list on 26.12.2026, with an objections/appeals period after, and a final list on 18.01.2027 (desk records currently show an earlier-cycle final-list date of 11.01.2027, so this appears to be a further calendar revision -- the discrepancy between 11.01 and 18.01 is unreconciled and flagged for the desk, not resolved here). First round (18.07.2027) and second round (04.10.2027) dates match what is already on record. CAVEAT: this outlet's article itself could not be independently re-verified (robots.txt blocked a direct fetch of it in this run); it cites Le Nouvelliste's 11.12.2026 reporting as its primary source, which has not been separately confirmed here."
+    }
+  ]
+}
