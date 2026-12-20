@@ -1,0 +1,22 @@
+{
+ "name": "SOCOSIG",
+ "short_name": "SOCOSIG",
+ "lang": "fr",
+ "start_url": "../",
+ "scope": "../",
+ "display": "browser",
+ "background_color": "#0A1E2B",
+ "theme_color": "#0A1E2B",
+ "icons": [
+  {
+   "src": "img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "img/apple-touch-icon.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  }
+ ]
+}
