@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-21",
+  "candidates": [
+    {
+      "title": "Sécurité : la PNH renforce son dispositif sur le pont de Tabarre",
+      "originator": "Police Nationale d'Haïti (PNH)",
+      "publisher": "Le Nouvelliste",
+      "date": "16.12.2026",
+      "url": "https://lenouvelliste.com/article/274969/securite-la-pnh-renforce-son-dispositif-sur-le-pont-de-tabarre",
+      "lang": "fr",
+      "desk_hint": ["cadre22"],
+      "cell_hint": ["pnh_posture"],
+      "why_new": "PNH redeployment to secure the Tabarre bridge corridor; not yet reflected in the PNH role allocation on desk22. Exact date approximate (appeared undated in a most-read sidebar)."
+    },
+    {
+      "title": "Élections : la Commission de Venise juge justifiable l'inéligibilité sans condamnation pénale des sanctionnés",
+      "originator": "Venice Commission (Council of Europe)",
+      "publisher": "Le Nouvelliste",
+      "date": "16.12.2026",
+      "url": "https://lenouvelliste.com/article/274997/elections-la-commission-de-venise-juge-justifiable-lineligibilite-sans-condamnation-penale-des-sanctionnes",
+      "lang": "fr",
+      "desk_hint": ["cadre509"],
+      "cell_hint": ["authority"],
+      "why_new": "International legal body opinion on barring sanctioned individuals from candidacy without a criminal conviction — bears on the political-authority-instruments cell."
+    },
+    {
+      "title": "Les USA encouragent le gouvernement haïtien à mettre en œuvre les mesures prévues par le régime de sanctions",
+      "originator": "US government (State Dept./Treasury OFAC sanctions regime)",
+      "publisher": "Le Nouvelliste",
+      "date": "16.12.2026",
+      "url": "https://lenouvelliste.com/article/275010/les-usa-encouragent-le-gouvernement-haitien-a-mettre-en-uvre-les-mesures-prevues-par-le-regime-de-sanctions",
+      "lang": "fr",
+      "desk_hint": ["cadre509"],
+      "cell_hint": ["authority"],
+      "why_new": "US pressure on Haiti to implement its own sanctions-regime measures — a political-authority-instruments development not yet staged."
+    },
+    {
+      "title": "Sécurité, élections : Albert Ramdin évoque l'appui de l'OEA à Haïti",
+      "originator": "Albert Ramdin, OAS Secretary General",
+      "publisher": "Le Nouvelliste",
+      "date": "16.12.2026",
+      "url": "https://lenouvelliste.com/article/275025/securite-elections-albert-ramdin-evoque-lappui-de-loea-a-haiti",
+      "lang": "fr",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["endstate", "election"],
+      "why_new": "OAS chief statement on security/election support to Haiti — not yet staged; relevant to end-state and election-condition tracking."
+    },
+    {
+      "title": "Carrefour : les opérations se poursuivent et la réponse humanitaire va s'améliorer, selon les autorités haïtiennes",
+      "originator": "Haitian government authorities",
+      "publisher": "Le Nouvelliste",
+      "date": "16.12.2026",
+      "url": "https://lenouvelliste.com/article/275026/carrefour-les-operations-se-poursuivent-et-la-reponse-humanitaire-va-sameliorer-selon-les-autorites-haitiennes",
+      "lang": "fr",
+      "desk_hint": ["cadre7"],
+      "cell_hint": ["endstate"],
+      "why_new": "Government follow-up on the Carrefour anti-gang operation's status and humanitarian response, distinct from the casualty-toll reporting already staged for this operation (2026-12-19 OHCHR item)."
+    },
+    {
+      "title": "Coopération : un programme de formation de 600 militaires haïtiens par an proposé par le Salvador",
+      "originator": "Government of El Salvador",
+      "publisher": "Le Nouvelliste",
+      "date": "18.12.2026",
+      "url": "https://lenouvelliste.com/article/275031/cooperation-un-programme-de-formation-de-600-militaires-haitiens-par-an-propose-par-le-salvador",
+      "lang": "fr",
+      "desk_hint": ["cadre22", "cadre7"],
+      "cell_hint": ["fadh_role", "endstate"],
+      "why_new": "New bilateral offer to train 600 FAdH soldiers/year — bears on FAdH's security-function role and the foreign-force relationship/end-state track."
+    },
+    {
+      "title": "Bukele annonce un million de dollars pour les familles des trois militaires tués en Haïti",
+      "originator": "Nayib Bukele, President of El Salvador",
+      "publisher": "Le Nouvelliste",
+      "date": "17.12.2026",
+      "url": "https://lenouvelliste.com/article/275049/bukele-annonce-un-million-de-dollars-pour-les-familles-des-trois-militaires-tues-en-haiti",
+      "lang": "fr",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["gsf", "casualty"],
+      "why_new": "Follow-up compensation announcement tied to the 3 Salvadoran soldiers killed (already staged 2026-12-16) — new development, not the original casualty report itself."
+    },
+    {
+      "title": "Arrestations, saisies d'armes et bandits tués : la PNH présente son bilan des trois derniers mois",
+      "originator": "Police Nationale d'Haïti (PNH)",
+      "publisher": "Le Nouvelliste",
+      "date": "17.12.2026",
+      "url": "https://lenouvelliste.com/article/275060/arrestations-saisies-darmes-et-bandits-tues-la-pnh-presente-son-bilan-des-trois-derniers-mois",
+      "lang": "fr",
+      "desk_hint": ["cadre22", "cadre509"],
+      "cell_hint": ["pnh_posture", "pnh"],
+      "why_new": "PNH's own three-month self-reported tally of arrests, weapons seized and gang members killed — a PNH-accountability data point not yet staged."
+    },
+    {
+      "title": "Un chef de gang de l'aire métropolitaine entre en contact avec la CNDDR",
+      "originator": "CNDDR (national DDR commission)",
+      "publisher": "Le Nouvelliste",
+      "date": "17.12.2026",
+      "url": "https://lenouvelliste.com/article/275061/un-chef-de-gang-de-laire-metropolitaine-entre-en-contact-avec-la-cnddr",
+      "lang": "fr",
+      "desk_hint": ["cadre22", "cadre7"],
+      "cell_hint": ["endstate", null],
+      "why_new": "First reported contact by a metro-area gang leader with the disarmament/DDR commission — potentially an early end-state/demobilization signal."
+    },
+    {
+      "title": "Alix Didier Fils-Aimé promet les conditions sécuritaires nécessaires à la tenue des élections en 2027",
+      "originator": "PM Alix Didier Fils-Aimé",
+      "publisher": "Le Nouvelliste",
+      "date": "17.12.2026",
+      "url": "https://lenouvelliste.com/article/275062/alix-didier-fils-aime-promet-les-conditions-securitaires-necessaires-a-la-tenue-des-elections-en-2027",
+      "lang": "fr",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["election", "election"],
+      "why_new": "PM's own commitment on security conditions for 2027 elections — distinct from the opposition-party demand already staged (2026-12-18 EDE item); an election-condition-movement data point."
+    },
+    {
+      "title": "Albert Ramdin demande d'accélérer la lutte contre les gangs et condamne les menaces de violence électorale",
+      "originator": "Albert Ramdin, OAS Secretary General",
+      "publisher": "Le Nouvelliste",
+      "date": "18.12.2026",
+      "url": "https://lenouvelliste.com/article/275065/albert-ramdin-demande-daccelerer-la-lutte-contre-les-gangs-et-condamne-les-menaces-de-violence-electorale",
+      "lang": "fr",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["endstate", "election"],
+      "why_new": "Follow-up OAS statement specifically condemning electoral-violence threats — new angle beyond the general support statement of 2026-12-16."
+    },
+    {
+      "title": "Le ministère de la Défense et l'ILAPS signent un accord pour moderniser les FAd'H",
+      "originator": "Ministère de la Défense / ILAPS",
+      "publisher": "Le Nouvelliste",
+      "date": "18.12.2026",
+      "url": "https://lenouvelliste.com/article/275071/le-ministere-de-la-defense-et-lilaps-signent-un-accord-pour-moderniser-les-fadh",
+      "lang": "fr",
+      "desk_hint": ["cadre22"],
+      "cell_hint": ["fadh_role"],
+      "why_new": "New institutional agreement to modernize the FAd'H — bears directly on FAdH's security-function role allocation."
+    },
+    {
+      "title": "Du maintien de la paix à l'aide sécuritaire : le parcours croisé d'Haïti et d'El Salvador",
+      "originator": "Monesty Junior Fanfil (analysis), citing Reuters reporting on command arrangements and HRW",
+      "publisher": "Le Nouvelliste",
+      "date": "18.12.2026",
+      "url": "https://lenouvelliste.com/article/275080/du-maintien-de-la-paix-a-laide-securitaire-le-parcours-croise-dhaiti-et-del-salvador",
+      "lang": "fr",
+      "desk_hint": ["cadre7"],
+      "cell_hint": ["command"],
+      "why_new": "Analysis piece citing Reuters reporting on command-arrangement concerns around the Salvadoran/GSF deployment — flags possible command-clarity material worth checking against primary Reuters sourcing."
+    },
+    {
+      "title": "MSF alerte sur la dégradation de la situation sécuritaire et sanitaire à Carrefour",
+      "originator": "Médecins Sans Frontières (MSF), via Maxime Seaynaeve",
+      "publisher": "Le Nouvelliste",
+      "date": "18.12.2026",
+      "url": "https://lenouvelliste.com/article/275092/msf-alerte-sur-la-degradation-de-la-situation-securitaire-et-sanitaire-a-carrefour",
+      "lang": "fr",
+      "desk_hint": ["cadre7"],
+      "cell_hint": ["endstate"],
+      "why_new": "New NGO statement (MSF) on deteriorating conditions in Carrefour and suspension of its emergency centre since 28 Nov — independent corroboration of the operation's humanitarian impact."
+    },
+    {
+      "title": "La crise humanitaire aggravée par les violences des gangs, selon Tom Fletcher",
+      "originator": "Tom Fletcher, UN Emergency Relief Coordinator (via UNSG spokesperson Stéphane Dujarric)",
+      "publisher": "Le Nouvelliste",
+      "date": "18.12.2026",
+      "url": "https://lenouvelliste.com/article/275093/la-crise-humanitaire-aggravee-par-les-violences-des-gangs-selon-tom-fletcher",
+      "lang": "fr",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["endstate", "casualty"],
+      "why_new": "UN emergency relief coordinator cites 30,000+ displaced from Carrefour in two weeks — a new displacement figure tied to the ongoing operation, via a 18 Dec UN press briefing."
+    },
+    {
+      "title": "Le décret sur la Haute Cour de Justice peut sanctuariser la corruption, déplore Me Jean Joseph Exumé",
+      "originator": "Me Jean Joseph Exumé (legal commentator)",
+      "publisher": "Le Nouvelliste",
+      "date": "18.12.2026",
+      "url": "https://lenouvelliste.com/article/275101/le-decret-sur-la-haute-cour-de-justice-peut-sanctuariser-la-corruption-deplore-me-jean-joseph-exume",
+      "lang": "fr",
+      "desk_hint": ["cadre509"],
+      "cell_hint": ["authority"],
+      "why_new": "New decree on the High Court of Justice criticized as unconstitutional/corruption-shielding by a legal expert — a political-authority-instruments development."
+    }
+  ]
+}
