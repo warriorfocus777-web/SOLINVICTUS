@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-22",
+  "candidates": [
+    {
+      "title": "Sud-Est : cinq individus arrêtés pour leurs liens présumés avec des gangs à Croix-des-Bouquets",
+      "originator": "Police Nationale d'Haïti (PNH)",
+      "publisher": "Le Nouvelliste",
+      "date": "21.12.2026",
+      "url": "https://lenouvelliste.com/article/275111/sud-est-cinq-individus-arretes-pour-leurs-liens-presumes-avec-des-gangs-a-croix-des-bouquets",
+      "lang": "fr",
+      "desk_hint": ["cadre22"],
+      "cell_hint": ["pnh_posture"],
+      "why_new": "PNH announcement (Sunday 20.12) of five named arrests in Sud-Est for alleged gang links tied to Croix-des-Bouquets (Ledoit Brevil, Bernadette Sanon, Angeline Jean-Baptiste alias Sendy, Lamy Jean-Luc, Edeline Surin alias Meya), with PNH saying it has reinforced tracking of people evading the metropolitan-area operations -- not in any staged file or desk ledger."
+    },
+    {
+      "title": "Más de 300 militares y policías de Bangladés llegan a Haití para reforzar la misión internacional contra las pandillas",
+      "originator": "Gang Suppression Force (GSF) command; flag-raising ceremony statement",
+      "publisher": "Infobae",
+      "date": "22.12.2026",
+      "url": "https://infobae.com/el-salvador/2026/12/22/mas-de-300-militares-y-policias-de-banglades-llegan-a-haiti-para-reforzar-la-mision-internacional-contra-las-pandillas",
+      "lang": "es",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["gsf", null],
+      "why_new": "Reports the arrival of 300+ Bangladeshi military/police in Haiti (flag-raising ceremony, 21.12), and gives a current GSF total-strength figure not previously staged: 'more than 2,200' personnel currently in-country from Chad, Guatemala, Jamaica, Sri Lanka, El Salvador and Bangladesh, with a stated ceiling of up to 5,500 by early 2027 -- a GSF-strength data point for the quarterly record."
+    },
+    {
+      "title": "6 Salvadoran Soldiers Dead in Haiti. The Latest 3 Died in a Gang Clash.",
+      "originator": "Jesse Eusse, citing AFP, Al Jazeera, a Haitian police source, and El Salvador military statements",
+      "publisher": "Latin Post",
+      "date": "20.12.2026",
+      "url": "https://www.latinpost.com/articles/167900/20261220/6-salvadoran-soldiers-dead-haiti-latest-3-died-gang-clash.htm",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["command", "casualty"],
+      "why_new": "Adds detail not in any staged file on the already-known 15.12 killing of 3 Salvadoran soldiers: an anonymous Haitian police source telling AFP the men were killed by snipers in Carrefour while repairing a tire on their armored vehicle (vs. the army's own account of a 'raid' with no location given), 2 additional wounded in that clash, and a combined-mission toll of 6 Salvadoran dead once the 20.11 accidental-explosion deaths are added. Also flags a command-clarity point not previously staged: the article states most Salvadoran troops operate outside the Gang Suppression Force's own command and reporting structure, and that the Haiti-El Salvador bilateral agreement governing their presence has not been published. Also notes Haiti wants the Salvadoran deployment extended, while El Salvador says its troops will leave once four still-missing technicians are found."
+    },
+    {
+      "title": "Uder Antoine remplacé par Élysé Colagène à la direction générale du CEP",
+      "originator": "Primature (Council of Ministers communiqué, 17.12.2026); reporter Robenson Geffrard",
+      "publisher": "Le Nouvelliste",
+      "date": "17.12.2026",
+      "url": "https://lenouvelliste.com/article/275068/uder-antoine-remplace-par-elyse-colagene-a-la-direction-generale-du-cep",
+      "lang": "fr",
+      "desk_hint": ["cadre509"],
+      "cell_hint": ["authority"],
+      "why_new": "This is the outlet's own primary-source article (byline Robenson Geffrard) for the CEP director-general replacement already flagged secondhand via a Rio Times recap on 2026-12-19.json; not itself previously staged as a URL. Confirms the appointment came via a Council of Ministers communiqué the evening of Thursday 17.12, that outgoing director Uder Antoine says he learned of his own replacement only from that communiqué, and that the government gave no stated reason. CAVEAT: the new director's name is spelled inconsistently even within Le Nouvelliste's own reporting ('Élysé Colagène' in the article body vs. 'Élysée Collagène' in a photo caption on this piece, and 'Élisée Colagène' in a different 21.12 Le Nouvelliste article) -- flagged for the desk to resolve the correct spelling, not resolved here."
+    },
+    {
+      "title": "Un policier interpellé pour avoir transmis des renseignements à des chefs de gangs, informe Lionel Lazarre",
+      "originator": "Lionel Lazarre, PNH deputy spokesperson (porte-parole adjoint), on Panel Magik, 21.12.2026",
+      "publisher": "Le Nouvelliste",
+      "date": "21.12.2026",
+      "url": "https://lenouvelliste.com/article/275110/un-policier-interpelle-pour-avoir-transmis-des-renseignements-a-des-chefs-de-gangs-informe-lionel-lazarre",
+      "lang": "fr",
+      "desk_hint": ["cadre22", "cadre509"],
+      "cell_hint": ["pnh_accountability", "pnh"],
+      "why_new": "A PNH officer was arrested during the week of 15-21.12 for passing intelligence to gang leaders, per the PNH's own deputy spokesperson, who said the PNH intends to pursue any officer found colluding with gangs -- a new PNH-internal-accountability data point not in any staged file or desk ledger. No officer name, unit, rank or exact arrest date given in this short item."
+    },
+    {
+      "title": "L'OEA remet des équipements de protection individuelle à la PNH et à la FRG",
+      "originator": "Organization of American States (OAS), Department of Public Security, via its official X account; cited support from the US Mission to the OAS / US State Department",
+      "publisher": "Le Nouvelliste",
+      "date": "21.12.2026",
+      "url": "https://lenouvelliste.com/article/275131/loea-remet-des-equipements-de-protection-individuelle-a-la-pnh-et-a-la-frg",
+      "lang": "fr",
+      "desk_hint": ["cadre22", "cadre7"],
+      "cell_hint": ["pnh_posture", "gsf"],
+      "why_new": "New equipment-donation data point not in any staged file: the OAS, with US State Department support, delivered personal protective equipment to the PNH and the 'FRG' (Force de répression des gangs -- the French-language name for the Gang Suppression Force/GSF) -- specifically 325 level-III tactical helmets, 325 level-IIIA tactical vests, 700 level-IV ballistic plates, 225 pairs of knee pads and 325 pairs of boots, per the OAS's own announcement."
+    },
+    {
+      "title": "Élections : le directeur général du CEP évalue les besoins matériels des structures électorales",
+      "originator": "Élysé Colagène, CEP director general (per this article's spelling)",
+      "publisher": "Le Nouvelliste",
+      "date": "21.12.2026",
+      "url": "https://lenouvelliste.com/article/275133/elections-le-directeur-general-du-cep-evalue-les-besoins-materiels-des-structures-electorales",
+      "lang": "fr",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["election", "election"],
+      "why_new": "First staged field activity by the CEP's newly installed director general (appointed 17.12, see companion entry above): a 21.12 visit to two CEP annexes in Pétion-Ville (place Boyer and route de Frères) to assess material/infrastructure needs ahead of anticipated BED/BEC office requirements -- a thin but new election-infrastructure-readiness data point; no figures or quotes given in the source."
+    }
+  ]
+}
