@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-23",
+  "candidates": [
+    {
+      "title": "Haiti Graduates 665 Soldiers, 99 of Them Women: Key Points of the Military Buildup Against Gangs",
+      "originator": "Armed Forces of Haiti (FAd'H) / Ministry of Defense (Mario Andrésol)",
+      "publisher": "Latin Times",
+      "date": "01.12.2026",
+      "url": "https://www.latintimes.com/haiti-army-adds-665-soldiers-15000-troop-goal-602077",
+      "lang": "en",
+      "desk_hint": ["cadre509", "cadre22"],
+      "cell_hint": ["fadh_buildup", "election_calendar"],
+      "why_new": "FAd'H fifth graduating class (665, incl. 99 women) puts active duty at 2,866; defense minister's '15,000 in three years' goal is ambiguous (total vs. additional); two new 700-strong classes slated from Jan 2027; article also states first election round now set for 18 July 2027 — none of this appears in the known-URL set."
+    },
+    {
+      "title": "Haiti Honors Three Fallen Salvadoran Soldiers as Carrefour Offensive Toll Mounts",
+      "originator": "UN Integrated Office in Haiti (reported toll); UN High Commissioner Volker Türk (call for probe); Haitian National Police (tribute)",
+      "publisher": "Latin Times",
+      "date": "17.12.2026",
+      "url": "https://www.latintimes.com/haiti-police-honor-salvadoran-soldiers-carrefour-602946",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["casualties", "command_clarity"],
+      "why_new": "Puts UN-reported Carrefour operation toll at 297 dead / 150 injured (2-10 Dec) with Türk calling for an independent investigation, 16,000+ fled Carrefour and 30,000+ displaced capital-wide in two weeks; states the ~2,000-2,500-strong Salvadoran contingent operates outside the UN-backed GSF under an unpublished bilateral agreement — a command-structure detail not yet staged."
+    },
+    {
+      "title": "Haïti : plus de 200 militaires formés par l'armée française en Martinique depuis 2024",
+      "originator": "French Armed Forces (33e RIMa) / French Embassy in Haiti (Ambassador Antoine Michon)",
+      "publisher": "La Nouvelle Tribune",
+      "date": "19.12.2026",
+      "url": "https://lanouvelletribune.info/2026/12/haiti-plus-de-200-militaires-formes-par-larmee-francaise-en-martinique-depuis-2024/",
+      "lang": "fr",
+      "desk_hint": ["cadre22", "cadre509"],
+      "cell_hint": ["foreign_force_role", null],
+      "why_new": "New FAd'H cohort departed 4 Dec for French-run training in Martinique; reports 200+ Haitian soldiers trained there since the program began ~2024 — first clearly sourced detail on a French military-training role alongside the Salvadoran/GSF foreign-force footprint, relevant to foreign-force allocation tracking."
+    }
+  ]
+}
