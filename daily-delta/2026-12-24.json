@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-24",
+  "candidates": [
+    {
+      "title": "UN, partners launch appeal to support people impacted by violence in Carrefour – Haiti",
+      "originator": "UN OCHA / IOM (humanitarian country team)",
+      "publisher": "Caribbean News Global",
+      "date": "24.12.2026",
+      "url": "https://caribbeannewsglobal.com/un-partners-launch-appeal-to-support-people-impacted-by-violence-in-carrefour-haiti/",
+      "lang": "en",
+      "desk_hint": ["cadre509"],
+      "cell_hint": ["casualty"],
+      "why_new": "Reports OCHA's USD 60.1M Emergency Response Plan (launched 23.12) for 184,000 people affected by the Carrefour offensive; cites IOM figures of ~340,000 needing urgent support and 30,000+ displaced since 30.11, plus ~90% of Carrefour schools closed (127,000 children) — new humanitarian-scale sourcing not yet staged, relevant to the casualty/displacement picture around the Carrefour operation."
+    },
+    {
+      "title": "'Urgent assistance' needed for 340,000 people in Haiti: UN",
+      "originator": "AFP, citing UN OCHA",
+      "publisher": "Yahoo News (AFP wire)",
+      "date": "24.12.2026",
+      "url": "https://www.yahoo.com/news/world/articles/urgent-assistance-needed-340-000-012106493.html",
+      "lang": "en",
+      "desk_hint": ["cadre509"],
+      "cell_hint": ["casualty"],
+      "why_new": "Independent AFP wire write-up of the same OCHA appeal, with added detail not in the OCHA-sourced version: 39,000+ reported fled Carrefour (a higher figure than the 30,000 elsewhere), Carrefour's hospital closed since late November per MSF Haiti coordinator Maxime Seynaeve ('a disaster'), and a restated figure of 2,500+ Salvadoran troops deployed in late October after the missing-airmen ambush — a second, differently-sourced originator for the casualty/displacement cell."
+    },
+    {
+      "title": "Thousands flee by sea as anti-gang assault compounds crisis in Haitian city",
+      "originator": "New York Times (André Paultre, David C. Adams, Frances Robles)",
+      "publisher": "San Juan Daily Star (NYT reprint)",
+      "date": "21.12.2026",
+      "url": "https://www.sanjuandailystar.com/post/thousands-flee-by-sea-as-anti-gang-assault-compounds-crisis-in-haitian-city",
+      "lang": "en",
+      "desk_hint": ["cadre509", "cadre7"],
+      "cell_hint": ["command", "command"],
+      "why_new": "First sourced naming found of Carrefour's controlling gang leader (Christ-Roi Chéry, gang 'Ti Bwa') and a detailed account stating Vectus Global — not the UN-backed GSF — conducted the Carrefour operation alongside PNH and Salvadoran troops (GSF explicitly said not to have taken part); also reports a Dec. 10 boat-capsize death toll (7 dead, including 3 children) during the sea evacuation and ~30,000 fled 'by last Tuesday' — bears directly on the unresolved task-force/GSF command-clarity cell on both desks."
+    }
+  ]
+}
