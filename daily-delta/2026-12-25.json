@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-25",
+  "candidates": [
+    {
+      "title": "293 Salvadoran soldiers deployed in Haiti choose to return to their country, announces Nayib Bukele",
+      "originator": "Nayib Bukele / El Salvador presidency (announced via X)",
+      "publisher": "Le Nouvelliste",
+      "date": "23.12.2026",
+      "url": "https://lenouvelliste.com/en/article/275214/293-salvadoran-soldiers-deployed-in-haiti-choose-to-return-to-their-country-announces-nayib-bukele",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["command", "gsf_strength"],
+      "why_new": "First reported rotation mechanism for the Salvadoran contingent: 293 soldiers returning home voluntarily (no sanction), to be replaced by 293 new volunteers drawn from a pool of 5,000+ — new detail on foreign-force command/strength and turnover policy."
+    },
+    {
+      "title": "Preliminary list of approved candidates: the CEP promises to respect the date of December 26",
+      "originator": "Conseil \u00c9lectoral Provisoire (CEP)",
+      "publisher": "Le Nouvelliste (Robenson Geffrard)",
+      "date": "23.12.2026",
+      "url": "https://lenouvelliste.com/en/article/275238/preliminary-list-of-approved-candidates-the-cep-promises-to-respect-the-date-of-december-26",
+      "lang": "en",
+      "desk_hint": ["cadre509", "cadre7"],
+      "cell_hint": ["election_movement", "election_condition"],
+      "why_new": "CEP commits to a concrete December 26, 2026 date for publishing the preliminary list of approved presidential/legislative candidates (vetted under Article 153 of the electoral decree) — a specific new milestone in the electoral calendar."
+    },
+    {
+      "title": "Police officers and military personnel will receive a special allowance in December, announces the Prime Minister",
+      "originator": "Office of the Prime Minister (Alix Didier Fils-Aim\u00e9)",
+      "publisher": "Le Nouvelliste (Jean Junior Celestin)",
+      "date": "23.12.2026",
+      "url": "https://lenouvelliste.com/en/article/275241/police-officers-and-military-personnel-will-receive-a-special-allowance-in-december-announces-the-prime-minister",
+      "lang": "en",
+      "desk_hint": ["cadre22"],
+      "cell_hint": [null],
+      "why_new": "New PM-announced year-end pay measure (doubled debit-card allowance) for PNH and FAd'H personnel specifically \u2014 a resourcing/incentive data point for the security-function allocation desk."
+    },
+    {
+      "title": "Martissant: New Offensive by Law Enforcement in the Stronghold of the Village-de-Dieu Gang",
+      "originator": "PNH / Task Force / Salvadoran security forces",
+      "publisher": "Le Nouvelliste",
+      "date": "23.12.2026",
+      "url": "https://lenouvelliste.com/en/article/275217/martissant-new-offensive-by-law-enforcement-in-the-stronghold-of-the-village-de-dieu-gang",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre22"],
+      "cell_hint": ["command", null],
+      "why_new": "New joint PNH/Task Force/Salvadoran-forces offensive launched the morning of Dec 23, 2026 against the Village-de-Dieu gang stronghold in Martissant, reportedly using 16 armored vehicles and several drones \u2014 operational-tempo update for both the parallel-force and allocation desks."
+    },
+    {
+      "title": "More than 300 Bangladeshis join the GRF/GSF, surpassing half of its authorized strength",
+      "originator": "Gang Suppression Force (GSF) / Bangladesh contingent",
+      "publisher": "Le Nouvelliste",
+      "date": "22.12.2026",
+      "url": "https://lenouvelliste.com/en/article/275195/more-than-300-bangladeshis-join-the-grf-surpassing-half-of-its-authorized-strength",
+      "lang": "en",
+      "desk_hint": ["cadre509"],
+      "cell_hint": ["gsf_strength"],
+      "why_new": "The arrival of 300+ Bangladeshi personnel is reported elsewhere, but this piece adds a new framing not yet staged: it puts the GSF over half of its authorized strength \u2014 a milestone figure for quarterly GSF-strength tracking. (Article body could not be fully retrieved; title/figure drawn from the outlet's own homepage listing and corroborating wire coverage of the same Bangladeshi deployment.)"
+    },
+    {
+      "title": "Fort-Lib\u00e9rt\u00e9: former inspector Desrosiers D. Joseph, former head of the civil prison, dies in detention",
+      "originator": "Haitian prison administration (DAP) / Fort-Lib\u00e9rt\u00e9 civil prison",
+      "publisher": "Le Nouvelliste",
+      "date": "23.12.2026",
+      "url": "https://lenouvelliste.com/en/article/275233/fort-liberte-former-inspector-desrosiers-d-joseph-former-head-of-the-civil-prison-1-dies-in-detention",
+      "lang": "en",
+      "desk_hint": ["cadre509"],
+      "cell_hint": [null],
+      "why_new": "A former head of a Haitian civil prison has died while himself in detention. Possible relevance to PNH/justice-sector accountability tracking, though the underlying case and cause are not established from available reporting \u2014 flagged for human review rather than assumed relevant."
+    }
+  ]
+}
