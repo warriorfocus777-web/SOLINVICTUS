@@ -468,15 +468,25 @@ function enter(){if(!gated)return;gated=false;holding=false;$('seuil').classList
   z.addEventListener('contextmenu',e=>e.preventDefault());
   z.addEventListener('keydown',e=>{if(e.target.id!=='pass'&&(e.key===' '||e.key==='Enter')){e.preventDefault();holding=true}if(e.key==='Escape')enter()});z.addEventListener('keyup',()=>holding=false);
   $('pass').addEventListener('click',enter);$('hold').focus({preventScroll:true})}}
-/* sound: a low skin drum that fades as the water rises. Off until asked for. */
-let beat=null,ac=null,sea,out;
+/* sound: an original theme for this page (tambou.mp3, 16 bars of 12/8 at 72). Off until asked for.
+   The file carries one second of the loop on each side, so it turns without a seam. As the visitor
+   goes down, the drums sink behind a low-pass and the sea rises over them. */
+const LOOP=16*4*60/72;let beat=null,ac=null,sea,out,veil,drums;
 function thud(v){if(!ac)return;const n=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();o.frequency.setValueAtTime(96,n);o.frequency.exponentialRampToValueAtTime(43,n+.16);g.gain.setValueAtTime(v*.8,n);g.gain.exponentialRampToValueAtTime(.001,n+.6);o.connect(g).connect(out);o.start(n);o.stop(n+.62)}
-$('son').addEventListener('click',e=>{const b=e.currentTarget;
-  if(beat){clearInterval(beat);beat=null;out.gain.setTargetAtTime(0,ac.currentTime,.2);b.setAttribute('aria-pressed',false);return}
-  if(!ac){ac=new (window.AudioContext||webkitAudioContext)();out=ac.createGain();out.connect(ac.destination);const B=ac.createBuffer(1,ac.sampleRate*4,ac.sampleRate),d=B.getChannelData(0);let l=0;for(let i=0;i<d.length;i++)d[i]=(l=(l+.02*(Math.random()*2-1))/1.02)*3.5;
-    const n=ac.createBufferSource();n.buffer=B;n.loop=true;const f=ac.createBiquadFilter();f.type='lowpass';f.frequency.value=420;sea=ac.createGain();sea.gain.value=0;n.connect(f).connect(sea).connect(out);n.start()}
-  ac.resume();out.gain.setTargetAtTime(.7,ac.currentTime,.3);b.setAttribute('aria-pressed',true);let k=0;
-  beat=setInterval(()=>{if(document.hidden){sea.gain.setTargetAtTime(0,ac.currentTime,.3);return}const v=[1,0,0,.45,.6,0,0,0][k++%8]*(1-depth*.85);if(v)thud(v);sea.gain.setTargetAtTime(.05+depth*.5,ac.currentTime,.8)},270)});
+function mixDepth(){if(!ac)return;const n=ac.currentTime,h=document.hidden;veil.frequency.setTargetAtTime(15000*Math.pow(.018,depth),n,.7);drums.gain.setTargetAtTime(1-depth*.5,n,.7);sea.gain.setTargetAtTime(.02+depth*.5,n,.8);out.gain.setTargetAtTime(h?0:.75,n,h?.15:.5)}
+$('son').addEventListener('click',async e=>{const b=e.currentTarget;
+  if(beat){clearInterval(beat);beat=null;out.gain.setTargetAtTime(0,ac.currentTime,.25);b.setAttribute('aria-pressed',false);setTimeout(()=>{if(!beat)ac.suspend()},1200);return}
+  b.setAttribute('aria-pressed',true);
+  if(!ac){ac=new (window.AudioContext||webkitAudioContext)();out=ac.createGain();out.gain.value=0;out.connect(ac.destination);
+    veil=ac.createBiquadFilter();veil.type='lowpass';veil.Q.value=.4;drums=ac.createGain();veil.connect(drums).connect(out);
+    const B=ac.createBuffer(1,ac.sampleRate*4,ac.sampleRate),d=B.getChannelData(0);let l=0;for(let i=0;i<d.length;i++)d[i]=(l=(l+.02*(Math.random()*2-1))/1.02)*3.5;
+    const n=ac.createBufferSource();n.buffer=B;n.loop=true;const f=ac.createBiquadFilter();f.type='lowpass';f.frequency.value=420;sea=ac.createGain();sea.gain.value=0;n.connect(f).connect(sea).connect(out);n.start();
+    beat=setInterval(mixDepth,300);ac.resume();b.textContent='…';
+    try{const r=await fetch('tambou.mp3');if(!r.ok)throw 0;const a=await new Promise(async(y,x)=>ac.decodeAudioData(await r.arrayBuffer(),y,x));
+      const q=ac.createBufferSource();q.buffer=a;q.loop=true;q.loopStart=.5;q.loopEnd=.5+LOOP;q.connect(veil);q.start(0,1)}
+    catch(_){ac.close();ac=null;clearInterval(beat);beat=null;b.setAttribute('aria-pressed',false)}
+    b.textContent='Son';return}
+  ac.resume();beat=setInterval(mixDepth,300)});
 if(RM){still();addEventListener('scroll',still,{passive:true})}else{raf=requestAnimationFrame(loop);document.addEventListener('visibilitychange',()=>{cancelAnimationFrame(raf);if(!document.hidden)raf=requestAnimationFrame(loop)})}
 addEventListener('resize',()=>{size();if(RM)still()});
 addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){mx=e.clientX;my=e.clientY}},{passive:true});
