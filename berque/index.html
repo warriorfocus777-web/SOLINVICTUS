@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Empereur 3 Berque</title>
+<meta name="claude:search" content="French-language website for a Haitian Vodou seer: a night-time descent through the Vodou cosmos, from Bondye's light to the ancestors under the water. A dark threshold opens when you hold your finger down, with optional drum and water sound. On black, bone-white grains of cornmeal gather into deep, layered vèvè as you scroll; choose a lwa to see its sign, trace your own on the ground, read the lineages, history, myths and books, then book a private consultation. Also a spiritual showcase, link page or interactive guide to Haitian Vodou.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Le vodou haïtien, de la lumière de Bondye aux ancêtres sous les eaux. Consultation privée de voyance sur rendez-vous.">
+
+<link rel="canonical" href="https://solinvictus.app/berque/">
+<link rel="icon" href="icon.png" type="image/png"><link rel="apple-touch-icon" href="icon.png">
+<meta name="theme-color" content="#060507">
+<meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:url" content="https://solinvictus.app/berque/">
+<meta property="og:title" content="Empereur 3 Berque"><meta property="og:description" content="Le vodou haïtien, de la lumière de Bondye aux ancêtres sous les eaux. Consultation privée sur rendez-vous.">
+<meta property="og:image" content="https://solinvictus.app/berque/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/cinzel-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Cinzel;font-weight:600;font-style:normal;font-display:swap;src:url(fonts/cinzel-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Cinzel;font-weight:700;font-style:normal;font-display:swap;src:url(fonts/cinzel-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Spectral;font-weight:400;font-style:normal;font-display:swap;src:url(fonts/spectral-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Spectral;font-weight:600;font-style:normal;font-display:swap;src:url(fonts/spectral-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Spectral;font-weight:400;font-style:italic;font-display:swap;src:url(fonts/spectral-latin-400-italic.woff2) format('woff2')}
+@font-face{font-family:Spectral;font-weight:600;font-style:italic;font-display:swap;src:url(fonts/spectral-latin-600-italic.woff2) format('woff2')}
+
+:root{color-scheme:dark;--ink:#efe6d3;--soft:#b9ad98;--line:#ffffff24;--red:#b5122b;--hot:#ff5a68}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px;background:#060507}
+body{margin:0;background:#060507;color:var(--ink);font:18px/1.62 Spectral,Georgia,serif;overflow-x:clip}
+#grain{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,6.6vw,92px);line-height:1}h2{font-size:clamp(30px,3.9vw,52px)}h3{font-size:21px}
+p{margin:16px 0 0;max-width:60ch;text-wrap:pretty}
+a{color:inherit;text-underline-offset:4px}
+em{color:#fff}
+:focus-visible{outline:2px solid var(--hot);outline-offset:4px}
+button{font:inherit;color:inherit;cursor:pointer}
+.lead{font-size:clamp(19px,1.7vw,23px);line-height:1.5}
+.src{font-size:15px;color:var(--soft)}
+.skip{position:fixed;left:12px;top:-70px;z-index:9;background:var(--ink);color:#000;padding:12px 16px}.skip:focus{top:12px}
+header{position:sticky;top:0;z-index:5;background:#060507f2;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:20px;padding:8px max(4vw,16px)}
+header>b{font:700 17px/1 Cinzel,Georgia,serif;white-space:nowrap}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+nav a{flex:none;text-decoration:none;font-size:16px;padding:9px 10px;min-height:44px;color:var(--soft)}
+nav a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border:1px solid var(--red);background:var(--red);color:#fff;font:600 16px/1 Cinzel,Georgia,serif;text-decoration:none;white-space:nowrap}
+.btn:hover{background:#d61a37;border-color:#d61a37}
+.btn.o{background:#0000;color:var(--ink);border-color:#efe6d38c}.btn.o:hover{background:var(--ink);color:#0b0809}
+header .btn{min-height:44px;padding:0 16px;font-size:14px}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+section{padding:clamp(72px,10vw,150px) max(5vw,16px)}
+.in{position:relative;z-index:2;max-width:1240px;margin:auto}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.fig{width:100%;max-width:640px;aspect-ratio:1;margin:auto}
+#top{padding-block:clamp(20px,3vw,44px);min-height:calc(100svh - 62px);display:grid;align-items:center;}
+#top .in{width:100%}#top .two{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}#top .fig{max-width:min(720px,84svh)}
+#lumiere{}
+#carrefour{}
+#lwa{}
+#lignees{}
+#ame{}
+#eaux{}
+#histoire{}
+#aube{display:none}
+#idees{}
+#consulter{}
+#livres{}
+/* lwa */
+.pick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin-top:28px;background:var(--line);border:1px solid var(--line)}
+.pick button{background:#0a080b;border:0;padding:14px 4px 12px;font:600 14px/1.2 Cinzel,Georgia,serif;display:grid;justify-items:center;gap:9px;color:var(--soft)}
+.pick svg{width:62px;height:62px}
+.pick button:hover{background:#1a0a0f;color:#fff}
+.pick button[aria-pressed=true]{background:#4a0b16;color:#fff}
+#who{margin-top:20px;min-height:310px}
+#who h3{font-size:clamp(26px,2.8vw,37px)}
+#who dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 20px;margin:18px 0 0;font-size:17px}
+#who dt{color:var(--soft)}#who dd{margin:0}
+/* tracer */
+#sol{}
+#pad{display:block;width:100%;aspect-ratio:1;max-width:620px;margin:auto;touch-action:none;cursor:crosshair;border-radius:50%;background:radial-gradient(#2e170d,#120805 72%);box-shadow:0 0 0 1px #efe6d340,0 0 0 12px #0a0504,0 0 0 13px #efe6d326}
+/* lignées */
+.threads{margin-top:40px;display:grid}
+.threads>div{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.2fr) minmax(0,2.4fr);gap:8px 28px;padding:26px 0;border-top:1px solid #efe6d359}
+.threads p{margin:0}.threads .from{color:var(--soft)}.threads h3{font-size:30px}
+.lakou{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:24px}
+.lakou p{margin-top:8px}
+.soul{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:20px}
+.soul p{margin:4px 0 0}
+.steps{list-style:none;padding:0;margin:clamp(36px,5vw,70px) 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.steps li{border-top:1px solid #efe6d3a6;padding-top:16px}
+.steps b{font:700 21px/1.15 Cinzel,Georgia,serif;display:block}
+.steps p{margin-top:8px}
+.time{list-style:none;padding:0;margin:44px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:38px 28px}
+.time b{font:700 clamp(38px,4vw,56px)/1 Cinzel,Georgia,serif;display:block}
+.time p{margin-top:10px;font-size:17px}
+#eaux .src,#histoire .src{color:#d9cdb8}
+.myth{margin-top:40px}
+.myth div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:8px 40px;padding:26px 0;border-top:1px solid var(--line)}
+.myth h3{color:var(--soft);text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px}
+.myth p{margin:0}
+.year{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:34px}
+.year div{border-top:1px solid #efe6d3a6;padding:16px 18px 0 0}
+.year b{display:block;font-size:16px;font-weight:400;color:var(--soft)}.year h3{margin-top:6px}.year p{margin-top:6px;font-size:16px}
+.num{font:700 clamp(29px,4.1vw,54px)/1.1 Cinzel,Georgia,serif;display:block;margin-top:24px;text-decoration:none;white-space:nowrap}
+.books{columns:2;column-gap:56px;margin:34px 0 0;padding:0;list-style:none}
+.books li{break-inside:avoid;padding:0 0 20px}
+.books cite{font-weight:600;font-style:italic;color:#fff}
+.books p{margin:2px 0 0;font-size:16px;color:var(--soft)}
+footer{position:relative;z-index:2;background:#060507;border-top:1px solid var(--line);padding:36px max(5vw,16px);font-size:16px;color:var(--soft)}
+footer b{font-family:Cinzel,Georgia,serif;color:var(--ink)}
+footer div{max-width:1240px;margin:auto}footer p{max-width:80ch}
+@media(max-width:1100px){header{flex-wrap:wrap;gap:0 14px}nav{order:3;width:100%;margin:0}header .btn{margin-left:auto}html{scroll-padding-top:112px}}
+@media(max-width:820px){.two,#top .two{grid-template-columns:minmax(0,1fr)}.two .fig,#pad{order:-1;max-width:min(100%,430px)}#top{min-height:0;}#top .fig{max-width:min(100%,420px)}
+
+.steps,.time{grid-template-columns:repeat(2,minmax(0,1fr))}.lakou{grid-template-columns:minmax(0,1fr)}.threads>div,.myth div{grid-template-columns:minmax(0,1fr)}.year{grid-template-columns:minmax(0,1fr);gap:18px}.books{columns:1}}
+@media(max-width:420px){.pick button{font-size:12.5px}.pick svg{width:52px;height:52px}.steps{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){header{gap:0 8px}header>b{font-size:14px}header .btn,#son{padding:0 11px;font-size:12.5px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+#mist{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main{position:relative}
+#post,#lit{display:none}
+@media(min-width:1000px){#post,#lit{display:block;position:absolute;left:max(1.5vw,14px);top:0;width:20px;pointer-events:none;background-repeat:repeat-y;background-size:20px 48px}
+#post{bottom:0;opacity:.3;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='48' fill='none' stroke='%23efe6d3'%3E%3Cpath d='M3 0V48M17 0V48M10 4L15 24L10 44L5 24ZM10 14L12.5 24L10 34L7.5 24Z'/%3E%3C/svg%3E")}
+#lit{height:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='48' fill='none' stroke='%23ff3b52' stroke-width='1.3'%3E%3Cpath d='M3 0V48M17 0V48M10 4L15 24L10 44L5 24ZM10 14L12.5 24L10 34L7.5 24Z'/%3E%3C/svg%3E")}
+#lit::after{content:"";position:absolute;left:-30px;bottom:-40px;width:80px;height:80px;background:radial-gradient(#ff5a4a99,#ff3b5222 45%,#0000 70%)}}
+#seuil{position:fixed;inset:0;z-index:10;background:#030203;display:none;place-items:center;align-content:center;gap:clamp(12px,2.6vh,26px);padding:20px;text-align:center;transition:opacity 1.4s;user-select:none;-webkit-user-select:none;touch-action:none;cursor:pointer}
+.gate #seuil{display:grid}.gate body{overflow:hidden;height:100svh}.gate #grain{z-index:11}
+#seuil.go{opacity:0;pointer-events:none}
+#seuil .fig{width:min(76vw,54svh);max-width:none;margin:0;order:0}
+#seuil h2{font-size:clamp(23px,3.3vw,42px)}#seuil p{margin:0}
+#hold{background:none;border:0;border-bottom:1px solid var(--red);padding:12px 4px;font:600 18px/1.3 Cinzel,Georgia,serif;min-height:48px;touch-action:none}
+#pass{background:none;border:0;color:var(--soft);font-size:16px;min-height:44px;padding:0 14px;text-decoration:underline;text-underline-offset:4px}
+#son{background:none;border:1px solid var(--line);min-height:44px;padding:0 14px;font:600 14px/1 Cinzel,Georgia,serif;color:var(--soft);white-space:nowrap}#son[aria-pressed=true]{color:#fff;border-color:var(--red)}
+.fig>svg{width:100%;height:100%}
+@media(max-width:1100px){header #son{margin-left:auto}header .btn{margin-left:0}}
+</style>
+</head>
+<body>
+<a class="skip" href="#lumiere">Aller au contenu</a>
+<canvas id="mist" aria-hidden="true"></canvas><canvas id="grain" aria-hidden="true"></canvas>
+<div id="seuil" role="dialog" aria-modal="true" aria-label="Le seuil"><div class="fig" id="gatefig" data-fig="legba"></div>
+<h2 lang="ht">Papa Legba, ouvri baryè a pou mwen</h2><p class="src">Papa Legba, ouvre-moi la barrière. Chant traditionnel.</p>
+<button id="hold" type="button">Gardez le doigt posé pour ouvrir</button><button id="pass" type="button">Entrer directement</button></div>
+<header><b>Empereur 3 Berque</b>
+<nav aria-label="Sections"><a href="#lumiere">Bondye</a><a href="#lwa">Les lwa</a><a href="#lignees">Lignées</a><a href="#ame">L’âme</a><a href="#eaux">Ancêtres</a><a href="#histoire">Histoire</a><a href="#idees">Idées reçues</a><a href="#livres">Livres</a></nav>
+<button id="son" type="button" aria-pressed="false">Son</button><a class="btn" href="#consulter">Rendez-vous</a></header>
+<main id="main"><div id="post" aria-hidden="true"></div><div id="lit" aria-hidden="true"></div>
+<section id="top"><div class="in two">
+<div><h1>Empereur 3 Berque</h1><p class="lead">Nono, oungan et voyant haïtien. Entrez dans le monde du vodou&nbsp;: en haut, la lumière de Bondye&nbsp;; au milieu, les lwa&nbsp;; sous les eaux, les ancêtres.</p>
+<div class="row"><a class="btn" href="#consulter">Prendre rendez-vous</a><a class="btn o" href="#lumiere">Commencer la descente</a></div></div>
+<div class="fig" data-fig="poto" role="img" aria-label="Des grains de farine blancs et rouges forment, dans le noir, un poteau central entouré de deux serpents, sous un soleil."></div>
+</div></section>
+
+<section id="lumiere"><div class="in two">
+<div class="fig" data-fig="light" role="img" aria-label="Une lumière sans visage, faite de grains dorés."></div>
+<div><h2>Au commencement, un seul Dieu</h2>
+<p class="lead">Le vodou haïtien reconnaît un Dieu unique et créateur&nbsp;: Bondye, le Bon Dieu, que l’on nomme aussi Gran Mèt.</p>
+<p>Il est trop vaste et trop lointain pour qu’on s’adresse à lui comme à un voisin. Sa force passe par les lwa, les esprits, qui font le lien entre lui et les vivants. C’est pourquoi cette page ne lui donne pas de figure&nbsp;: seulement de la lumière.</p>
+<p>Le mot «&nbsp;vodou&nbsp;» vient du fon, langue de l’ancien Dahomey, l’actuel Bénin. Il y désigne un esprit, une divinité. Ceux qui pratiquent disent plutôt qu’ils <em>servent les lwa</em>.</p>
+<p class="src">Desmangles, 1992 · Brown, 1991 · Ramsey, 2011</p></div>
+</div></section>
+
+<section id="carrefour"><div class="in two">
+<div><h2>Papa Legba ouvre la barrière</h2>
+<p class="lead">Rien ne commence sans lui. Dans une cérémonie, Legba est salué le premier, car il tient la clé du passage entre les deux mondes.</p>
+<p>Son lieu est le carrefour. La ligne debout relie le ciel aux eaux&nbsp;; la ligne couchée sépare les vivants et les morts. L’historien de l’art Robert Farris Thompson a rapproché cette croix du cosmogramme kongo, où l’horizon est une eau que l’âme traverse.</p>
+<p>Dans le temple, l’<em>ounfò</em>, cette ligne debout devient un poteau&nbsp;: le <em>poto mitan</em>. On danse autour de lui, et c’est par lui que les lwa descendent.</p>
+<p class="src">Métraux, 1958 · Thompson, 1983 · Brown, 1991</p></div>
+<div class="fig" data-fig="legba" role="img" aria-label="Le vèvè de Legba : une croix de carrefour et une canne."></div>
+</div></section>
+
+<section id="lwa"><div class="in two" style="align-items:start">
+<div><h2>Choisissez un lwa</h2><p>Chaque lwa a son caractère, son domaine et son <em>vèvè</em>, un signe tracé au sol à la farine de maïs ou à la cendre pour l’appeler.</p>
+<div class="pick" id="pick"></div></div>
+<div><div class="fig" data-fig="danbala" id="lwafig" style="max-width:430px" role="img" aria-label="Vèvè du lwa choisi"></div><div id="who" aria-live="polite"></div></div>
+</div><div class="in"><p class="src">Vèvè redessinés et simplifiés pour cette page. Les tracés, les couleurs et les correspondances avec les saints changent d’une maison à l’autre. Métraux, 1958 · Deren, 1953 · Desmangles, 1992 · Hebblethwaite, 2012</p></div></section>
+
+<section id="sol"><div class="in two">
+<div><h2>Tracez avec la main</h2>
+<p class="lead">Le vèvè se dessine en laissant filer la farine entre le pouce et l’index. Posez le doigt sur la terre et essayez&nbsp;: votre geste se reflète de l’autre côté.</p>
+<p>Il ne dure pas. Les pieds des danseurs l’effacent, et cela fait partie du rite. Ceci n’est qu’un exercice du geste&nbsp;: un vrai vèvè se trace dans un cadre rituel, par une main qui l’a appris.</p>
+<div class="row"><button class="btn o" id="dance" type="button">Danser pour effacer</button></div>
+<p class="src">Thompson, 1983 · Métraux, 1958</p></div>
+<canvas id="pad" role="img" aria-label="Sol de terre où tracer un dessin symétrique à la farine"></canvas>
+</div></section>
+
+<section id="lignees"><div class="in"><h2>Plusieurs Afriques, une seule cour</h2>
+<p class="lead">Les captifs déportés à Saint-Domingue venaient de peuples différents. Le vodou a gardé leur trace dans les <em>nanchon</em>, les «&nbsp;nations&nbsp;» de lwa.</p>
+<div class="threads">
+<div><h3>Rada</h3><p class="from">Dahomey et Arada, l’actuel Bénin</p><p>Des lwa réputés frais, doux et fiables. Legba, Danbala, Ayizan, Loko, Agwe, Ezili Freda. Trois tambours les appellent.</p></div>
+<div><h3>Kongo</h3><p class="from">Afrique centrale</p><p>Le monde des eaux, des feuilles et des morts. Les Simbi, gardiens des sources, en viennent.</p></div>
+<div><h3>Nago</h3><p class="from">Peuples yoruba, Nigeria et Bénin</p><p>La famille des Ogou&nbsp;: le fer, l’autorité, le courage.</p></div>
+<div><h3>Petwo</h3><p class="from">Saint-Domingue, avec de fortes racines kongo</p><p>Des lwa chauds, rapides, exigeants. Beaucoup y entendent la colère de l’esclavage et la force de la révolution. Ezili Dantò en est la grande figure.</p></div>
+<div><h3>Gede</h3><p class="from">Gedevi d’Abomey, au Dahomey</p><p>Les esprits des morts&nbsp;: Bawon Samdi, Manman Brijit et leur famille. Ils rient, guérissent, protègent les enfants et disent la vérité.</p></div>
+</div>
+<h3 style="margin-top:52px;font-size:30px">Trois grandes cours près des Gonaïves</h3>
+<p>Un <em>lakou</em> est à la fois une terre familiale et une communauté de culte. Trois d’entre eux sont connus pour avoir gardé chacun un héritage africain distinct.</p>
+<div class="lakou"><div><h3>Souvenance</h3><p>L’héritage du Dahomey. Grande fête à Pâques.</p></div><div><h3>Soukri</h3><p>L’héritage kongo. Grande fête à partir du 14 août.</p></div><div><h3>Badjo</h3><p>L’héritage nago. La tradition dit que Dessalines y est venu se recueillir.</p></div></div>
+<p class="src">Hebblethwaite, 2021 · Desmangles, 1992 · Dayan, 1995</p></div></section>
+
+<section id="ame"><div class="in two">
+<div class="fig" data-fig="soul" role="img" aria-label="Une silhouette humaine debout, entourée de deux cercles de lumière, une étoile au-dessus de la tête."></div>
+<div><h2>Une personne est plusieurs souffles</h2>
+<ul class="soul">
+<li><h3>Gwo bonnanj</h3><p>Le «&nbsp;grand bon ange&nbsp;»&nbsp;: le souffle de vie, la part divine présente en chacun.</p></li>
+<li><h3>Ti bonnanj</h3><p>Le «&nbsp;petit bon ange&nbsp;»&nbsp;: la conscience, la mémoire, la volonté.</p></li>
+<li><h3>Mèt tèt</h3><p>Le «&nbsp;maître de la tête&nbsp;»&nbsp;: le lwa qui accompagne et protège une personne toute sa vie.</p></li>
+<li><h3>Kò kadav</h3><p>Le corps, qui retourne à la terre.</p></li></ul>
+<p>Quand un lwa «&nbsp;monte&nbsp;» quelqu’un, on dit que cette personne est son cheval. Le lwa danse, parle, conseille et soigne par elle.</p>
+<p class="src">Les auteurs ne définissent pas tous ces parts de la même façon. Hurbon, 1972 · Deren, 1953 · Hebblethwaite, 2012</p></div>
+</div></section>
+
+<section id="eaux"><div class="in"><div class="two"><div><h2>Les ancêtres reposent sous les eaux</h2>
+<p class="lead">La mort ne ferme pas la famille. L’âme part <em>anba dlo</em>, sous l’eau, vers Ginen&nbsp;: l’Afrique des origines, la patrie des lwa et des anciens.</p>
+<p>L’océan qui a emporté les captifs devient ainsi le chemin du retour. Honorer ses morts, c’est tenir ouverte cette route.</p></div>
+<div class="fig" data-fig="govi" role="img" aria-label="Un govi, jarre de terre qui accueille l’âme, au-dessus des vagues."></div></div>
+<ol class="steps"><li><b>Desounen</b><p>Le rite qui sépare les parts de l’âme au moment de la mort, pour que chacune suive sa route.</p></li><li><b>Neuf jours</b><p>Le ti bonnanj reste encore près des siens.</p></li><li><b>Un an et un jour</b><p>L’âme séjourne sous les eaux.</p></li><li><b>Wete mò nan dlo</b><p>La famille la rappelle. Elle trouve place dans un govi, une jarre sacrée, et redevient une voix qui conseille. Maya Deren y voyait une troisième naissance.</p></li></ol>
+<p class="src" style="margin-top:34px">Deren, 1953 · Métraux, 1958 · Brown, 1991</p></div></section>
+
+<section id="histoire"><div class="in"><div class="two"><div><h2>Une foi interdite, qui a tenu debout</h2><p class="lead">Dans la plantation, le vodou a réuni des peuples qui ne partageaient ni la langue ni le royaume. L’État et l’Église l’ont combattu pendant plus de deux siècles.</p></div><div class="fig" style="max-width:380px" data-fig="drum" role="img" aria-label="Un tambour de cérémonie."></div></div>
+<ol class="time">
+<li><b>1685</b><p>Le Code noir impose le baptême catholique aux esclaves et interdit tout autre culte public.</p></li>
+<li><b>1791</b><p>En août, une cérémonie au Bois Caïman précède l’insurrection. Les historiens discutent encore la date, le lieu et les détails.</p></li>
+<li><b>1804</b><p>Haïti proclame son indépendance.</p></li>
+<li><b>1835</b><p>Le code pénal haïtien punit le vodou parmi les «&nbsp;sortilèges&nbsp;».</p></li>
+<li><b>1928</b><p>Jean Price-Mars publie <em>Ainsi parla l’oncle</em> et défend le vodou comme une religion.</p></li>
+<li><b>1941</b><p>La campagne «&nbsp;antisuperstitieuse&nbsp;» détruit temples, tambours et objets sacrés, jusqu’en 1942.</p></li>
+<li><b>1987</b><p>La nouvelle Constitution abroge le décret de 1935 contre les «&nbsp;pratiques superstitieuses&nbsp;».</p></li>
+<li><b>2003</b><p>L’État reconnaît officiellement le vodou. Ses prêtres peuvent célébrer baptêmes, mariages et funérailles.</p></li></ol>
+<p class="src" style="margin-top:34px">Ramsey, 2011 · Geggus, 2002 · Fick, 1990 · Price-Mars, 1928</p></div></section>
+
+<section id="idees"><div class="in"><h2>Ce que le vodou n’est pas</h2>
+<div class="myth">
+<div><h3>Un culte du diable</h3><p>Le vodou croit en un Dieu créateur. L’accusation de satanisme vient des missionnaires et des colons, puis des campagnes menées contre lui.</p></div>
+<div><h3>Des poupées piquées d’aiguilles</h3><p>L’image doit beaucoup à la magie populaire européenne, à la fiction et au cinéma. Elle n’est pas au centre du vodou haïtien.</p></div>
+<div><h3>Des zombies qui dévorent</h3><p>En Haïti, le <em>zonbi</em> n’attaque personne&nbsp;: il est la victime. C’est un être privé de sa volonté et forcé de travailler, une mémoire de l’esclavage. Hollywood en a fait un monstre à partir de 1932, pendant l’occupation américaine.</p></div>
+<div><h3>De la sorcellerie</h3><p>C’est une religion, avec ses prêtres, <em>oungan</em> et <em>manbo</em>, ses initiations, ses chants, son calendrier et sa médecine des feuilles. Elle distingue le service des lwa de la <em>maji</em> faite pour nuire, et la condamne.</p></div>
+<div><h3>Des saints catholiques déguisés</h3><p>Les images des saints ont servi d’abri, puis de langage commun. Desmangles parle de deux traditions qui vivent côte à côte plutôt que d’un simple mélange.</p></div></div>
+<p class="src">Hurbon, 1993 · McAlister, 2012 · Armitage, 2015 · Michel, 1995 · Desmangles, 1992</p>
+<h2 style="margin-top:clamp(60px,8vw,110px)">Le cercle de l’année</h2>
+<div class="year"><div><b>Carême et Pâques</b><h3>Rara, Souvenance</h3><p>Les cortèges sur les routes, puis la fête du Dahomey.</p></div><div><b>16 juillet</b><h3>Sodo</h3><p>Pèlerinage à la cascade de Saut-d’Eau.</p></div><div><b>25 juillet</b><h3>Plaine-du-Nord</h3><p>La fête d’Ogou et de saint Jacques.</p></div><div><b>À partir du 14 août</b><h3>Soukri</h3><p>Deux semaines de fête kongo près des Gonaïves.</p></div><div><b>1er et 2 novembre</b><h3>Fèt Gede</h3><p>Les vivants honorent leurs morts.</p></div></div>
+</div></section>
+
+<section id="consulter"><div class="in two">
+<div><h2>Consulter l’Empereur</h2>
+<p class="lead">Empereur 3 Berque, dit Nono. Oungan, voyant haïtien et visionnaire. Consultation en privé, uniquement sur rendez-vous.</p>
+<a class="num" href="tel:+33698580101">+33 6 98 58 01 01</a>
+<div class="row"><a class="btn" href="tel:+33698580101">Appeler</a><button class="btn o" id="copy" type="button">Copier le numéro</button><a class="btn o" href="https://www.tiktok.com/@blacknono78" rel="noopener">TikTok @blacknono78</a></div>
+<p class="src" style="margin-top:26px">Une consultation spirituelle ne remplace pas un médecin, un avocat ou un conseiller financier.</p></div>
+<div class="fig" data-fig="eye" role="img" aria-label="Un œil ouvert au centre d’un carrefour rayonnant."></div>
+</div></section>
+
+<section id="livres"><div class="in"><h2>Pour aller plus loin</h2><p>Les travaux sur lesquels cette page s’appuie, et par où commencer.</p><ul class="books" id="books"></ul></div></section>
+</main>
+<footer><div><b>Empereur 3 Berque</b><p>Le vodou se transmet de maison en maison. Cette page présente ce que les livres et les traditions ont en commun&nbsp;; votre lignée peut dire autrement. Elle ne montre aucun secret d’initiation.</p></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const COL={w:'#f3ead6',r:'#e8283f',g:'#e2ab4b',s:'#7fc4d6',v:'#a78be0',n:'#a9b86a',p:'#e58a9a'};
+/* A sign is a list of [colour, width, path, mode]. mode: 0 once, 1 mirrored, 2 flipped. Box is -100..100. */
+const st=(x,y,r=7)=>`M${x-r} ${y}H${x+r}M${x} ${y-r}V${y+r}M${x-r*.7} ${y-r*.7}l${r*1.4} ${r*1.4}M${x+r*.7} ${y-r*.7}l${-r*1.4} ${r*1.4}`;
+const ci=(x,y,r,q=r)=>`M${x-r} ${y}a${r} ${q} 0 1 0 ${2*r} 0a${r} ${q} 0 1 0 ${-2*r} 0`;
+const rays=(x,y,a,b,n,o=0)=>Array.from({length:n},(_,k)=>{const t=o+k/n*Math.PI*2,c=Math.cos(t),s=Math.sin(t);return`M${(x+c*a).toFixed(1)} ${(y+s*a).toFixed(1)}L${(x+c*b).toFixed(1)} ${(y+s*b).toFixed(1)}`}).join('');
+const wave=(y,h=8)=>`M-90 ${y}q15 ${-h*2} 30 0t30 0t30 0t30 0t30 0t30 0`;
+const cu=(x,y,s,f=1)=>`M${x} ${y}c${s*.9*f} ${-s*.2} ${s*1.3*f} ${-s*1.2} ${s*.4*f} ${-s*1.4}c${-s*.7*f} ${-s*.1} ${-s*.7*f} ${s*.8} ${-s*.1*f} ${s*.7}`;
+const snake='M6 84C62 80 74 50 38 34C6 20 8 -6 40 -18C70 -30 64 -66 36 -68C20 -69 14 -56 24 -50';
+const V={
+poto:[['g',3,ci(0,-66,13),0],['g',2.6,rays(0,-66,18,31,16),0],['b',3,'M-5 -50V74M5 -50V74',0],['r',2.4,'M-5 -38L5 -26M-5 -20L5 -8M-5 -2L5 10M-5 16L5 28M-5 34L5 46M-5 52L5 64',0],['g',3.6,'M8 70C48 66 54 42 30 30C8 18 10 0 32 -10C52 -20 48 -42 30 -44C18 -45 14 -36 21 -31',0],['s',3.6,'M8 70C48 66 54 42 30 30C8 18 10 0 32 -10C52 -20 48 -42 30 -44C18 -45 14 -36 21 -31',2],['b',3,'M-34 74H34M-46 84H46M-58 94H58',0],['r',2.6,'M58 10H92M75 -7V27M66 1L84 19M84 1L66 19',1],['g',2.4,cu(66,-34,13),1],['b',2.4,cu(66,66,-13),1],['s',2,st(48,-74,6)+st(84,-62,5)+st(92,46,5),1]],
+light:[['g',2.6,rays(0,0,22,44,28),0],['g',2.4,rays(0,0,50,70,40,.05),0],['y',2.4,rays(0,0,76,97,56),0],['y',6,ci(0,0,12),0],['g',2,ci(0,0,18),0]],
+legba:[['b',3.4,'M0 -84V84M-84 0H84',0],['r',3,'M0 -24L24 0L0 24L-24 0Z',0],['g',2.6,'M0 -14L14 0L0 14L-14 0Z',0],['b',3,cu(0,-72,14)+cu(0,72,-14,-1),1],['b',3,'M84 0c10 -2 12 -16 2 -18c-8 0 -8 9 -2 9M84 0c10 2 12 16 2 18c-8 0 -8 -9 -2 -9',1],['r',3.8,'M52 82V28a9 9 0 0 1 18 0v8',0],['g',2.6,st(-56,54,12)+st(-50,-50,12)+st(50,-50,12),0],['b',2.4,'M-22 -44H-10M10 -44H22M-22 44H-10M10 44H22',0]],
+danbala:[['b',2.8,'M0 -44V90M-20 90H20',0],['g',4,snake,0],['s',4,snake,2],['g',3,ci(0,-66,8,12),0],['r',2.4,st(0,-92,6)+st(82,-6,7)+st(-82,-6,7),0],['g',2,'M50 -58l6 -4M58 -42h8M60 62l8 6M46 72l6 8M22 10l-7 3M24 24l-6 5',0],['s',2,'M-50 -58l-6 -4M-58 -42h-8M-60 62l-8 6M-46 72l-6 8M-22 10l7 3M-24 24l6 5',0]],
+agwe:[['s',3.6,'M-78 26C-60 62 60 62 78 26Z',0],['s',2.2,'M-68 38H68M-54 26V48M-36 26V52M-18 26V54M0 26V54M18 26V54M36 26V52M54 26V48',0],['b',3.4,'M0 26V-90',0],['b',3,'M5 -78C46 -60 60 -16 58 16H5Z',1],['s',2,'M5 -50L43 -40M5 -24L55 -14M20 -68V16M36 -54V16',1],['r',3,'M0 -90L26 -84L0 -76',0],['s',3,wave(72)+wave(86),0],['g',2.4,st(80,-52,8),1]],
+freda:[['p',4,'M0 82C-88 24 -86 -48 -42 -52C-16 -54 0 -34 0 -22',1],['p',2.4,'M0 60C-62 16 -62 -34 -36 -36C-16 -36 0 -18 0 -4',1],['g',2,'M-52 -10L0 42M-40 -26L10 24M52 -10L0 42M40 -26L-10 24',0],['g',3,'M-22 -62L-26 -88L-12 -76L0 -94L12 -76L26 -88L22 -62Z',0],['s',2.6,cu(56,-58,14)+cu(62,52,-14,1),1],['g',2.4,st(84,8,7),1]],
+danto:[['r',4,'M0 84C-88 26 -86 -44 -42 -48C-16 -50 0 -32 0 -18',1],['b',2.6,'M0 62C-62 18 -62 -30 -36 -32C-16 -32 0 -14 0 0',1],['i',3.4,'M-5 -58V40L0 56L5 40V-58',0],['g',4,'M-20 -58H20M0 -60V-88',0],['g',3,ci(0,-92,4),0],['r',2.4,'M0 0l22 -10M0 14l28 -8M0 28l22 -4',1],['b',2.6,cu(56,-56,14)+cu(62,54,-14,1),1],['r',2.4,st(84,6,7),1]],
+ogou:[['r',3.4,'M-30 -30H30V30H-30Z',0],['r',2.2,'M-30 -10H30M-30 10H30M-10 -30V30M10 -30V30',0],['b',4,'M-66 74C-24 44 40 -14 68 -78C36 -34 -20 24 -72 66Z',1],['g',3.4,'M-78 52L-52 80M-68 70L-84 86',1],['r',3,'M0 -30V-92M0 30V92',0],['b',2.8,'M0 -88L22 -78L0 -66',1],['g',2.4,st(74,0,9),1],['r',2.4,cu(0,80,-10),1]],
+zaka:[['n',3.6,'M0 -58V92',0],['n',3,'M0 70C34 60 50 34 54 8C26 18 6 42 0 60M0 26C28 16 42 -6 44 -28C20 -18 4 4 0 18',1],['g',3,ci(0,-72,10,20),0],['g',2,'M-9 -80H9M-10 -72H10M-9 -64H9M0 -91V-53',0],['b',3.6,'M86 74L68 50C96 26 88 -8 58 -20C78 0 76 26 60 40',0],['b',3,'M-88 34H-56V76H-88ZM-84 34C-84 10 -60 10 -60 34M-88 48H-56',0],['n',2.4,st(-66,-44,8)+st(66,-56,8),0],['g',3,'M-34 92H34',0]],
+simbi:[['s',3,'M0 -92V92M-70 0H70',0],['n',4,'M-26 86C40 72 34 44 0 34C-36 22 -36 -8 0 -20C34 -32 34 -62 6 -70C-10 -74 -18 -62 -8 -56',0],['s',2.8,'M50 -14L70 0L50 14',1],['s',2.4,st(54,-52,12)+st(54,52,12),1],['n',2.6,cu(0,-80,12),1],['s',2.8,wave(94,4),0],['g',2.2,ci(0,7,8),0]],
+granbwa:[['n',3.6,'M8 88C12 50 8 30 14 8C36 2 64 -14 70 -44C50 -40 30 -30 16 -18C22 -44 16 -66 0 -82',1],['n',2.4,'M14 8L66 -40M0 -76V84',1],['g',2.4,'M70 -44c14 -2 20 -14 16 -26c-14 2 -20 14 -16 26M44 -30c-4 -16 4 -26 16 -30c4 14 -4 26 -16 30M16 -56c8 -14 18 -18 30 -16c-4 14 -16 20 -30 16',1],['n',3,'M8 88C28 82 44 86 60 94M10 72C34 62 56 66 78 78',1],['b',2.6,ci(0,-34,9),0],['r',2.4,st(48,34,8),1]],
+ayizan:[['g',4,'M-62 74L0 -74L62 74',0],['s',3.4,'M-62 -48L0 92L62 -48',0],['g',2.6,cu(62,74,-12,1)+cu(62,-48,13),1],['n',2.8,'M0 -74C20 -76 34 -88 38 -100M0 -74C22 -66 42 -68 56 -78',1],['s',2.4,'M-34 14H34',0],['r',2.4,st(0,12,9)+st(-78,12,7)+st(78,12,7),0]],
+marasa:[['b',3.6,ci(0,0,20),0],['r',3.6,ci(58,0,20),1],['g',2.4,'M-20 0H20M0 -20V20',0],['g',2.4,'M38 0H78M58 -20V20',1],['b',3,'M20 0H38',1],['n',2.8,'M0 -20V-78M0 -36C16 -38 24 -48 24 -60C10 -60 2 -50 0 -42M0 20V78',0],['n',2.8,'M58 -20V-58M58 20V58M58 -32C70 -34 76 -42 76 -50C66 -50 60 -44 58 -38',1],['g',2.4,st(30,48,8)+st(30,-54,6),1],['b',3,'M-78 86H78',0]],
+gede:[['v',3.6,'M-7 34V-32H-42V-46H-7V-86H7V-46H42V-32H7V34Z',0],['i',3.4,'M-34 34H34V54H52V74H70V92H-70V74H-52V54H-34Z',0],['v',2.4,'M-34 54H34M-52 74H52',0],['v',3,'M74 -14V46M60 4H88',1],['i',2.8,'M62 46H86V58H62Z',1],['g',2.4,st(66,-60,9),1],['v',2.6,cu(0,-24,12),1]],
+soul:[['g',2.4,st(0,-84,12),0],['i',3.6,ci(0,-48,13),0],['i',3.6,'M0 -31C24 -30 28 -18 32 18C32 26 25 26 24 19L18 -8C16 18 20 40 17 84C16 92 6 92 5 84L0 36',1],['s',2.8,ci(0,6,56,72),0],['g',2.6,ci(0,2,90,92),0],['g',2,rays(0,2,78,84,40),0],['r',4,ci(0,-8,3.4),0]],
+govi:[['w',4,'M16 -34C18 -18 58 -10 54 28C50 56 28 64 0 64',1],['w',3.6,'M-22 -34H22M-18 -42H18',0],['y',3,'M0 -4V44M-24 20H24',0],['y',2.4,st(-30,2,5)+st(30,2,5)+st(-28,42,5)+st(28,42,5),0],['y',2.4,'M0 -50V-96M12 -50L22 -90M24 -46L44 -78',1],['w',3,wave(78)+wave(93),0]],
+drum:[['w',4,ci(0,-66,40,13),0],['w',3.6,'M40 -66L24 82',1],['w',3.6,'M-24 82C-12 90 12 90 24 82',0],['r',5,'M-38 -40C-14 -28 14 -28 38 -40',0],['y',2.8,'M-37 -36L-24 16L-12 -28L0 20L12 -28L24 16L37 -36',0],['r',5,'M-30 20C-10 29 10 29 30 20',0],['y',3,'M46 -50L38 -36',1],['w',2.4,'M58 -70C70 -56 70 -38 60 -26M72 -80C90 -60 90 -34 76 -16',1]],
+eye:[['b',4,'M-76 0C-40 -46 40 -46 76 0C40 46 -40 46 -76 0Z',0],['s',3.4,ci(0,0,26),0],['r',6,ci(0,0,8),0],['g',2.4,rays(0,0,14,23,14),0],['g',2.8,rays(0,0,60,92,8,Math.PI/8),0],['r',3,'M0 -46V-94M0 46V94',0],['b',2.8,cu(0,-80,12)+cu(0,80,-12,1),1],['g',2.2,st(86,-34,6)+st(86,34,6),1]]};
+/* One accent per sign, bone for the rest; then finer ritual work is laid over the main lines. */
+const el=document.createElementNS('http://www.w3.org/2000/svg','path');
+const along=(d,step,f)=>{el.setAttribute('d',d);const L=el.getTotalLength();let o='';for(let q=step/2,k=0;q<L;q+=step,k++){const a=el.getPointAtLength(q),b=el.getPointAtLength(Math.min(L,q+.6)),h=Math.hypot(b.x-a.x,b.y-a.y)||1;o+=f(a.x,a.y,-(b.y-a.y)/h,(b.x-a.x)/h,k)}return o};
+const fx=v=>v.toFixed(1);
+const comb=(d,step,n,m=0)=>along(d,step,(x,y,u,v)=>`M${fx(x+u*m)} ${fx(y+v*m)}L${fx(x+u*n)} ${fx(y+v*n)}`);
+const beads=(d,step,n,r=1.5)=>along(d,step,(x,y,u,v)=>ci(+fx(x+u*n),+fx(y+v*n),r));
+const dia=(x,y,a,b=a)=>`M${x} ${y-b}L${x+a} ${y}L${x} ${y+b}L${x-a} ${y}Z`;
+const tower=(x,y0,y1,n,a)=>Array.from({length:n},(_,k)=>dia(x,y0+(y1-y0)*(k+.5)/n,a,Math.abs(y1-y0)/n/2)).join('');
+const fin=(y,f)=>cu(0,y,f*11)+cu(0,y+f*9,f*7);
+const HEART='M0 82C-88 24 -86 -48 -42 -52C-16 -54 0 -34 0 -22',HD='M0 84C-88 26 -86 -44 -42 -48C-16 -50 0 -32 0 -18';
+const ring=(R,n)=>ci(0,0,R)+rays(0,0,R-5,R,n);
+const ACC={poto:'r',light:'gy',legba:'r',danbala:'r',agwe:'r',freda:'p',danto:'r',ogou:'r',zaka:'n',simbi:'s',granbwa:'n',ayizan:'r',marasa:'r',gede:'v',soul:'r',govi:'y',drum:'r',eye:'r'};
+const MORE={
+poto:[['w',1.5,comb(snake,5,-7)+beads(snake,9,6.5),1],['r',1.6,tower(0,-48,72,9,4),0],['w',1.4,ring(98,72)+ci(0,0,91),0],['w',1.6,'M-58 94L-46 84M58 94L46 84M-46 84L-34 74M46 84L34 74',0],['r',1.8,dia(75,10,9)+dia(75,10,14),1],['w',1.5,'M40 -84C54 -92 66 -84 60 -74C56 -68 48 -74 53 -79M44 52C58 46 70 52 74 62',1]],
+light:[['w',1.2,rays(0,0,30,92,84,.03),0],['w',1.4,ci(0,0,30)+ci(0,0,62),0]],
+legba:[['w',1.5,tower(0,-70,-26,5,5)+tower(0,26,70,5,5)+comb('M26 0H78',6,5,-5),0],['w',1.5,comb('M-26 0H-78',6,5,-5),0],['w',1.6,dia(0,0,34)+dia(0,0,40)+rays(0,0,42,49,24),0],['r',1.8,ci(0,0,5)+dia(0,0,9),0],['w',1.6,'M26 -26C44 -28 40 -46 28 -44M26 26C44 28 40 46 28 44',1],['w',1.6,ci(-56,54,17)+ci(-50,-50,17)+ci(50,-50,17),0],['r',1.5,comb('M52 80V30',7,-5),0],['w',1.4,ring(98,64),0]],
+danbala:[['w',1.5,comb(snake,4.6,-8)+beads(snake,8,7),1],['w',1.6,tower(0,-40,88,10,6),0],['w',1.4,ci(0,-66,12,17)+rays(0,-66,20,27,18),0],['w',1.8,'M-34 90H34M-46 97H46',0],['r',1.8,'M24 -50l-9 6M24 -50l-10 0',1],['w',1.6,cu(74,56,-14)+cu(66,-74,12)+st(84,30,6),1],['w',1.4,ci(82,-6,12),1]],
+agwe:[['w',1.5,comb('M-78 26C-60 62 60 62 78 26',6,-6),0],['w',1.4,'M5 -64L30 -56M5 -37L50 -26M5 -11L58 -1M12 -73V16M28 -62V16M44 -44V16',1],['w',2.6,wave(64,4)+wave(79)+wave(94,6),0],['r',1.6,tower(0,-74,20,8,3),0],['w',1.8,cu(82,8,13)+cu(70,-70,12),1],['r',2,st(0,44,7)+st(36,41,5)+st(-36,41,5),0]],
+freda:[['w',1.5,beads(HEART,7,6,1.6)+comb(HEART,5,-6),1],['w',1.3,'M-46 -24L4 26M-54 2L-6 50M-24 -30L20 14M46 -24L-4 26M54 2L6 50M24 -30L-20 14',0],['p',2,dia(0,8,8)+dia(0,8,13)+ci(0,8,3),0],['w',1.5,ci(-26,-91,2.5)+ci(0,-97,2.5)+ci(26,-91,2.5)+'M-22 -67H22',0],['w',1.6,cu(70,-38,10)+cu(74,34,-10),1]],
+danto:[['w',1.5,beads(HD,7,6,1.6)+comb(HD,5,-6),1],['w',1.3,'M-34 -20L-8 6M-46 -8L-8 30M-44 14L-8 48M34 -20L8 6M46 -8L8 30M44 14L8 48',0],['w',1.4,'M0 -52V46',0],['r',1.8,ci(28,-12,5)+dia(28,-12,10)+'M26 36l-6 5l6 6l6 -6z',1],['w',1.7,cu(20,-70,10)+cu(74,-34,10)+cu(76,38,-10),1]],
+ogou:[['w',1.5,comb('M-66 74C-24 44 40 -14 68 -78',6,-7),1],['r',1.5,dia(0,0,42)+dia(0,0,48),0],['w',1.6,tower(0,-64,-32,4,5)+tower(0,32,76,5,5),0],['w',1.8,rays(74,0,12,19,12)+ci(74,0,21),1],['w',1.6,cu(30,-84,11)+cu(26,86,-10)+st(38,64,6),1],['w',1.4,ring(98,64),0]],
+zaka:[['w',1.4,comb('M4 16C28 16 42 -6 44 -28',5,5)+comb('M4 60C34 60 50 34 54 8',5,5),1],['w',1.4,'M-86 56L-58 74M-58 56L-86 74M-86 41H-58',0],['w',1.5,'M-46 97H46M-34 92L-46 97M34 92L46 97'+rays(0,-72,23,29,18),0],['w',1.6,cu(-74,-14,12)+cu(76,-58,12)+cu(-40,-72,-10,-1),0],['w',1.4,comb('M68 50C96 26 88 -8 58 -20',6,-5),0]],
+simbi:[['w',1.5,comb('M-26 86C40 72 34 44 0 34C-36 22 -36 -8 0 -20C34 -32 34 -62 6 -70',4.6,-7),0],['w',1.5,comb('M12 0H64',6,4,-4)+ci(54,-52,17)+ci(54,52,17),1],['w',1.6,dia(0,-90,5)+dia(0,-6,11)+wave(88,3),0],['s',1.8,cu(84,-22,10)+cu(84,22,-10),1]],
+granbwa:[['w',1.5,comb('M14 8C36 2 64 -14 70 -44',5,-6)+comb('M8 88C12 50 8 30 14 8',6,6),1],['w',1.5,tower(0,4,84,8,4),0],['w',1.8,ci(0,-34,14)+rays(0,-34,16,22,14)+st(0,-34,5),0],['n',1.7,cu(20,-86,10)+'M84 30c12 -8 12 -22 2 -28c-10 8 -10 20 -2 28M84 30V62',1]],
+ayizan:[['w',1.5,comb('M0 -74L62 74',6,-6),1],['w',1.5,comb('M62 -48L0 92',6,-6),1],['w',1.5,dia(0,12,17)+dia(0,12,23),0],['w',1.6,ci(78,12,12)+cu(28,-52,-9)+cu(80,-20,10),1],['w',1.6,comb('M0 -74C20 -76 34 -88 38 -100',4,6)+comb('M0 -74C22 -66 42 -68 56 -78',4,6),1]],
+marasa:[['w',1.5,ci(0,0,25)+rays(0,0,20,25,20),0],['w',1.5,ci(58,0,25)+rays(58,0,20,25,20),1],['r',1.6,dia(0,0,8),0],['r',1.6,dia(58,0,8),1],['w',1.5,tower(0,28,82,6,4),0],['w',1.5,tower(58,28,58,3,4)+cu(84,-50,10)+cu(30,-78,10),1],['w',1.6,comb('M-78 86H78',6,7),0]],
+gede:[['w',1.5,tower(0,-82,32,10,4)+comb('M-34 34H34',6,-5),0],['w',1.5,'M-22 34V54M0 34V54M22 34V54M-46 74V92M-23 74V92M0 74V92M23 74V92M46 74V92M-36 54V74M-12 54V74M12 54V74M36 54V74',0],['w',1.6,dia(52,-39,8)+cu(20,-78,11)+ci(66,-60,14)+cu(86,2,10),1],['v',1.8,dia(0,-39,13)+dia(0,-39,18),0]],
+soul:[['w',1.4,ci(0,2,97)+rays(0,2,90,97,90)+rays(0,-84,14,20,16),0],['w',1.3,beads('M0 -66C-56 -66 -56 78 0 78',6,5,1.3),1],['r',1.6,ci(0,-8,8)+rays(0,-8,10,16,14),0],['w',1.4,tower(0,4,34,4,3),0]],
+govi:[['w',1.5,comb('M16 -34C18 -18 58 -10 54 28C50 56 28 64 0 64',5,6),1],['w',1.5,'M-54 14C-30 4 30 4 54 14M-54 30C-30 40 30 40 54 30'+dia(0,20,10)+dia(0,20,16),0],['y',1.8,'M6 -50L10 -94M18 -50L34 -86M28 -44L56 -70',1],['w',2.2,wave(70,4)+wave(86)+wave(98,5),0]],
+drum:[['w',1.5,ci(0,-66,33,9)+comb('M-28 60C-10 68 10 68 28 60',5,6),0],['w',1.4,'M-22 30L0 74L22 30M-12 28L0 54L12 28',0],['w',1.6,dia(0,46,7)+rays(0,-66,4,12,8),0]],
+eye:[['w',1.5,comb('M-76 0C-40 -46 40 -46 76 0',5,-8)+comb('M76 0C40 46 -40 46 -76 0',5,-8),0],['w',1.5,ci(0,0,31)+rays(0,0,26,31,36),0],['r',1.6,tower(0,-92,-48,5,4)+tower(0,48,92,5,4),0],['w',1.4,ring(98,72)+ci(0,0,91),0]]};
+for(const k in V)V[k]=V[k].map(([c,w,d,m])=>[ACC[k].includes(c)?(c==='y'?'g':c):'w',w*.8,d,m]).concat(MORE[k].map(([c,w,d,m])=>[c==='y'?'g':c,w*.8,d,m]));
+const LW=[
+['danbala','Danbala','Danbala et Ayida Wedo','Rada','Saint Patrick, parfois Moïse','Le ciel, l’arc-en-ciel, la paix','Le vieux serpent et son épouse arc-en-ciel. Sa couleur est le blanc et on lui offre un œuf. Quand il vient, il ne parle pas&nbsp;: il siffle.'],
+['agwe','Agwe','Agwe Tawoyo','Rada','Saint Ulrich','La mer, les bateaux','Le maître de la mer. Ses offrandes partent sur une barque&nbsp;; si elle coule vite, il a accepté. Lasirèn règne à ses côtés.'],
+['freda','Freda','Ezili Freda','Rada','La Vierge des Douleurs','L’amour, la beauté, le luxe','Elle aime le parfum, la dentelle et le vin fin. Ses visites s’achèvent souvent en larmes, car le monde n’est jamais assez beau.'],
+['danto','Dantò','Ezili Dantò','Petwo','La Vierge noire à l’Enfant','La mère, le travail, la défense','Mère courage, le couteau à la main et l’enfant dans les bras. Elle défend ceux que l’on opprime. L’Empereur Nono lui a consacré une vidéo.'],
+['ogou','Ogou','Ogou Feray','Nago','Saint Jacques le Majeur','Le fer, le feu, la justice','Le guerrier au sabre et au foulard rouge. Il donne la force de tenir et de diriger, mais son pouvoir peut aussi blesser.'],
+['zaka','Zaka','Kouzen Zaka','Selon les maisons','Saint Isidore','La terre, la récolte','Le cousin paysan, en chapeau de paille, avec sa besace. Il travaille dur, compte bien et n’oublie aucune dette.'],
+['simbi','Simbi','Les Simbi','Kongo et Petwo','Selon les maisons','Les sources, la connaissance','Gardiens des eaux douces, venus du monde kongo. Discrets, ils connaissent les remèdes et les passages.'],
+['granbwa','Gran Bwa','Gran Bwa','Petwo','Saint Sébastien','La forêt, les feuilles','Le grand arbre. Il garde les feuilles qui soignent. On entre dans son domaine avec respect.'],
+['ayizan','Ayizan','Ayizan et Loko','Rada','Sainte Claire, saint Joseph','Le temple, l’initiation','Le couple des premiers prêtres. Loko veille sur l’ounfò, Ayizan sur la pureté du rite et la palme.'],
+['marasa','Marasa','Les Marasa','Au-dessus des nations','Côme et Damien','Les jumeaux, l’enfance','Les jumeaux sacrés, servis parmi les premiers. Avec eux, un et un font trois.'],
+['legba','Legba','Papa Legba','Rada','Saint Pierre','La barrière, le carrefour','Le vieil homme à la canne. On lui demande d’ouvrir la barrière avant de saluer tous les autres.'],
+['gede','Gede','Bawon Samdi et les Gede','Gede','Saint Gérard','La mort, le rire, la guérison','Le Bawon garde le cimetière. Les Gede plaisantent, car ils n’ont plus rien à craindre. Ils aiment et protègent les enfants.']];
+const BK=[
+['Jean Price-Mars','Ainsi parla l’oncle',1928,'Le livre haïtien qui a rendu au vodou sa dignité de religion.'],
+['Maya Deren','Divine Horsemen',1953,'Le regard d’une cinéaste, attentive à la danse, à l’âme et aux eaux.'],
+['Alfred Métraux','Le vaudou haïtien',1958,'La grande description ethnographique des rites. Pour commencer en français.'],
+['Laënnec Hurbon','Dieu dans le vaudou haïtien',1972,'Un sociologue et théologien haïtien sur Dieu, les lwa et la personne.'],
+['Robert Farris Thompson','Flash of the Spirit',1983,'Les racines fon et kongo des vèvè et des arts sacrés.'],
+['Carolyn Fick','The Making of Haiti',1990,'La révolution vue par ceux qui l’ont faite, dans les champs.'],
+['Karen McCarthy Brown','Mama Lola',1991,'La vie d’une manbo, de Port-au-Prince à Brooklyn. Le plus humain de tous.'],
+['Leslie Desmangles','The Faces of the Gods',1992,'Comment le vodou et le catholicisme vivent côte à côte.'],
+['Laënnec Hurbon','Les mystères du vaudou',1993,'Court, illustré, en français.'],
+['Joan Dayan','Haiti, History, and the Gods',1995,'La mémoire de l’esclavage inscrite dans les lwa.'],
+['Donald Cosentino (dir.)','Sacred Arts of Haitian Vodou',1995,'Autels, drapeaux et vèvè en images.'],
+['Claudine Michel','Aspects éducatifs et moraux du vodou haïtien',1995,'L’éthique du vodou, trop souvent oubliée.'],
+['David Geggus','Haitian Revolutionary Studies',2002,'L’enquête critique sur le Bois Caïman.'],
+['Bellegarde-Smith et Michel (dir.)','Haitian Vodou: Spirit, Myth, and Reality',2006,'Des chercheurs haïtiens parlent de leur propre tradition.'],
+['Max Beauvoir','Le Grand Recueil sacré',2008,'Les chants du vodou, réunis par un oungan.'],
+['Kate Ramsey','The Spirits and the Law',2011,'L’histoire des lois contre le vodou.'],
+['Benjamin Hebblethwaite','Vodou Songs in Haitian Creole and English',2012,'Chants bilingues et dictionnaire des termes.'],
+['Benjamin Hebblethwaite','A Transatlantic History of Haitian Vodou',2021,'Des royaumes d’Afrique de l’Ouest au rite rada.']];
+$('books').innerHTML=BK.map(b=>`<li>${b[0]}, <cite>${b[1]}</cite>, ${b[2]}<p>${b[3]}</p></li>`).join('');
+const svg=k=>`<svg viewBox="-104 -104 208 208" fill="none" stroke-linecap="round" aria-hidden="true">${V[k].map(([c,w,d,m])=>`<g stroke="${COL[c]}" stroke-width="${w*1.15}">${m<2?`<path d="${d}"/>`:''}${m?`<path transform="scale(-1 1)" d="${d}"/>`:''}</g>`).join('')}</svg>`;
+$('pick').innerHTML=LW.map(l=>`<button type="button" data-k="${l[0]}" aria-pressed="false">${svg(l[0])}${l[1]}</button>`).join('');
+
+/* ---------- signs become points, in the order a hand would trace them ---------- */
+const cv=$('grain'),N=innerWidth<700?24000:56000,cache={},rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const RGB=Object.fromEntries(Object.entries(COL).map(([k,v])=>[k,rgb(v)]));
+function sample(k){
+  if(cache[k])return cache[k];
+  const T=[];let sum=0;const S=V[k];
+  S.forEach(([c,w,d,m],n)=>{el.setAttribute('d',d);const L=el.getTotalLength(),st=Math.max(.55,L/2600);
+    for(let q=0;q<=L;q+=st){const p=el.getPointAtLength(q),o=n/S.length*.62+q/L*.38;
+      for(const f of m===0?[1]:m===1?[1,-1]:[-1]){sum+=st*Math.sqrt(w);T.push([p.x*f/208,p.y/208,c,o,w/208,sum])}}});
+  const P=new Float32Array(N*4),O=new Float32Array(N),C=new Uint8Array(N*4);
+  for(let i=0;i<N;i++){const t=((i*.61803398875)%1)*sum;let a=0,b=T.length-1;while(a<b){const h=(a+b)>>1;T[h][5]<t?a=h+1:b=h}
+    const p=T[a],g=()=>(Math.random()+Math.random()-1)*p[4]*.62,l=i%20,z=l<16?0:l<18?1:l<19?2:3;
+    P[i*4]=p[0]+g();P[i*4+1]=p[1]+g();P[i*4+2]=[0,-.32,-.68,-1.1][z];P[i*4+3]=[1,.34,.2,.12][z];O[i]=p[3];C.set(RGB[p[2]],i*4)}
+  return cache[k]={P,O,C};
+}
+const MOVE={danbala:1,simbi:1,ogou:2,agwe:3,gede:4,freda:5,danto:5,zaka:6,granbwa:6,ayizan:6,govi:7,light:8,drum:9,soul:10,eye:10,poto:10,marasa:10,legba:0};
+const VS=`attribute vec4 a,b,s;attribute vec3 ca,cb;attribute float o;
+uniform vec3 A,B;uniform vec2 R,M,Y;uniform float t,p,burst,dpr,big;uniform int ma,mb;varying vec4 v;
+mat2 rot(float x){float c=cos(x),d=sin(x);return mat2(c,-d,d,c);}
+vec3 act(vec3 q,int m){
+ if(m==1){q.x+=sin(q.y*10.-t*1.7)*.02;q.y+=sin(t*.6)*.012;}
+ else if(m==2){float k=exp(-fract(t*.62)*6.);q.xy*=1.+k*.07;q.xy+=(s.xy-.5)*k*.07;}
+ else if(m==3){q.xy=rot(sin(t*.8)*.1)*q.xy;q.y+=sin(q.x*9.+t*1.7)*.012;}
+ else if(m==4){float k=pow(max(0.,sin(t*.62)),12.);q.xy+=(s.xy-.5)*k*.8;q.z+=(s.z-.5)*k*1.2;}
+ else if(m==5){float f=fract(t*.8);q.xy*=1.+.045*exp(-f*7.)+.03*exp(-max(0.,f-.22)*7.)*step(.22,f);}
+ else if(m==6){float h=.5-q.y;q.x+=sin(t*.8+h*2.4)*.05*h*h;}
+ else if(m==7){float r=length(q.xy);q.xy*=1.+sin(r*24.-t*2.)*.012;q.y+=sin(t*.7)*.014;}
+ else if(m==8){q.xy=rot(t*.05*(1.-length(q.xy)))*q.xy*(1.+sin(t*.5)*.02);}
+ else if(m==9){float k=exp(-fract(t*1.24)*8.);q.y+=sin(q.x*30.)*k*.016;q.xy*=1.+k*.03;}
+ else if(m==10){q.xy*=1.+sin(t*.75)*.016;}
+ return q;}
+vec3 put(vec3 q,vec3 C){q.xz=rot(Y.x)*q.xz;q.yz=rot(Y.y)*q.yz;float k=1.9/(1.9-q.z);return vec3(C.xy+q.xy*k*C.z,k);}
+void main(){
+ float e=clamp((p*1.55-o*.95-s.x*.12)/.48,0.,1.);e=e*e*(3.-2.*e);float w=sin(3.14159*e);
+ vec3 x=put(act(a.xyz,ma),A),y=put(act(b.xyz,mb),B),q=mix(x,y,e);
+ float th=s.y*6.283+e*5.+t*.2;q.xy+=vec2(cos(th),sin(th*1.3)-.5)*w*(50.+190.*s.z);
+ q.xy+=(x.xy-A.xy)*w*burst*(1.+3.*s.z);
+ q.xy+=vec2(sin(t*(.4+s.z)+s.w*50.),cos(t*(.3+s.x)+s.y*50.))*.7;
+ float al=mix(a.w,b.w,e)*(.74+.26*sin(t*1.5+s.w*300.)),sz=(.75+s.y*.95)*q.z*mix(max(1.,A.z/540.),max(1.,B.z/540.),e)*(1.+burst*w*2.5);
+ if(s.w>.972){q.xy=vec2(fract(s.x+sin(t*.05+s.y*9.)*.05),fract(s.y-t*(.006+s.z*.012)))*R;al=.12+.45*s.z*(.5+.5*sin(t+s.x*40.));sz=.8+s.z*1.6;}
+ vec2 d=q.xy-M;float n=exp(-dot(d,d)/9000.);al=min(1.,al*(1.+n*1.2));sz*=1.+n*.45;q.xy+=normalize(d+.01)*n*7.;
+ v=vec4(mix(ca,cb,e)*(1.+n*.25),al);
+ gl_Position=vec4(q.x/R.x*2.-1.,1.-q.y/R.y*2.,0.,1.);gl_PointSize=max(1.,sz*dpr*1.45*big);}`;
+const FS=`precision mediump float;varying vec4 v;uniform highp float big;void main(){float d=length(gl_PointCoord-.5)*2.;
+ if(big>1.5){float g=pow(max(0.,1.-d),2.)*.05*v.a;gl_FragColor=vec4(v.rgb*g,0.);}
+ else{float g=smoothstep(1.,.45,d)*v.a;gl_FragColor=vec4(min(v.rgb,1.)*g,g);}}`;
+const BG=`precision highp float;uniform vec2 R,L;uniform vec3 C;uniform float t,wet,pw;
+float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+float fb(vec2 p){float a=.5,r=0.;for(int i=0;i<4;i++){r+=a*n(p);p=p*2.03+7.1;a*=.5;}return r;}
+void main(){vec2 u=vec2(gl_FragCoord.x,R.y-gl_FragCoord.y)/R.y,l=L/R.y;float q=fb(u*2.1+vec2(t*.02,t*.035)),f=fb(u*2.6+q*1.7-vec2(t*.03,-t*.05));
+ float d=distance(u,l);vec3 c=vec3(.018,.012,.02)+C*(exp(-d*d*4.6)*(.12+1.25*f*f)*pw+.16*f*f);
+ float ray=pow(.5+.5*sin(u.x*7.+q*5.+u.y*1.2),7.)*(1.-u.y)*.5+pow(f,3.)*.5;c+=wet*C*ray*.75;
+ c+=(h(gl_FragCoord.xy+fract(t))-.5)/170.;gl_FragColor=vec4(c,1.);}`;
+const make=(g,v,f)=>{const P=g.createProgram();for(const [t,c] of [[g.VERTEX_SHADER,v],[g.FRAGMENT_SHADER,f]]){const q=g.createShader(t);g.shaderSource(q,c);g.compileShader(q);if(!g.getShaderParameter(q,g.COMPILE_STATUS))throw Error(g.getShaderInfoLog(q));g.attachShader(P,q)}g.linkProgram(P);if(!g.getProgramParameter(P,g.LINK_STATUS))throw Error(g.getProgramInfoLog(P));g.useProgram(P);const c={};return[P,k=>c[k]===undefined?c[k]=g.getUniformLocation(P,k):c[k]]};
+const mist=$('mist');let gl,bg,U,UB,prog,ok=true;
+try{gl=cv.getContext('webgl',{antialias:false,premultipliedAlpha:true,alpha:true});bg=mist.getContext('webgl',{antialias:false,premultipliedAlpha:true});[prog,U]=make(gl,VS,FS);const q=make(bg,'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}',BG);UB=q[1];
+  bg.bindBuffer(bg.ARRAY_BUFFER,bg.createBuffer());bg.bufferData(bg.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),bg.STATIC_DRAW);bg.enableVertexAttribArray(0);bg.bindAttribLocation(q[0],0,'a');bg.vertexAttribPointer(bg.getAttribLocation(q[0],'a'),2,bg.FLOAT,false,0,0)}
+catch(e){ok=false;console.warn(e)}
+const figs=[...document.querySelectorAll('main .fig')],secs=[...document.querySelectorAll('main section')],gate=$('gatefig'),root=document.documentElement;
+/* the colour of the dark at each depth: colour, strength, water */
+const TINT={top:['#a3182e',1,0],lumiere:['#d79a42',1.05,0],carrefour:['#8c1a2c',.85,0],lwa:['#7a1f33',.85,0],sol:['#a3532a',.8,0],lignees:['#4a2f6e',.55,0],ame:['#4340c8',1,0],eaux:['#1286ae',1.1,1],histoire:['#c0142f',1.15,0],idees:['#5a2836',.5,0],consulter:['#c01c36',1.1,0],livres:['#4a2f3a',.45,0]};
+const LTINT={agwe:'#1a7396',simbi:'#1f8a94',gede:'#6a45b8',granbwa:'#6d7a2a',zaka:'#7c7a2c',freda:'#a83c5c',danto:'#b01530',ogou:'#c01f2a',danbala:'#7d7466',ayizan:'#8a6a34',marasa:'#8c2f3a',legba:'#8c1a2c'};
+let W,H,dpr,mx=-9999,my=-9999,yaw=0,pit=0,from=null,to=null,figA=null,figB=null,key='',when=-1e9,burst=0,hold=0,holding=false,gated=false,draw=N,slow=0,tc=[.3,.05,.09],tl=[0,0],tw=0,tp=0,depth=0;
+const buf={};
+function up(name,data,size,type){const l=gl.getAttribLocation(prog,name);if(l<0)return;if(!buf[name])buf[name]=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf[name]);gl.bufferData(gl.ARRAY_BUFFER,data,gl.DYNAMIC_DRAW);gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,size,type||gl.FLOAT,type===5121,type===5121?4:0,0)}
+function size(){W=innerWidth;H=innerHeight;dpr=Math.min(devicePixelRatio||1,2);if(!ok)return;cv.width=W*dpr;cv.height=H*dpr;gl.viewport(0,0,cv.width,cv.height);const q=W<700?.45:.4;mist.width=W*q;mist.height=H*q;bg.viewport(0,0,mist.width,mist.height)}
+size();
+if(ok){const S=new Float32Array(N*4).map(()=>Math.random());up('s',S,4);
+  const P=new Float32Array(N*4);for(let i=0;i<N;i++){const a=Math.random()*6.283,q=.5+Math.random()*1.1;P[i*4]=Math.cos(a)*q;P[i*4+1]=Math.sin(a)*q;P[i*4+2]=Math.random()*-1.5;P[i*4+3]=.05}
+  to={P,O:new Float32Array(N),C:new Uint8Array(N*4).fill(220)};gl.enable(gl.BLEND);gl.clearColor(0,0,0,0)}
+else figs.forEach(f=>f.innerHTML=svg(f.dataset.fig));
+function turnTo(f,now,b=0){const k=f.dataset.fig;from=to;to=sample(k);figA=figB||f;figB=f;U.ma=U.mb||0;U.mb=MOVE[k]||0;key=k;when=now;burst=b;
+  up('a',from.P,4);up('ca',from.C,3,5121);up('b',to.P,4);up('cb',to.C,3,5121);up('o',to.O,1)}
+const box=(f)=>{const r=f.getBoundingClientRect(),y=r.top+r.height/2;return[r.left+r.width/2,Math.max(-H*.8,Math.min(H*1.8,y)),r.width]};
+let last=0;
+function frame(now){
+  const t=now/1000%5000,dt=Math.min(100,now-last);last=now;
+  let sec=secs[0];for(const q of secs)if(q.getBoundingClientRect().top<H*.55)sec=q;
+  $('lit').style.height=Math.min($('main').offsetHeight,scrollY+H*.5)+'px';
+  depth=Math.min(1,scrollY/Math.max(1,$('eaux').offsetTop));if(sec.id==='eaux')depth=1;else if(secs.indexOf(sec)>secs.indexOf($('eaux')))depth=.35;
+  if(!ok)return;
+  let f=gate;
+  if(!gated){let bd=1e9;for(const q of figs){const r=q.getBoundingClientRect(),d=Math.abs(r.top+r.height/2-H*.5);if(d<bd){bd=d;f=q}}}
+  let p=(now-when)/(burst?2600:2900);
+  if((f!==figB||f.dataset.fig!==key)&&(p>.42||RM||!figB))turnTo(f,now,gated?0:figB===gate?1:0),p=0;
+  if(gated){hold=Math.max(0,Math.min(1,hold+(holding?dt/1500:-dt/1300)));p=.16+hold*.95;if(hold>=1)enter()}
+  if(RM)p=1.1;p=Math.min(1.1,p);
+  const wy=RM?.12:Math.sin(t*.21)*.2+(mx>-999?(mx/W-.5)*.4:0),wp=RM?.08:Math.cos(t*.16)*.1+(my>-999?(my/H-.5)*.24:0);
+  yaw+=(wy-yaw)*(RM?1:.035);pit+=(wp-pit)*(RM?1:.035);
+  const Bx=box(figB),Ax=figA?box(figA):Bx;
+  /* the dark */
+  const T=gated?['#5a0d1b',.25+hold*1.1,0]:TINT[sec.id],col=rgb(sec.id==='lwa'&&!gated?LTINT[key]||T[0]:T[0]),k=RM?1:1-Math.exp(-dt/420);
+  for(let i=0;i<3;i++)tc[i]+=(col[i]/255-tc[i])*k;tw+=(T[2]-tw)*k;tp+=(T[1]-tp)*k;
+  const on=Bx[1]>-H*.4&&Bx[1]<H*1.4;tl[0]+=((on?Bx[0]:W*.6)-tl[0])*(RM?1:1-Math.exp(-dt/300));tl[1]+=((on?Bx[1]:H*.5)-tl[1])*(RM?1:1-Math.exp(-dt/160));
+  const q=mist.width/W,fl=RM?1:.93+.05*Math.sin(t*6.7)+.03*Math.sin(t*11.3);
+  bg.uniform2f(UB('R'),mist.width,mist.height);bg.uniform2f(UB('L'),tl[0]*q,tl[1]*q);bg.uniform3f(UB('C'),tc[0]*.62,tc[1]*.62,tc[2]*.62);bg.uniform1f(UB('t'),t);bg.uniform1f(UB('wet'),tw);bg.uniform1f(UB('pw'),tp*fl);bg.drawArrays(bg.TRIANGLES,0,3);
+  /* the cornmeal */
+  gl.clear(gl.COLOR_BUFFER_BIT);gl.uniform3f(U('A'),...Ax);gl.uniform3f(U('B'),...Bx);gl.uniform2f(U('R'),W,H);gl.uniform2f(U('M'),mx,my);gl.uniform2f(U('Y'),yaw,pit);
+  gl.uniform1f(U('t'),RM?0:t);gl.uniform1f(U('p'),p);gl.uniform1f(U('burst'),burst);gl.uniform1f(U('dpr'),dpr);gl.uniform1i(U('ma'),RM?0:U.ma);gl.uniform1i(U('mb'),RM?0:U.mb);
+  gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.uniform1f(U('big'),9);gl.drawArrays(gl.POINTS,0,draw/5|0);
+  gl.uniform1f(U('big'),1);gl.drawArrays(gl.POINTS,0,draw);
+  /* keep it fluid on slower machines: fewer grains before fewer frames */
+  if(dt>27&&dt<100){if(++slow>40&&draw>12000){draw=draw*.75|0;slow=0}}else slow=Math.max(0,slow-.5);
+}
+let raf=0;const loop=n=>{frame(n);raf=requestAnimationFrame(loop)};
+const still=()=>requestAnimationFrame(frame);
+/* the threshold */
+function enter(){if(!gated)return;gated=false;holding=false;$('seuil').classList.add('go');$('main').inert=false;document.querySelector('header').inert=false;try{sessionStorage.setItem('seuil','1')}catch(e){}
+  setTimeout(()=>{root.classList.remove('gate')},1400);beat&&thud(1)}
+{let seen=false;try{seen=sessionStorage.getItem('seuil')==='1'}catch(e){}
+ if(ok&&!RM&&!seen&&!location.hash){gated=true;root.classList.add('gate');$('main').inert=true;document.querySelector('header').inert=true;
+  const z=$('seuil');z.addEventListener('pointerdown',e=>{if(e.target.id!=='pass')holding=true});for(const v of ['pointerup','pointercancel','pointerleave'])z.addEventListener(v,()=>holding=false);
+  z.addEventListener('contextmenu',e=>e.preventDefault());
+  z.addEventListener('keydown',e=>{if(e.target.id!=='pass'&&(e.key===' '||e.key==='Enter')){e.preventDefault();holding=true}if(e.key==='Escape')enter()});z.addEventListener('keyup',()=>holding=false);
+  $('pass').addEventListener('click',enter);$('hold').focus({preventScroll:true})}}
+/* sound: a low skin drum that fades as the water rises. Off until asked for. */
+let beat=null,ac=null,sea,out;
+function thud(v){if(!ac)return;const n=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();o.frequency.setValueAtTime(96,n);o.frequency.exponentialRampToValueAtTime(43,n+.16);g.gain.setValueAtTime(v*.8,n);g.gain.exponentialRampToValueAtTime(.001,n+.6);o.connect(g).connect(out);o.start(n);o.stop(n+.62)}
+$('son').addEventListener('click',e=>{const b=e.currentTarget;
+  if(beat){clearInterval(beat);beat=null;out.gain.setTargetAtTime(0,ac.currentTime,.2);b.setAttribute('aria-pressed',false);return}
+  if(!ac){ac=new (window.AudioContext||webkitAudioContext)();out=ac.createGain();out.connect(ac.destination);const B=ac.createBuffer(1,ac.sampleRate*4,ac.sampleRate),d=B.getChannelData(0);let l=0;for(let i=0;i<d.length;i++)d[i]=(l=(l+.02*(Math.random()*2-1))/1.02)*3.5;
+    const n=ac.createBufferSource();n.buffer=B;n.loop=true;const f=ac.createBiquadFilter();f.type='lowpass';f.frequency.value=420;sea=ac.createGain();sea.gain.value=0;n.connect(f).connect(sea).connect(out);n.start()}
+  ac.resume();out.gain.setTargetAtTime(.7,ac.currentTime,.3);b.setAttribute('aria-pressed',true);let k=0;
+  beat=setInterval(()=>{if(document.hidden){sea.gain.setTargetAtTime(0,ac.currentTime,.3);return}const v=[1,0,0,.45,.6,0,0,0][k++%8]*(1-depth*.85);if(v)thud(v);sea.gain.setTargetAtTime(.05+depth*.5,ac.currentTime,.8)},270)});
+if(RM){still();addEventListener('scroll',still,{passive:true})}else{raf=requestAnimationFrame(loop);document.addEventListener('visibilitychange',()=>{cancelAnimationFrame(raf);if(!document.hidden)raf=requestAnimationFrame(loop)})}
+addEventListener('resize',()=>{size();if(RM)still()});
+addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){mx=e.clientX;my=e.clientY}},{passive:true});
+document.addEventListener('mouseleave',()=>mx=my=-9999);
+cv.addEventListener('webglcontextlost',e=>{ok=false;cv.style.display='none';figs.forEach(f=>f.innerHTML=svg(f.dataset.fig))});
+if(ok)Object.keys(V).forEach((k,i)=>setTimeout(()=>sample(k),1500+i*160));
+
+function choose(k,go){const l=LW.find(q=>q[0]===k);$('lwafig').dataset.fig=k;$('lwafig').setAttribute('aria-label','Vèvè : '+l[2]);
+  document.querySelectorAll('#pick button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));
+  $('who').innerHTML=`<h3>${l[2]}</h3><p>${l[6]}</p><dl><dt>Domaine</dt><dd>${l[5]}</dd><dt>Nation</dt><dd>${l[3]}</dd><dt>Image catholique</dt><dd>${l[4]}</dd></dl>`;
+  if(!ok)$('lwafig').innerHTML=svg(k);if(go&&W<=820)$('lwafig').scrollIntoView({block:'start',behavior:RM?'auto':'smooth'});if(RM)still()}
+$('pick').addEventListener('click',e=>{const b=e.target.closest('button');if(b)choose(b.dataset.k,true)});
+choose('danbala');
+
+/* tracing pad: cornmeal falls where the finger goes, mirrored */
+const pad=$('pad'),pc=pad.getContext('2d');let G=[],down=false,lx=0,ly=0,blow=0;
+const PS=900;pad.width=pad.height=PS;
+function drop(x,y){for(let i=0;i<9;i++){const a=Math.random()*6.28,r=Math.random()**2*13,p=[x+Math.cos(a)*r,y+Math.sin(a)*r,1.4+Math.random()*2.6,Math.random()<.75?'#fff6d8':'#ffdf80'];for(const X of [p[0],PS-p[0]]){G.push([X,p[1],p[2],p[3]]);pc.fillStyle=p[3];pc.fillRect(X,p[1],p[2],p[2])}}}
+function line(x,y){const n=Math.max(1,Math.hypot(x-lx,y-ly)/5|0);for(let i=1;i<=n;i++)drop(lx+(x-lx)*i/n,ly+(y-ly)*i/n);lx=x;ly=y;if(G.length>60000)G.splice(0,G.length-60000)}
+const at=e=>{const r=pad.getBoundingClientRect();return[(e.clientX-r.left)/r.width*PS,(e.clientY-r.top)/r.height*PS]};
+function seed(){const sc=PS/250,p=document.createElementNS('http://www.w3.org/2000/svg','path');
+  for(const d of ['M0 78C-60 34 -62 -26 -34 -30C-14 -32 0 -14 0 -2','M0 -34V-84','M0 -72C-12 -74 -18 -88 -6 -92']){p.setAttribute('d',d);const L=p.getTotalLength();for(let s=0;s<=L;s+=1.2){const q=p.getPointAtLength(s);drop(PS/2+q.x*sc,PS/2+q.y*sc)}}}
+seed();
+pad.addEventListener('pointerdown',e=>{if(blow)return;down=true;try{pad.setPointerCapture(e.pointerId)}catch(_){}[lx,ly]=at(e);drop(lx,ly)});
+pad.addEventListener('pointermove',e=>{if(down)line(...at(e))});
+for(const v of ['pointerup','pointercancel'])pad.addEventListener(v,()=>down=false);
+$('dance').addEventListener('click',()=>{if(blow)return;if(RM){G=[];pc.clearRect(0,0,PS,PS);return}
+  blow=1;const V2=G.map(()=>[(Math.random()-.5)*16,(Math.random()-.5)*16]);
+  const step=()=>{pc.clearRect(0,0,PS,PS);pc.globalAlpha=Math.max(0,1-blow/55);const beat=blow%14<3?2.4:1;
+    G.forEach((g,i)=>{g[0]+=V2[i][0]*beat;g[1]+=V2[i][1]*beat;V2[i][0]*=.94;V2[i][1]*=.94;pc.fillStyle=g[3];pc.fillRect(g[0],g[1],g[2],g[2])});
+    pc.globalAlpha=1;if(++blow<56)requestAnimationFrame(step);else{G=[];blow=0;pc.clearRect(0,0,PS,PS)}};step()});
+$('copy').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('+33698580101');b.textContent='Numéro copié'}catch(_){b.textContent='+33 6 98 58 01 01'}setTimeout(()=>b.textContent='Copier le numéro',2200)});
+}
+</script>
+</body>
+</html>

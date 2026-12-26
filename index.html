@@ -297,6 +297,8 @@ footer .shell>:last-child{text-align:right}
 .kc.undac.near img{filter:drop-shadow(0 8px 16px rgba(0,0,0,.7)) drop-shadow(0 0 38px rgba(80,160,240,.85)) brightness(1.12)}
 .kc.gate{--glow:rgba(40,200,165,.6)}
 .kc.gate.near img{filter:drop-shadow(0 8px 16px rgba(0,0,0,.7)) drop-shadow(0 0 38px rgba(40,200,165,.85)) brightness(1.12)}
+.kc.berque{--glow:rgba(226,40,66,.62)}
+.kc.berque.near img{filter:drop-shadow(0 8px 16px rgba(0,0,0,.7)) drop-shadow(0 0 38px rgba(226,40,66,.88)) brightness(1.12)}
 .kc.soc{--glow:rgba(95,211,224,.6)}
 .kc.soc.near img{filter:drop-shadow(0 8px 16px rgba(0,0,0,.7)) drop-shadow(0 0 38px rgba(95,211,224,.85)) brightness(1.12)}
 .whisper.burn{color:#ffc58a;text-shadow:0 0 12px rgba(255,100,20,.9)}
@@ -532,6 +534,7 @@ requestAnimationFrame(frame);
    UNDAC again, in blue enamel and struck with a field tent, opens the UNDAC partner camp (password protected). Add ?coins=camp to release it at once.
    RB/ERS, in teal enamel and struck with a gateway arch, opens the RB/ERS Knowledge Gateway prototype (password protected). Add ?coins=gateway to release it at once.
    SOCOSIG, in navy enamel and struck with the SOCOSIG emblem, opens the SOCOSIG website preview at /socosig/. Add ?coins=socosig to release it at once.
+   3 BERQUE, in oxblood enamel and struck with Legba's crossroads, opens the page of Empereur 3 Berque at /berque/. Add ?coins=berque to release it at once.
    LUX, the gold ring of the Seekers of Light, turns in full 3D and opens the film on YouTube. Add ?coins=ring to release it at once.
    Touching any other coin only whispers its name. Add ?coins=now to the address to release both keys at once. */
 (() => {
@@ -548,10 +551,11 @@ requestAnimationFrame(frame);
   const CAMP = { file: 'k-undac-camp', name: 'UNDAC', num: 'XII', href: '/sol/undac/partner-camp/', undac: true, label: 'Blue coin with a field tent: UNDAC partner camp' };
   const GATE = { file: 'k-gateway', name: 'RB/ERS', num: 'MMXXVI', href: '/sol/undac/rb-ers/', gate: true, label: 'Teal coin with a gateway arch: RB/ERS Knowledge Gateway, prototype (password protected)' };
   const SOC = { file: 'k-socosig', name: 'SOCOSIG', num: 'MMXVII', href: '/socosig-acces/', soc: true, label: 'Navy coin with the SOCOSIG emblem: SOCOSIG website, both versions' };
+  const BERQUE = { file: 'k-berque', name: '3 BERQUE', num: 'AYITI', href: '/berque/', berque: true, label: 'Oxblood coin with a crossroads: Empereur 3 Berque, Haitian Vodou' };
   const LUX = { sheet: '/assets/ring/seekers-ring.webp', name: 'LUX', num: 'SOL', href: 'https://youtu.be/oWAPU0L9iio', ext: true, lux: true, label: 'Gold ring of the Seekers of Light: watch the film on YouTube' };
   const LUX_N = 48, LUX_COLS = 8, LUX_ROWS = 6;
   const DECOYS = K.filter(k => k[0] !== 'k11-M' && k[0] !== 'k07-GJ' && k[0] !== 'k17-S').map(k => ({ file: k[0], name: k[2], num: k[3], label: 'Coin ' + k[2] }));
-  [GOLD, SILVER, BURN, UNDAC, CAMP, GATE, SOC].forEach(c => { const i = new Image(); i.src = SRC(c.file); });
+  [GOLD, SILVER, BURN, UNDAC, CAMP, GATE, SOC, BERQUE].forEach(c => { const i = new Image(); i.src = SRC(c.file); });
   addEventListener('load', () => setTimeout(() => { const i = new Image(); i.src = LUX.sheet; }, 1200));   // the ring's frames load once the hub has settled
 
   let W = 0, H = 0, dpr = 1;
@@ -561,7 +565,7 @@ requestAnimationFrame(frame);
   const coins = [], sparks = [], ptr = { x: -1e4, y: -1e4 };
   addEventListener('pointermove', e => { ptr.x = e.clientX; ptr.y = e.clientY; }, { passive: true });
   addEventListener('pointerdown', e => { ptr.x = e.clientX; ptr.y = e.clientY; }, { passive: true });
-  let running = false, last = 0, sinceGold = 0, sinceSilver = 0, sinceBurn = 1, sinceUndac = 2, sinceCamp = 2, sinceGate = 4, sinceSoc = 3, sinceLux = 1;
+  let running = false, last = 0, sinceGold = 0, sinceSilver = 0, sinceBurn = 1, sinceUndac = 2, sinceCamp = 2, sinceGate = 4, sinceSoc = 3, sinceBerque = 3, sinceLux = 1;
 
   function origin() {
     const b = emblem && emblem.getBoundingClientRect();
@@ -576,11 +580,11 @@ requestAnimationFrame(frame);
     wake();
   }
   function release(c, opts = {}) {
-    const o = origin(), key = c === GOLD || c === SILVER || c === BURN || c === UNDAC || c === CAMP || c === GATE || c === SOC || c === LUX;
+    const o = origin(), key = c === GOLD || c === SILVER || c === BURN || c === UNDAC || c === CAMP || c === GATE || c === SOC || c === BERQUE || c === LUX;
     const far = !key && Math.random() < .45;
     const s = key ? (c.lux ? (small() ? 104 : 128) : small() ? 84 : 100) : (far ? 34 + Math.random() * 16 : 50 + Math.random() * 22) * (small() ? .85 : 1);
     const el = document.createElement('a');
-    el.className = 'kc' + (key ? ' key' : '') + (c.silver ? ' silver' : '') + (c.burn ? ' burn' : '') + (c.undac ? ' undac' : '') + (c.gate ? ' gate' : '') + (c.soc ? ' soc' : '') + (c.lux ? ' lux' : '') + (far ? ' far' : '');
+    el.className = 'kc' + (key ? ' key' : '') + (c.silver ? ' silver' : '') + (c.burn ? ' burn' : '') + (c.undac ? ' undac' : '') + (c.gate ? ' gate' : '') + (c.soc ? ' soc' : '') + (c.berque ? ' berque' : '') + (c.lux ? ' lux' : '') + (far ? ' far' : '');
     el.href = c.href || '#';
     el.setAttribute('aria-label', c.label);
     if (!key) el.tabIndex = -1;
@@ -620,7 +624,7 @@ requestAnimationFrame(frame);
   }
   function remove(coin) { coin.el.remove(); const i = coins.indexOf(coin); if (i >= 0) coins.splice(i, 1); }
   function pick() {                                       // returns the coins for this beat
-    sinceGold++; sinceSilver++; sinceBurn++; sinceUndac++; sinceCamp++; sinceGate++; sinceSoc++; sinceLux++;
+    sinceGold++; sinceSilver++; sinceBurn++; sinceUndac++; sinceCamp++; sinceGate++; sinceSoc++; sinceBerque++; sinceLux++;
     const out = [];
     if (sinceGold >= MAX_GAP) { sinceGold = 0; out.push(GOLD); }
     if (sinceSilver >= MAX_GAP) { sinceSilver = 0; out.push(SILVER); }
@@ -629,6 +633,7 @@ requestAnimationFrame(frame);
     if (sinceCamp >= MAX_GAP && out.length < 3) { sinceCamp = 0; out.push(CAMP); }
     if (sinceGate >= MAX_GAP + 1 && out.length < 3) { sinceGate = 0; out.push(GATE); }
     if (sinceSoc >= MAX_GAP + 1 && out.length < 3) { sinceSoc = 0; out.push(SOC); }
+    if (sinceBerque >= MAX_GAP && out.length < 3) { sinceBerque = 0; out.push(BERQUE); }
     if (sinceLux >= MAX_GAP && out.length < 3) { sinceLux = 0; out.push(LUX); }
     if (out.length) return out;
     const r = Math.random();
@@ -640,6 +645,7 @@ requestAnimationFrame(frame);
     if (r < .6) { sinceGate = 0; return [GATE]; }
     if (r < .7) { sinceSoc = 0; return [SOC]; }
     if (r < .8) { sinceLux = 0; return [LUX]; }
+    if (r < .9) { sinceBerque = 0; return [BERQUE]; }
     return [DECOYS[(Math.random() * DECOYS.length) | 0]];
   }
   function drop() {
@@ -699,14 +705,15 @@ requestAnimationFrame(frame);
     if (coins.length || sparks.length) requestAnimationFrame(step); else { running = false; cx.clearRect(0, 0, W, H); }
   }
 
-  if (/[?&]coins=now/.test(location.search)) { setTimeout(() => release(GOLD, { dir: -1 }), 900); setTimeout(() => release(SILVER, { dir: 1 }), 1900); setTimeout(() => release(BURN, { dir: -1 }), 2900); setTimeout(() => release(UNDAC, { dir: 1 }), 3900); setTimeout(() => release(CAMP, { dir: -1 }), 4900); setTimeout(() => release(GATE, { dir: 1 }), 5900); setTimeout(() => release(SOC, { dir: -1 }), 6900); setTimeout(() => release(LUX, { dir: 1 }), 7900); }
+  if (/[?&]coins=now/.test(location.search)) { setTimeout(() => release(GOLD, { dir: -1 }), 900); setTimeout(() => release(SILVER, { dir: 1 }), 1900); setTimeout(() => release(BURN, { dir: -1 }), 2900); setTimeout(() => release(UNDAC, { dir: 1 }), 3900); setTimeout(() => release(CAMP, { dir: -1 }), 4900); setTimeout(() => release(GATE, { dir: 1 }), 5900); setTimeout(() => release(SOC, { dir: -1 }), 6900); setTimeout(() => release(LUX, { dir: 1 }), 7900); setTimeout(() => release(BERQUE, { dir: -1 }), 8900); }
   if (/[?&]coins=ring/.test(location.search)) { setTimeout(() => { sinceLux = 0; release(LUX); }, 900); }
   if (/[?&]coins=undac/.test(location.search)) { setTimeout(() => { sinceUndac = 0; release(UNDAC); }, 900); }
   if (/[?&]coins=socosig/.test(location.search)) { setTimeout(() => { sinceSoc = 0; release(SOC); }, 900); }
+  if (/[?&]coins=berque/.test(location.search)) { setTimeout(() => { sinceBerque = 0; release(BERQUE); }, 900); }
   if (/[?&]coins=gateway/.test(location.search)) { setTimeout(() => { sinceGate = 0; release(GATE); }, 900); }
   if (/[?&]coins=camp/.test(location.search)) { setTimeout(() => { sinceCamp = 0; release(CAMP); }, 900); }
   if (/[?&]coins=sog/.test(location.search)) { setTimeout(() => { sinceBurn = 0; release(BURN); }, 900); }
-  setTimeout(() => { if (!/[?&]coins=(now|sog|undac|camp|gateway|socosig|ring)/.test(location.search)) { const r = Math.random(), f = r < .25 ? GOLD : r < .5 ? SILVER : r < .75 ? BURN : LUX; if (f === GOLD) sinceGold = 0; else if (f === SILVER) sinceSilver = 0; else if (f === BURN) sinceBurn = 0; else sinceLux = 0; release(f); } }, 5000);
+  setTimeout(() => { if (!/[?&]coins=(now|sog|undac|camp|gateway|socosig|berque|ring)/.test(location.search)) { const r = Math.random(), f = r < .25 ? GOLD : r < .5 ? SILVER : r < .75 ? BURN : LUX; if (f === GOLD) sinceGold = 0; else if (f === SILVER) sinceSilver = 0; else if (f === BURN) sinceBurn = 0; else sinceLux = 0; release(f); } }, 5000);
   setInterval(drop, EVERY);
 
   /* the emblem leans gently toward the pointer */
