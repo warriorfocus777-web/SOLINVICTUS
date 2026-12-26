@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-26",
+  "candidates": [
+    {
+      "title": "Haïti – Présidentielle : moins de 25 des 33 candidats inscrits seraient agréés pour poursuivre la course. Mais quelle course ? Et pour quand ?",
+      "originator": "Unattributed (article cites \"Global Infos\" and an anonymous source described as close to the electoral institution; CEP has not confirmed)",
+      "publisher": "Rezo Nòdwès",
+      "date": "24.12.2026",
+      "url": "https://rezonodwes.com/2026/12/haiti-presidentielle-moins-de-25-des-33-candidats-inscrits-seraient-agrees-pour-poursuivre-la-course-mais-quelle-course-et-pour-quand/",
+      "lang": "fr",
+      "desk_hint": ["cadre509", "cadre7"],
+      "cell_hint": ["election_movement", "election_condition"],
+      "why_new": "First reported (unconfirmed) eligibility figure ahead of the Dec 26 CEP preliminary-list deadline: fewer than 25 of the 33 registered presidential candidates are said to meet eligibility criteria. The 33-candidate registration count is already known, but this specific narrowing figure is not staged anywhere yet; official confirmation was due the same day this piece ran."
+    },
+    {
+      "title": "293 Salvadoran Troops Choose to Leave Haiti",
+      "originator": "Nayib Bukele (X post, 23 Dec 2026); death/missing figures attributed to EFE via Infobae",
+      "publisher": "The Rio Times",
+      "date": "24.12.2026",
+      "url": "https://www.riotimesonline.com/el-salvador-293-soldiers-leave-haiti-bukele-relief/",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["gsf_strength", "command"],
+      "why_new": "Covers the same 293-soldier rotation already staged from Le Nouvelliste on 2026-12-25, but this independently-sourced wire write-up adds cumulative figures not in that entry: a first group of 96 had already returned by Nov 30 (total returned ~389, ~16% of the deployed force per the outlet's own tally), and EFE reports 6 Salvadoran soldiers total have died in the Haiti mission with 4 still missing since the Oct 18 ambush."
+    },
+    {
+      "title": "Salvadoran troops in Haiti can return home at will, says Bukele",
+      "originator": "Nayib Bukele (social media statement, 17 Dec 2026)",
+      "publisher": "Arab News (AFP wire)",
+      "date": "17.12.2026",
+      "url": "https://www.arabnews.com/world/salvadoran-troops-in-haiti-can-return-home-at-will-says-bukele-3016904",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["command", "gsf_strength"],
+      "why_new": "This is the original Dec 17 announcement establishing the no-sanction voluntary-return policy that the Dec 24/25 reporting (above) is applying — not yet staged. Adds a distinct new fact: Bukele announced a one-million-dollar fund for the families of Salvadoran soldiers who died in Haiti, alongside confirmation of the first combat deaths (3 soldiers, announced 15 Dec)."
+    },
+    {
+      "title": "Bukele Says Salvadoran Forces in Haiti Have Support from Local Residents",
+      "originator": "Nayib Bukele (remarks after registering his own 2027 El Salvador candidacy, 17 Dec 2026)",
+      "publisher": "News in America",
+      "date": "17.12.2026",
+      "url": "https://newsinamerica.com/en/headlinenews/2026/bukele-says-salvadoran-forces-in-haiti-have-support-from-local-residents/",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre7"],
+      "cell_hint": ["command", "command"],
+      "why_new": "States Salvadoran troop strength at ~2,500 and, distinct from prior reporting, names specific bases Salvadoran forces hold: the retaken Portail Léogâne sub-police station, the EDH (Haiti Electricity) power plant, and Sylvio Cator Stadium. Also restates Bukele's own end-state framing (mission ends once the four missing GSF members are found) directly from the originator, useful for the command/end-state cell."
+    },
+    {
+      "title": "UN Agency Seeks US$76.8 Million for Haiti",
+      "originator": "IOM (International Organization for Migration), appeal dated 21 Dec 2026",
+      "publisher": "The Rio Times",
+      "date": "23.12.2026",
+      "url": "https://riotimesonline.com/iom-seeks-76-8-million-haiti-2027-displacement-appeal",
+      "lang": "en",
+      "desk_hint": ["cadre509"],
+      "cell_hint": ["gsf_strength"],
+      "why_new": "New 2027 humanitarian appeal (US$76.8M for 600,000+ people) with fresh displacement figures (near 1.5M internally displaced, ~1 in 8 Haitians; 297,000 forcibly returned to Haiti in 2026). Flag for human review: this article states the GSF has just over 2,000 personnel (~one-third of authorized strength as of 21 Dec), which appears to conflict with the figure already staged on 2026-12-22 (300+ Bangladeshis reportedly putting the GSF over half of authorized strength) — the two sourced figures disagree and need reconciling by the desk."
+    },
+    {
+      "title": "Haiti - Security : The PNH maintains pressure on gangs and consolidates its gains",
+      "originator": "Haitian National Police (PNH) communique, as reprinted by the outlet (inferred, not stated on page)",
+      "publisher": "HaitiLibre.com",
+      "date": "undated (surfaced in current search cycle; exact date not shown on page)",
+      "url": "https://www.haitilibre.com/en/news-49120-haiti-security-the-pnh-maintains-pressure-on-gangs-and-consolidates-its-gains.html",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre22"],
+      "cell_hint": ["command", null],
+      "why_new": "Reports joint PNH/Task Force/FAd'H/GSF/Salvadoran-forces operations across Martissant, Carrefour, Grande-Ravine and Artibonite with two operational details not yet staged: National Road #5 reopened to traffic, and a weapons/ammunition seizure in Grande-Ravine (quantities not specified by the source). No publish date is shown on the page, so human review should confirm currency before use."
+    }
+  ]
+}
