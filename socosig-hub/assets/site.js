@@ -473,7 +473,7 @@
     });
   }
 
-  /* ---------- forms: validate, then prepare a WhatsApp / email message ---------- */
+  /* ---------- forms: validate, then prepare an email message ---------- */
   const digits = s => (String(s).match(/\d/g) || []).length;
   function fieldValue(f) {
     if (f.type === "radio") {
