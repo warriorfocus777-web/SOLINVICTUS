@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>SOCOSIG, accès aux deux versions du site</title>
+<link rel="icon" href="/socosig/assets/img/favicon-32.png" sizes="32x32">
+<style>
+@font-face{font-family:"Manrope";font-style:normal;font-display:swap;font-weight:200 800;src:url(/socosig/assets/fonts/manrope-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Manrope";font-style:normal;font-display:swap;font-weight:200 800;src:url(/socosig/assets/fonts/manrope-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+:root{--navy-900:#0A1E2B;--navy-800:#112A3B;--line:rgba(255,255,255,.14);--teal:#5FD3E0;--teal-ink:#06323A;--pin:#F04922;--text:#F3F7F9;--muted:#A9BCC6}
+*{box-sizing:border-box}
+html{background:var(--navy-900);color:var(--text);font-family:Manrope,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:radial-gradient(120% 80% at 85% -10%,rgba(95,211,224,.12),transparent 60%),var(--navy-900)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1040px,100% - 40px);margin:0 auto}
+header{padding:28px 0}
+.brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;letter-spacing:.02em;font-size:1.15rem}
+.brand img{width:38px;height:38px}
+main{flex:1;padding:clamp(24px,6vw,72px) 0 56px}
+h1{margin:0;font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.08;letter-spacing:-.025em;font-weight:750;max-width:18ch}
+.lead{margin:20px 0 0;max-width:58ch;font-size:1.12rem;line-height:1.6;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:clamp(36px,5vw,56px)}
+.card{position:relative;display:flex;flex-direction:column;padding:28px;border-radius:18px;border:1px solid var(--line);background:rgba(255,255,255,.035)}
+.card--public{border-color:rgba(95,211,224,.55);background:linear-gradient(160deg,rgba(95,211,224,.11),rgba(95,211,224,.02) 55%)}
+.card--internal{border-style:dashed}
+.tag{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border-radius:999px;font-size:.85rem;font-weight:700}
+.tag i{width:8px;height:8px;border-radius:50%;background:currentColor}
+.card--public .tag{background:rgba(95,211,224,.16);color:var(--teal)}
+.card--internal .tag{background:rgba(240,73,34,.14);color:#FF8A6B}
+.card h2{margin:18px 0 0;font-size:1.6rem;letter-spacing:-.015em}
+.card p{margin:10px 0 0;color:var(--muted);line-height:1.55}
+.card ul{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.card li{position:relative;padding-left:22px;line-height:1.45}
+.card li::before{content:"";position:absolute;left:2px;top:.55em;width:9px;height:9px;border-radius:2px;background:var(--teal);opacity:.8}
+.card--internal li::before{background:#FF8A6B}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:auto;padding-top:26px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:1px solid var(--line);transition:background-color .2s,border-color .2s}
+.btn::after{content:"";width:0;height:0;border-left:7px solid currentColor;border-top:5px solid transparent;border-bottom:5px solid transparent}
+.btn--primary{background:var(--teal);color:var(--teal-ink);border-color:var(--teal)}
+.btn--primary:hover{background:#86E0EA}
+.btn--ghost:hover{border-color:var(--text)}
+.url{display:block;margin-top:10px;font-size:.88rem;color:var(--muted);overflow-wrap:anywhere}
+.note{margin-top:28px;padding:18px 20px;border-left:3px solid var(--pin);background:rgba(240,73,34,.07);border-radius:0 12px 12px 0;max-width:72ch;line-height:1.55;color:var(--muted)}
+.note b{color:var(--text)}
+footer{padding:24px 0 36px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+@media(max-width:760px){.cards{grid-template-columns:minmax(0,1fr)}.card{padding:22px}.btn{flex:1 1 auto;justify-content:center}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="/" aria-label="Retour au hub Sol Invictus"><img src="/socosig/assets/img/logo.webp" alt="" width="38" height="38">SOCOSIG</a></div></header>
+<main><div class="wrap">
+<h1>Les deux versions du site SOCOSIG</h1>
+<p class="lead">La vitrine publique est la version à montrer. La version complète garde tous les détails pour l’usage interne.</p>
+<div class="cards">
+<section class="card card--public" aria-labelledby="h-public">
+<span class="tag"><i></i>Pour le public</span>
+<h2 id="h-public">Vitrine publique</h2>
+<p>24 pages en français, en anglais et en kreyòl, avec un espace clients sur invitation.</p>
+<ul>
+<li>Noms des systèmes fictifs</li>
+<li>Aucun montant ni WhatsApp</li>
+<li>Aucun détail sur le fonctionnement des logiciels</li>
+</ul>
+<div class="actions"><a class="btn btn--primary" href="/socosig-hub/">Ouvrir la vitrine</a></div>
+<span class="url">solinvictus.app/socosig-hub</span>
+</section>
+<section class="card card--internal" aria-labelledby="h-internal">
+<span class="tag"><i></i>Usage interne</span>
+<h2 id="h-internal">Version complète</h2>
+<p>21 pages dans les trois langues, en variante sombre ou claire.</p>
+<ul>
+<li>Vrais noms de tous les systèmes</li>
+<li>Démonstrations et fonctionnement détaillé</li>
+<li>Tarifs en gourdes et contact WhatsApp</li>
+</ul>
+<div class="actions"><a class="btn btn--ghost" href="/socosig/">Version sombre</a><a class="btn btn--ghost" href="/socosig-clair/">Version claire</a></div>
+<span class="url">solinvictus.app/socosig</span>
+</section>
+</div>
+<p class="note"><b>À ne pas diffuser :</b> la version complète n’a pas de mot de passe. Toute personne qui a son lien peut l’ouvrir. Ne partagez que la vitrine publique en dehors de l’équipe.</p>
+</div></main>
+<footer><div class="wrap">Pages masquées des moteurs de recherche.</div></footer>
+</body>
+</html>
