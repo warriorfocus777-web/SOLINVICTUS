@@ -445,6 +445,7 @@
       const D = dataOf(root), U = D.ui, lang = langOf(c);
       const nf = new Intl.NumberFormat(locale(lang), {maximumFractionDigits: 0});
       const q = k => $(`[data-c="${k}"]`, c);
+      const curOf = () => { const r = $('[data-c="cur"]:checked', c); return r ? r.value : "HTG"; };
       const out = $(".calc-out", c);
       let used = false, tmr = 0;
       const run = () => {
@@ -460,7 +461,8 @@
         q("o-min").textContent = String(min);
         q("o-share").textContent = Math.round(share * 100) + (lang === "en" ? "%" : " %");
         tween(out, q("r-hours"), yearH, v => { q("r-hours").firstChild.textContent = nf.format(v); });
-        tween(out, q("r-htg"), Math.round(yearV / 100) * 100, v => { q("r-htg").textContent = nf.format(Math.round(v / 100) * 100) + " HTG"; });
+        const cur = curOf(), step = cur === "USD" ? 10 : 100, rv = q("r-val");
+        tween(out, rv, Math.round(yearV / step) * step, v => { rv.textContent = nf.format(Math.round(v / step) * step) + " " + cur; });
         q("r-now").textContent = nf.format(now) + " h";
         q("r-new").textContent = nf.format(after) + " h";
         q("b-new").style.width = (100 * (1 - share)) + "%";
@@ -473,6 +475,21 @@
         clearTimeout(tmr);
         tmr = setTimeout(() => out.classList.remove("is-updated"), 500);
       };
+      // currency switch: converts the hourly cost at the indicative rate, before the result is recomputed
+      let curNow = curOf();
+      const fx = parseFloat((q("cur-set") || {dataset: {}}).dataset.fx) || 130.5;
+      $$('[data-c="cur"]', c).forEach(r => r.addEventListener("input", () => {
+        const next = curOf();
+        if (next === curNow) return;
+        const rateEl = q("rate");
+        let v = parseFloat(rateEl.value);
+        if (v >= 0) rateEl.value = String(next === "USD" ? Math.round(v / fx * 2) / 2 : Math.round(v * fx / 50) * 50);
+        rateEl.step = next === "USD" ? "0.5" : "50";
+        rateEl.inputMode = next === "USD" ? "decimal" : "numeric";
+        const u = q("cur-u");
+        if (u) u.textContent = next;
+        curNow = next;
+      }));
       $$("input,select", c).forEach(i => i.addEventListener("input", () => {
         run();
         if (!used) { used = true; track("calculator_used"); }
