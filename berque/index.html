@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <title>Empereur 3 Berque</title>
-<meta name="claude:search" content="French-language website for a Haitian Vodou seer: a night-time descent through the Vodou cosmos, from Bondye's light to the ancestors under the water. A dark threshold opens when you hold your finger down, with optional drum and water sound. On black, bone-white grains of cornmeal gather into deep, layered vèvè as you scroll; choose a lwa to see its sign, trace your own on the ground, read the lineages, history, myths and books, then book a private consultation. Also a spiritual showcase, link page or interactive guide to Haitian Vodou.">
+<meta name="claude:search" content="French-language website for a Haitian Vodou seer: a night-time descent through the Vodou cosmos, from Bondye's light to the ancestors under the water. A dark threshold opens when you hold your finger down, with optional drum and water sound. On black, bone-white grains of cornmeal gather into deep, layered vèvè as you scroll; choose a lwa to see its sign, trace your own on the ground, read the lineages, history, myths and books, then call for a private consultation. Portraits of the seer appear in front of a turning vèvè and as a sequined ritual flag. Also a spiritual showcase, link page or interactive guide to Haitian Vodou.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Le vodou haïtien, de la lumière de Bondye aux ancêtres sous les eaux. Consultation privée de voyance sur rendez-vous.">
+<meta name="description" content="Le vodou haïtien, de la lumière de Bondye aux ancêtres sous les eaux. Consultation privée de voyance sur rendez-vous : +33 6 98 58 01 01.">
 
 <link rel="canonical" href="https://solinvictus.app/berque/">
 <link rel="icon" href="icon.png" type="image/png"><link rel="apple-touch-icon" href="icon.png">
@@ -13,6 +13,8 @@
 <meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:url" content="https://solinvictus.app/berque/">
 <meta property="og:title" content="Empereur 3 Berque"><meta property="og:description" content="Le vodou haïtien, de la lumière de Bondye aux ancêtres sous les eaux. Consultation privée sur rendez-vous.">
 <meta property="og:image" content="https://solinvictus.app/berque/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Empereur 3 Berque","alternateName":["Empereur Trois Berque","Empereur Nono"],"description":"Voyant haïtien. Consultation privée sur rendez-vous.","url":"https://solinvictus.app/berque/","image":"https://solinvictus.app/berque/og.jpg","telephone":"+33698580101","sameAs":["https://www.tiktok.com/@blacknono78"]}</script>
+<link rel="preload" href="empereur-debout.webp" as="image">
 <link rel="preload" href="fonts/cinzel-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Cinzel;font-weight:600;font-style:normal;font-display:swap;src:url(fonts/cinzel-latin-600-normal.woff2) format('woff2')}
@@ -114,7 +116,24 @@ footer div{max-width:1240px;margin:auto}footer p{max-width:80ch}
 .steps,.time{grid-template-columns:repeat(2,minmax(0,1fr))}.lakou{grid-template-columns:minmax(0,1fr)}.threads>div,.myth div{grid-template-columns:minmax(0,1fr)}.year{grid-template-columns:minmax(0,1fr);gap:18px}.books{columns:1}}
 @media(max-width:420px){.pick button{font-size:12.5px}.pick svg{width:52px;height:52px}.steps{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){header{gap:0 8px}header>b{font-size:14px}header .btn,#son{padding:0 11px;font-size:12.5px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* the Emperor */
+.stand{position:relative;width:100%;max-width:min(720px,84svh);margin:auto}.stand .fig{max-width:none!important}
+.stand img{position:absolute;display:block;height:auto;pointer-events:none}
+#top .stand img{width:57%;left:19%;top:3%}#top .stand{margin-bottom:clamp(40px,9%,90px)}
+#consulter .stand{max-width:620px;padding-bottom:46%}#consulter .stand img{width:92%;left:4%;top:15%}
+.tel{display:block;margin-top:26px;font-size:18px;color:var(--soft)}.tel a{font:700 clamp(23px,2.3vw,31px)/1.3 Cinzel,Georgia,serif;color:var(--ink);text-decoration:none;white-space:nowrap;display:block}
+.tel a:hover,.num:hover{color:#fff;text-decoration:underline;text-decoration-thickness:1px}
+#drapo figure{margin:0;position:relative;max-width:600px;margin-inline:auto}
+#drapo img{display:block;width:100%;height:auto;box-shadow:0 0 90px #d3122e38}
+#drapo figure i{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .5s;mix-blend-mode:color-dodge;background:radial-gradient(circle 190px at var(--x,50%) var(--y,30%),#ffd9a0b0,#a8641a55 45%,#0000)}
+@media(hover:hover){#drapo figure:hover i{opacity:1}}
+.facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 22px;margin:28px 0 0;padding:20px 0;border-block:1px solid var(--line)}.facts dt{color:var(--soft)}.facts dd{margin:0}
+#bar{display:none}
+@media(max-width:820px){.two .stand{order:-1}#top .stand{max-width:min(100%,430px);margin-bottom:46px}#top .stand img{width:59%;left:18%;top:1%}#consulter .stand{max-width:430px}#drapo figure{order:-1}
+#bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:6;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:#060507f5;border-top:1px solid var(--line);transform:translateY(110%);visibility:hidden;transition:transform .35s,visibility .35s}
+#bar.on{transform:none;visibility:visible}#bar .btn{flex:1;padding:0 10px;min-height:50px}footer{padding-bottom:110px}}
+@media(max-width:600px){header .btn{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#bar{transition:none}}
 
 #mist{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
 main{position:relative}
@@ -146,9 +165,10 @@ main{position:relative}
 <button id="son" type="button" aria-pressed="false">Son</button><a class="btn" href="#consulter">Rendez-vous</a></header>
 <main id="main"><div id="post" aria-hidden="true"></div><div id="lit" aria-hidden="true"></div>
 <section id="top"><div class="in two">
-<div><h1>Empereur 3 Berque</h1><p class="lead">Nono, oungan et voyant haïtien. Entrez dans le monde du vodou&nbsp;: en haut, la lumière de Bondye&nbsp;; au milieu, les lwa&nbsp;; sous les eaux, les ancêtres.</p>
-<div class="row"><a class="btn" href="#consulter">Prendre rendez-vous</a><a class="btn o" href="#lumiere">Commencer la descente</a></div></div>
-<div class="fig" data-fig="poto" role="img" aria-label="Des grains de farine blancs et rouges forment, dans le noir, un poteau central entouré de deux serpents, sous un soleil."></div>
+<div><h1>Empereur 3 Berque</h1><p class="lead">Voyant haïtien et oungan. Consultation en privé, sur rendez-vous.</p><p class="tel">Rendez-vous par téléphone<a href="tel:+33698580101">+33 6 98 58 01 01</a></p>
+<p>Entrez dans le monde du vodou&nbsp;: en haut, la lumière de Bondye&nbsp;; au milieu, les lwa&nbsp;; sous les eaux, les ancêtres.</p>
+<div class="row"><a class="btn" href="tel:+33698580101">Appeler l’Empereur</a><a class="btn o" href="#lumiere">Commencer la descente</a></div></div>
+<div class="stand"><div class="fig" data-fig="poto" role="img" aria-label="Des grains de farine blancs et rouges forment, dans le noir, un poteau central entouré de deux serpents, sous un soleil."></div><img src="empereur-debout.webp" width="590" height="1210" fetchpriority="high" alt="L’Empereur 3 Berque debout, en costume noir brodé de rouge, écharpe rouge, colliers de perles et médaillon doré."></div>
 </div></section>
 
 <section id="lumiere"><div class="in two">
@@ -174,6 +194,15 @@ main{position:relative}
 <div class="pick" id="pick"></div></div>
 <div><div class="fig" data-fig="danbala" id="lwafig" style="max-width:430px" role="img" aria-label="Vèvè du lwa choisi"></div><div id="who" aria-live="polite"></div></div>
 </div><div class="in"><p class="src">Vèvè redessinés et simplifiés pour cette page. Les tracés, les couleurs et les correspondances avec les saints changent d’une maison à l’autre. Métraux, 1958 · Deren, 1953 · Desmangles, 1992 · Hebblethwaite, 2012</p></div></section>
+
+<section id="drapo"><div class="in two">
+<figure><img src="drapo-800.webp" srcset="drapo-800.webp 800w, drapo.webp 1500w" sizes="(max-width:820px) 92vw, 600px" width="1500" height="1950" loading="lazy" alt="L’Empereur Trois Berque en drapo vodou : debout, un sabre à la main, sur un fond bleu de paillettes, entouré d’une bordure de losanges rouges, noirs et or."><i aria-hidden="true"></i></figure>
+<div><h2>L’Empereur en drapo</h2>
+<p class="lead">Le <em>drapo</em> est l’étendard du temple. Cousu de paillettes et de perles, il sort au début de la cérémonie pour saluer les lwa.</p>
+<p>Chaque paillette renvoie la lueur des bougies. L’image d’un lwa, son vèvè ou celle d’un saint paraît ainsi bouger dans l’ombre. Des artistes comme Myrlande Constant l’ont fait entrer dans les musées.</p>
+<p>Ici, l’Empereur porte les signes d’Ogou&nbsp;: le rouge, le sabre, le feu de la forge. Le cheval blanc rappelle saint Jacques, le cavalier dont l’image représente souvent ce lwa.</p>
+<p class="src">Composition numérique faite pour cette page, dans l’esprit des drapo. Ce n’est pas un drapeau consacré. Polk, 1997 · Cosentino, 1995</p></div>
+</div></section>
 
 <section id="sol"><div class="in two">
 <div><h2>Tracez avec la main</h2>
@@ -243,16 +272,18 @@ main{position:relative}
 
 <section id="consulter"><div class="in two">
 <div><h2>Consulter l’Empereur</h2>
-<p class="lead">Empereur 3 Berque, dit Nono. Oungan, voyant haïtien et visionnaire. Consultation en privé, uniquement sur rendez-vous.</p>
+<p class="lead">Empereur Trois Berque, dit Nono, vous reçoit en privé, uniquement sur rendez-vous. Appelez pour fixer le moment.</p>
 <a class="num" href="tel:+33698580101">+33 6 98 58 01 01</a>
-<div class="row"><a class="btn" href="tel:+33698580101">Appeler</a><button class="btn o" id="copy" type="button">Copier le numéro</button><a class="btn o" href="https://www.tiktok.com/@blacknono78" rel="noopener">TikTok @blacknono78</a></div>
+<div class="row"><a class="btn" href="tel:+33698580101">Appeler</a><button class="btn o" id="copy" type="button">Copier le numéro</button><a class="btn o" id="vcf" href="empereur-trois-berque.vcf">Enregistrer le contact</a></div>
+<dl class="facts"><dt>Qui</dt><dd>Voyant haïtien, visionnaire et oungan</dd><dt>Comment</dt><dd>Consultation privée, sur rendez-vous</dd><dt>TikTok</dt><dd><a href="https://www.tiktok.com/@blacknono78" rel="noopener">@blacknono78</a></dd></dl>
 <p class="src" style="margin-top:26px">Une consultation spirituelle ne remplace pas un médecin, un avocat ou un conseiller financier.</p></div>
-<div class="fig" data-fig="eye" role="img" aria-label="Un œil ouvert au centre d’un carrefour rayonnant."></div>
+<div class="stand"><div class="fig" data-fig="eye" role="img" aria-label="Un œil ouvert au centre d’un carrefour rayonnant."></div><img src="empereur-assis.webp" width="850" height="1330" loading="lazy" alt="L’Empereur assis, la tête inclinée, les mains jointes, à l’écoute."></div>
 </div></section>
 
 <section id="livres"><div class="in"><h2>Pour aller plus loin</h2><p>Les travaux sur lesquels cette page s’appuie, et par où commencer.</p><ul class="books" id="books"></ul></div></section>
 </main>
-<footer><div><b>Empereur 3 Berque</b><p>Le vodou se transmet de maison en maison. Cette page présente ce que les livres et les traditions ont en commun&nbsp;; votre lignée peut dire autrement. Elle ne montre aucun secret d’initiation.</p></div></footer>
+<div id="bar"><a class="btn" href="tel:+33698580101">Appeler</a><a class="btn o" href="#consulter">Rendez-vous</a></div>
+<footer><div><b>Empereur 3 Berque</b><p>Voyant haïtien. Consultation sur rendez-vous&nbsp;: <a href="tel:+33698580101">+33 6 98 58 01 01</a></p><p>Le vodou se transmet de maison en maison. Cette page présente ce que les livres et les traditions ont en commun&nbsp;; votre lignée peut dire autrement. Elle ne montre aucun secret d’initiation.</p></div></footer>
 
 <script>
 {
@@ -342,6 +373,7 @@ const BK=[
 ['Joan Dayan','Haiti, History, and the Gods',1995,'La mémoire de l’esclavage inscrite dans les lwa.'],
 ['Donald Cosentino (dir.)','Sacred Arts of Haitian Vodou',1995,'Autels, drapeaux et vèvè en images.'],
 ['Claudine Michel','Aspects éducatifs et moraux du vodou haïtien',1995,'L’éthique du vodou, trop souvent oubliée.'],
+['Patrick Polk','Haitian Vodou Flags',1997,'Les drapo : leur histoire, leurs ateliers, leur place dans le rite.'],
 ['David Geggus','Haitian Revolutionary Studies',2002,'L’enquête critique sur le Bois Caïman.'],
 ['Bellegarde-Smith et Michel (dir.)','Haitian Vodou: Spirit, Myth, and Reality',2006,'Des chercheurs haïtiens parlent de leur propre tradition.'],
 ['Max Beauvoir','Le Grand Recueil sacré',2008,'Les chants du vodou, réunis par un oungan.'],
@@ -413,7 +445,7 @@ try{gl=cv.getContext('webgl',{antialias:false,premultipliedAlpha:true,alpha:true
 catch(e){ok=false;console.warn(e)}
 const figs=[...document.querySelectorAll('main .fig')],secs=[...document.querySelectorAll('main section')],gate=$('gatefig'),root=document.documentElement;
 /* the colour of the dark at each depth: colour, strength, water */
-const TINT={top:['#a3182e',1,0],lumiere:['#d79a42',1.05,0],carrefour:['#8c1a2c',.85,0],lwa:['#7a1f33',.85,0],sol:['#a3532a',.8,0],lignees:['#4a2f6e',.55,0],ame:['#4340c8',1,0],eaux:['#1286ae',1.1,1],histoire:['#c0142f',1.15,0],idees:['#5a2836',.5,0],consulter:['#c01c36',1.1,0],livres:['#4a2f3a',.45,0]};
+const TINT={top:['#a3182e',1,0],lumiere:['#d79a42',1.05,0],carrefour:['#8c1a2c',.85,0],lwa:['#7a1f33',.85,0],drapo:['#1c2f8f',.75,0],sol:['#a3532a',.8,0],lignees:['#4a2f6e',.55,0],ame:['#4340c8',1,0],eaux:['#1286ae',1.1,1],histoire:['#c0142f',1.15,0],idees:['#5a2836',.5,0],consulter:['#c01c36',1.1,0],livres:['#4a2f3a',.45,0]};
 const LTINT={agwe:'#1a7396',simbi:'#1f8a94',gede:'#6a45b8',granbwa:'#6d7a2a',zaka:'#7c7a2c',freda:'#a83c5c',danto:'#b01530',ogou:'#c01f2a',danbala:'#7d7466',ayizan:'#8a6a34',marasa:'#8c2f3a',legba:'#8c1a2c'};
 let W,H,dpr,mx=-9999,my=-9999,yaw=0,pit=0,from=null,to=null,figA=null,figB=null,key='',when=-1e9,burst=0,hold=0,holding=false,gated=false,draw=N,slow=0,tc=[.3,.05,.09],tl=[0,0],tw=0,tp=0,depth=0;
 const buf={};
@@ -518,6 +550,8 @@ $('dance').addEventListener('click',()=>{if(blow)return;if(RM){G=[];pc.clearRect
   const step=()=>{pc.clearRect(0,0,PS,PS);pc.globalAlpha=Math.max(0,1-blow/55);const beat=blow%14<3?2.4:1;
     G.forEach((g,i)=>{g[0]+=V2[i][0]*beat;g[1]+=V2[i][1]*beat;V2[i][0]*=.94;V2[i][1]*=.94;pc.fillStyle=g[3];pc.fillRect(g[0],g[1],g[2],g[2])});
     pc.globalAlpha=1;if(++blow<56)requestAnimationFrame(step);else{G=[];blow=0;pc.clearRect(0,0,PS,PS)}};step()});
+{const f=document.querySelector('#drapo figure');f.addEventListener('pointermove',e=>{const q=f.getBoundingClientRect();f.style.setProperty('--x',e.clientX-q.left+'px');f.style.setProperty('--y',e.clientY-q.top+'px')})}
+{const seen={},io=new IntersectionObserver(E=>{for(const e of E)seen[e.target.id]=e.isIntersecting;$('bar').classList.toggle('on',!seen.top&&!seen.consulter)},{threshold:.15});io.observe($('top'));io.observe($('consulter'))}
 $('copy').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('+33698580101');b.textContent='Numéro copié'}catch(_){b.textContent='+33 6 98 58 01 01'}setTimeout(()=>b.textContent='Copier le numéro',2200)});
 }
 </script>
