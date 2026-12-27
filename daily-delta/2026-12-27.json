@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-27",
+  "candidates": [
+    {
+      "title": "Ti-Bwadòm – Opérations de bluff de la FRG : un autobus détourné, vingt-huit passagers kidnappés",
+      "originator": "Kokorat San Ras gang (attribution per Sans-Souci Tours spokesman Jeanty Técieux); FRG/Chadian contingent cited only as the force whose area-clearing claims the incident undercuts, not as a responder",
+      "publisher": "Rezo Nòdwès",
+      "date": "22.12.2026",
+      "url": "https://rezonodwes.com/2026/12/ti-bwadom-operations-de-bluff-de-la-frg-un-autobus-detourne-vingt-huit-passagers-kidnappes/",
+      "lang": "fr",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": [null, null],
+      "why_new": "New, unstaged mass-kidnapping event: a Sans-Souci Tours bus (Port-au-Prince–Cap-Haïtien route) was hijacked Monday 21.12.2026 at Ti-Bwadòm by the Kokorat San Ras gang; 28 passengers taken, large ransoms demanded of relatives, no PNH/government statement reported as of this article. A follow-up headline (Haitian Times, 26.12.2026, title only — the page itself returned robots-disallowed on fetch: https://haitiantimes.com/2026/12/26/27-passengers-remain-captive-days-after-bus-kidnapping-on-haiti-highway/) indicates 27 of the 28 still remain captive five days on. Also notable: the article frames this as undercutting two months of FRG (UN-mandated force, Chadian troops per this outlet) claims of having cleared Ti-Bwadòm and dismantled an illegal toll post there — a direct tension with foreign-force territorial-control claims that has not been reconciled against an official FRG/PNH statement."
+    },
+    {
+      "title": "Haïti – Deux massacres signalés en un temps record dans l'Artibonite ce week-end, tandis qu'Alix Didier Fils-Aimé allume sa « tour Eiffel » et change le commandement départemental de la PNH",
+      "originator": "Rezo Nòdwès editorial desk; PNH (command-change fact, no PNH statement quoted beyond new commissaire's own remark)",
+      "publisher": "Rezo Nòdwès",
+      "date": "21.12.2026",
+      "url": "https://rezonodwes.com/2026/12/haiti-deux-massacres-signales-en-un-temps-record-dans-lartibonite-ce-week-end-tandis-qualix-didier-fils-aime-allume-sa-tour-eiffel-et-change-le-commandement/",
+      "lang": "fr",
+      "desk_hint": ["cadre509", "cadre7"],
+      "cell_hint": ["pnh_accountability", "command"],
+      "why_new": "Two unstaged items bundled in one piece. (1) PNH departmental command change in the Artibonite: Commissaire divisionnaire Markenzie Jacques (former Plateau-Central police chief) installed Friday 18.12.2026 replacing Jean-Alex Pierre-Louis, amid a reported crime surge in the department — not in any staged file or desk ledger. Comes despite a 17.12.2026 PNH briefing citing 74 arrests in the Artibonite, Sept–Nov 2026 (also unstaged). (2) Two reported massacres over the weekend of 19–20.12.2026, one at Petite-Rivière-de-Bayonnais (3rd communal section of Gonaïves) — no death toll or gang attribution given in this source; flagged for the desk to chase a toll from another outlet. Also notes PM Fils-Aimé's same-week PR move relighting the Champ-de-Mars 'Tour 2004,' which the article frames (not an official claim) as a symbolism-vs-rural-insecurity contrast."
+    },
+    {
+      "title": "PM Fils-Aimé doubles PNH/FAdH holiday debit-card ('ti kat') allowance for December",
+      "originator": "PM Alix Didier Fils-Aimé (public remarks, per PNH statement)",
+      "publisher": "HaitiLibre.com (Zapping Haiti of December 24, 2026)",
+      "date": "23.12.2026",
+      "url": "https://www.haitilibre.com/en/news-49189-zapping-haiti-of-december-24-2026.html",
+      "lang": "en",
+      "desk_hint": ["cadre509"],
+      "cell_hint": ["pnh_accountability"],
+      "why_new": "Unstaged: while giving holiday gifts to 350 children of police officers killed in the line of duty, PM Fils-Aimé announced the December 'ti kat' debit-card allowance for PNH and FAdH members would be doubled; PNH says December funds are already loaded, Finance Ministry working to add a further month 'in the coming days.' A political-authority/PNH-morale instrument not previously captured on either desk."
+    },
+    {
+      "title": "Les forces de l'ordre traquent les hommes de Ti Lapli et de Kempès à Savane Pistache",
+      "originator": "Task Force (unnamed spokesperson; no PNH, GSF or Salvadoran-force attribution given)",
+      "publisher": "Vant Bèf Info, via Haitien Marche",
+      "date": "22.12.2026",
+      "url": "https://haitienmarche.com/index.php?Itemid=119&id=13106&option=com_content&view=article",
+      "lang": "fr",
+      "desk_hint": ["cadre7", "cadre22"],
+      "cell_hint": ["command", null],
+      "why_new": "Unstaged operational update: Task Force air-and-ground operation (drones, armored vehicles) launched 22.12.2026 at Savane Pistache, Carrefour-Feuilles, against men reportedly affiliated with gang leaders Ti Lapli and Kempès. No casualty or territorial-result figures given as of publication (outlet states explicitly it had no official tally) — flagged as ongoing/unresolved, distinct from the already-staged 23.12.2026 Martissant/Village-de-Dieu offensive (different location, different gang)."
+    },
+    {
+      "title": "Haiti Police and Troops Hit Gang on Key Road",
+      "originator": "PNH; BINUH (civilian-death figure); IOM (displacement figure); Le Nouvelliste (original PNH communique, article 275217)",
+      "publisher": "The Rio Times",
+      "date": "24.12.2026",
+      "url": "https://www.riotimesonline.com/haiti-martissant-offensive-village-de-dieu-gang/",
+      "lang": "en",
+      "desk_hint": ["cadre509", "cadre7"],
+      "cell_hint": ["casualty", "command"],
+      "why_new": "Covers the same 23.12.2026 Martissant/Village-de-Dieu offensive already staged on 2026-12-25 (16 armored vehicles, drones), but adds distinct, unstaged granular facts: identifies the targeted gang as '5 Segonn' led by Johnson André ('Izo'); reports BINUH figure of 87 civilian deaths from drone strikes July 2025–Sept 2026 (21 children); IOM figure of 2,800+ displaced from Carrefour, 1–9 Dec 2026; and an unverified claim that police said at least 34 suspected gang members were killed in a 19.11.2026 Martissant raid, with none of the ~2,500 Salvadoran troops involved. No new casualty/arrest figures are given for the 23.12 offensive itself; still 'too early to treat National Route 2 as open' per the outlet."
+    }
+  ]
+}
