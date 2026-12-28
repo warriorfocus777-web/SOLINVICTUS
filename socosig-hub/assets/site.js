@@ -271,7 +271,7 @@
     const dlg = $("dialog.dlg", root);
     const head = $(".dlg-h > div", dlg), body = $(".dlg-b", dlg);
     const meta = el("div", "pmeta");
-    meta.append(statusChip(p.status));
+    if (p.status.label) meta.append(statusChip(p.status));
     if (p.sector) meta.append(el("span", "ptag", p.sector));
     if (p.cat) meta.append(el("span", "ptag", p.cat));
     head.replaceChildren(meta, el("h2", null, p.name), el("p", null, p.client + (p.year ? " — " + p.year : "")));
@@ -322,7 +322,7 @@
       b.type = "button";
       b.dataset.project = pid;
       const t = el("span");
-      t.append(el("span", "t", p.name), el("span", "d", p.status.label + (p.year ? ", " + p.year : "") + ". " + p.desc));
+      t.append(el("span", "t", p.name), el("span", "d", [p.status.label, p.year].filter(Boolean).join(", ") + ([p.status.label, p.year].some(Boolean) ? ". " : "") + p.desc));
       b.append(t, el("i", "tri"));
       list.append(b);
     });
