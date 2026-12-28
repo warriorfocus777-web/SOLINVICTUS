@@ -978,3 +978,5 @@ html.menu-open{overflow:hidden}
 @media(max-width:600px){.hubdir,.hubvisit{grid-template-columns:minmax(0,1fr)}.util .u-client span{display:none}}
 .util .u-client+.langs{margin-left:0}
 @media(max-width:420px){.hero-figs{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-figs>div:nth-child(2n){padding-left:var(--s4);border-left:1px solid var(--navy-line)}.hero-figs>div:nth-child(2){margin-top:0}.hero-figs small{display:none}.hero-figs b{font-size:2.5rem}}
+.figs--plain .ico{width:36px;height:36px;color:var(--teal-300)}
+.figs--plain span{font-size:1.05rem}
