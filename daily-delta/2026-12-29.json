@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-29",
+  "candidates": [
+    {
+      "title": "Several candidates for the Senate and the House of Representatives excluded in the South department",
+      "originator": "Conseil Électoral Provisoire (CEP), via its 27.12.2026 preliminary candidate list",
+      "publisher": "Le Nouvelliste",
+      "date": "27.12.2026",
+      "url": "https://lenouvelliste.com/en/article/275271/several-candidates-for-the-senate-and-the-house-of-representatives-excluded-in-the-south-department",
+      "lang": "en",
+      "desk_hint": ["cadre509"],
+      "cell_hint": ["election_movement"],
+      "why_new": "Department-level detail on the 27.12.2026 CEP preliminary list (the top-line 19-of-33 presidential story is already staged on 2026-12-28, but this is new, unstaged granularity): South dept. Senate (3 seats, 60 candidacies, 32 approved) excludes Jean Gardy Forges, Jacques Mathelier, Richard Lenine Hervé Fourcand, Frisnel Chery, Astrel Pierre Joseph, Charles Boyer, Ronald Richemond; South dept. House (213 candidacies across 13 constituencies) excludes Jonas Badette and Marquise Ferjuste (Cayes–Île-à-Vache) and Jean Emilson Joseph and Frantz Luxama (Chantal–Torbeck–Ducis). Also reports excluded Senate candidate Jean Gardy Forges was quoted raising the possibility of recourse to arms if the CEP's presidential list excludes Jean Ernest Muscadin (whose presidential candidacy was in fact left off the 27.12 preliminary list) -- an armed-threat angle on the electoral-exclusion controversy not captured in the already-staged presidential-list entry, and police presence in Cayes was reportedly increased for year-end. No reaction to the remark reported as of publication."
+    },
+    {
+      "title": "Who are the unqualified presidential candidates and why were they disqualified?",
+      "originator": "Conseil Électoral Provisoire (CEP)",
+      "publisher": "Le Nouvelliste",
+      "date": "28.12.2026",
+      "url": "https://lenouvelliste.com/en/article/275269/who-are-the-unqualified-presidential-candidates-and-why-were-they-disqualified",
+      "lang": "en",
+      "desk_hint": ["cadre509"],
+      "cell_hint": ["election_movement"],
+      "why_new": "Supplies the individual disqualification reasons that the already-staged 2026-12-28 entry explicitly noted were missing (\"14 left off with no individual reasons given\"): per the CEP, grounds cited across the excluded group (described as former presidents, former ministers, former elected officials and former senior state officials) include dual nationality, a non-clean police certificate, absence of a resignation letter, and absence of a discharge certificate, among others. Only the first name in the article's promised alphabetical list is visible before the paywall (Gary Bodeau, individual reason not visible) -- flagged for the desk to chase the full name-by-reason list, since this is the first sourced account of the CEP's actual eligibility criteria rather than just the roster."
+    },
+    {
+      "title": "Meeks: Sanctioned Haitians Should Be Barred From Running in Elections",
+      "originator": "US Representative Gregory Meeks (D-NY), ranking member House Foreign Affairs Committee",
+      "publisher": "The Rio Times",
+      "date": "24.12.2026",
+      "url": "https://www.riotimesonline.com/meeks-haiti-sanctioned-candidates-election-ban/",
+      "lang": "en",
+      "desk_hint": ["cadre509"],
+      "cell_hint": ["political_authority_instruments"],
+      "why_new": "New political-authority-instrument input ahead of the CEP's first candidate list: per the outlet's own teaser, US Rep. Gregory Meeks said US-sanctioned individuals and gang-linked figures should not be permitted to stand as candidates in Haiti's elections, two days before the CEP published its first list (26.12.2026). Could not be independently verified beyond the search-result teaser -- the article page returned a fetch-permission error on this automated run, so the desk should pull the full piece (what mechanism/letter/statement this is, which names if any are cited, any CEP or GOH response) before using it. Flagged rather than dropped because a sitting US congressional statement tying sanctions status to candidate eligibility is a new category of external pressure on the electoral process not yet seen in prior staged items."
+    }
+  ]
+}
