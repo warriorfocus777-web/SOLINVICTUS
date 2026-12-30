@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-30",
+  "candidates": [
+    {
+      "title": "Ivory Coast starts sending 750 troops to fight gangs in Haiti",
+      "originator": "Government of Côte d'Ivoire, via state-run media (Fraternité Matin, AIP)",
+      "publisher": "Associated Press (via ABC News)",
+      "date": "29.12.2026",
+      "url": "https://abcnews.com/International/wireStory/ivory-coast-starts-sending-750-troops-fight-gangs-139233313",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre7", "cadre509"],
+      "cell_hint": ["command", "gsf"],
+      "why_new": "First reported deployment of a sixth/seventh GSF troop-contributing country not yet in any staged file or desk ledger (current roster: Chad, El Salvador, Guatemala, Jamaica, Mongolia, Sri Lanka, Bangladesh): Côte d'Ivoire began sending the 'first elements' of a 750-strong contingent on 29.12, per state media (Fraternité Matin/AIP), explicitly described as joining 'the United Nations-backed, multinational gang-suppression force.' AIP says the troops completed nine months of training before deployment. AP notes this is the first time Côte d'Ivoire has deployed forces outside Africa (prior deployments were Mali, Guinea-Bissau, Central African Republic). No commander, reporting line, or full-deployment date is given -- a new strength-contributor and command-clarity data point for the quarterly record, not a resolution of the open command-structure question."
+    },
+    {
+      "title": "Présidentielle en Haïti : voici les 14 prétendants absents de la liste préliminaire du CEP",
+      "originator": "Conseil Électoral Provisoire (CEP), via its 27.12.2026 preliminary list (note CEP/DC/130/26-27)",
+      "publisher": "Juno7",
+      "date": "27.12.2026",
+      "url": "https://www.juno7.ht/haiti-14-candidats-absents-cep",
+      "lang": "fr",
+      "desk_hint": ["cadre509"],
+      "cell_hint": ["election"],
+      "why_new": "Supplies the full name-by-name list of the 14 presidential candidates left off the CEP's 27.12.2026 preliminary list, which the 2026-12-29-staged entry on the same list explicitly flagged as missing/paywalled: Gary Bodeau (P.R.), Lucmanne Delille (Debout Citoyen), Dominique Dupuy (PVD), Jude Élie (PUR), Ricardo Jean-Pierre (PANAH), Wilson Jeudy (VAR), Claude Joseph (EDE), Hans Jacques Ludwig Joseph (ESCANP), Jacky Lumarque (MYEL), Michel Joseph Martelly (Debloke), Martine Moïse (GAD), Jean Ernest Muscadin (FCN), Michelet Nestor (DPA), Jocelerme Privert (Ayiti Transfòme). Per the CEP note, individual reasons are not given for 12 of the 14; the article says Wilson Jeudy and Ricardo Jean-Pierre reportedly failed to file physical documents by the 10.12 deadline, and that FCN (Muscadin's party) alleges political manoeuvring against him, which the CEP does not address. Also reports the dispute calendar: BCED hearings/decisions 2-3.01.2027, final list due 18.01.2027 -- several named candidates (Martelly, Debloke's slate, EDE on Claude Joseph) have already filed recourse, per the article's linked (unfetched) follow-ups."
+    },
+    {
+      "title": "NOTE DE PRESSE: Publication de la liste préliminaire des candidats agréés à la présidence, au sénat et à la députation (CEP/DC/130/26-27)",
+      "originator": "Conseil Électoral Provisoire (CEP)",
+      "publisher": "cephaiti.ht (official CEP site)",
+      "date": "27.12.2026",
+      "url": "https://cephaiti.ht/wp-content/uploads/2026/12/NOTE-130-LISTE-PRELIMINAIRE.pdf",
+      "lang": "fr",
+      "desk_hint": ["cadre509"],
+      "cell_hint": ["election"],
+      "why_new": "The CEP's own primary-source document for the 27.12.2026 preliminary candidate list, not yet staged (only secondary press coverage of this list is in prior staged files). Confirms the note number (CEP/DC/130/26-27), legal basis (art. 165 of the 06.10.2026 electoral decree), and that it covers presidency, Senate (by department) and deputies. CAVEAT: the extracted text is OCR-garbled (status labels for approved/non-approved candidates are not reliably legible, and no deputy list was recovered from the extraction), so names and counts should be checked against the original PDF before use -- staged as the authoritative primary source for the desk to verify secondary reporting against, not as a clean dataset in itself."
+    },
+    {
+      "title": "El Salvador Deepens Haiti Fight as Troops Rotate and Four Missing Airmen Remain Unfound",
+      "originator": "Aggregated from Reuters, EFE, AP, UN News/OHCHR/OCHA, OAS, HaitiLibre and official Bukele/Fils-Aimé statements (AI-assisted rewrite, per the site's own disclosure)",
+      "publisher": "Mercer County Outlook (statelinesportsnetwork)",
+      "date": "29.12.2026",
+      "url": "https://mercercountyoutlook.net/2026/12/29/el-salvador-deepens-haiti-fight-as-troops-rotate-and-four-missing-airmen-remain-unfound/",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["command"],
+      "why_new": "CAVEAT UP FRONT: this is a secondary, AI-assisted aggregation (site discloses 'Muse AI assisted'), citing wires rather than being one -- flagged for the one apparently new, previously-unstaged data point it carries, not for its own authority. It names the Salvadoran contingent commander as Gen. José Edgar Campos Rivas, tied to his already-staged (2026-12-21) 16.12 proposal to train 600 Haitian troops/year -- no commander name has appeared in any staged file or desk ledger to date, and Cadre 7's command-clarity question has an open item on exactly this. Also cites an OAS figure of 2,400 Salvadoran personnel under the bilateral arrangement (vs. the ~2,200-3,500 range already staged from other sources) -- a possibly-new figure but from the weakest link in the citation chain. All other facts in the piece (293/293 rotation, 6 Salvadoran dead, GSF 5,500 ceiling, $60.1M emergency plan, Côte d'Ivoire contingent, election calendar) duplicate material already staged or already in the desk ledgers. Recommend the desk verify the commander's name against a primary Spanish/French-language source before using it."
+    }
+  ]
+}
