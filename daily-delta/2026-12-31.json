@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-31",
+  "candidates": [
+    {
+      "title": "Côte d'Ivoire : 750 soldats en partance pour Haïti, premier départ le 29 décembre",
+      "originator": "Forces armées de Côte d'Ivoire (FACI) / État-major général des armées, via Agence ivoirienne de presse (AIP)",
+      "publisher": "KOACI",
+      "date": "26.12.2026",
+      "url": "https://www.koaci.com/article/2026/12/26/cote-divoire/politique/cote-divoire-750-soldats-en-partance-pour-haiti-premier-depart-le-29-decembre_204113.html",
+      "lang": "fr",
+      "desk_hint": ["cadre22", "cadre7", "cadre509"],
+      "cell_hint": ["command", "gsf"],
+      "why_new": "First command/unit-level detail on the Ivorian GSF contingent already staged on 2026-12-30 from an AP wire (which gave only the 750-troop figure and 29.12 first-departure date, no command detail): Colonel Koupé Silué, commander of the 2e bataillon d'infanterie mécanisée, received the national flag from Général d'armée Lassina Doumbia (chef d'état-major général) at a ceremony in Plateau on 24.12.2026 ahead of the contingent's departure. Troops drawn from the army land forces and special forces, 'avec le soutien d'autres unités'; nine months of preparation; mission framed as supporting PNH within the Force de répression des gangs, with civilian protection 'au cœur du mandat'. CAVEAT: article does not confirm whether Silué's battalion is the actual deploying unit or he is simply the officer who received the flag; no base/area of operations inside Haiti given; sourced only to AIP/KOACI, no second outlet."
+    },
+    {
+      "title": "Côte d'Ivoire : Contingent ivoirien en Haïti, l'autre défi majeur pour l'armée",
+      "originator": "Forces armées de Côte d'Ivoire (FACI) / État-major général des armées (Général Lassina Doumbia)",
+      "publisher": "KOACI",
+      "date": "28.12.2026",
+      "url": "https://www.koaci.com/article/2026/12/28/cote-divoire/societe/cote-divoire-contingent-ivoirien-en-haiti-lautre-defi-majeur-pour-larmee_204157.html",
+      "lang": "fr",
+      "desk_hint": ["cadre22", "cadre7"],
+      "cell_hint": ["command", "gsf"],
+      "why_new": "Follow-up to the 26.12 KOACI piece staged above (same contingent, overlapping facts on Silué/Doumbia/750 troops): adds that the deployment was made official at the 24.12.2026 ceremony itself (not merely a flag-handover), frames this explicitly as FACI's first operational deployment outside Africa (vs. prior Mali/Guinea-Bissau/CAR missions), and lists the stated institutional stakes -- preserving FACI's image, adherence to rules of engagement/international law, and projecting Côte d'Ivoire as a credible military power beyond Africa. Also carries two unsourced contextual figures worth flagging for the desk to verify independently: gangs said to control 80-85% of Port-au-Prince and major roads, ~1.5 million displaced, and a claim that ~2,000-2,500 Salvadoran troops have been supporting PNH since October 2026 (after four GSF personnel were reportedly abducted) -- this Salvadoran figure and the October abduction trigger do not match figures/timeline in prior staged Salvador items and are given no source in the article."
+    },
+    {
+      "title": "Michel Martelly Vows Legal Challenge After Exclusion From Haiti's 2027 Presidential Race",
+      "originator": "Michel Martelly / DEBLOKE coalition",
+      "publisher": "Caribbean National Weekly",
+      "date": "28.12.2026",
+      "url": "https://www.caribbeannationalweekly.com/posts/michel-martelly-vows-legal-challenge-after-exclusion-from-haitis-2027-presidential-race",
+      "lang": "en",
+      "desk_hint": ["cadre509"],
+      "cell_hint": ["election"],
+      "why_new": "First account of Martelly's own response and DEBLOKE's formal objection to the 27.12.2026 CEP preliminary-list exclusion already staged on 2026-12-29/30: in a 27.12 letter to CEP President Peterson Pierre-Louis, DEBLOKE objects to the omission of 38 of its candidates (Martelly plus 13 Senate and 24 deputy candidates), demanding the signed decisions, supporting documents and deliberation records behind each exclusion. Martelly issued a Creole-language statement ('I contest this') saying he will pursue 'the legal remedies available' via his attorneys, without naming the specific mechanism. Reports (attributed to 'reports citing the electoral authorities', not confirmed by Martelly or the CEP) that his exclusion turns on the electoral decree's 5-year-consecutive-residency requirement and a non-clean police certificate. Also gives a count of 19 approved presidential candidates on the preliminary list. CAVEAT: single secondary source, no primary CEP document, no appeal deadline stated here (see companion RioTimes item staged below for deadlines)."
+    },
+    {
+      "title": "Haiti Party Says It Will Contest Exclusion",
+      "originator": "DEBLOKE coalition (Michel Martelly's party)",
+      "publisher": "The Rio Times",
+      "date": "27.12.2026 (byline)/28.12.2026 (published per page metadata)",
+      "url": "https://www.riotimesonline.com/haiti-party-contests-martelly-exclusion/",
+      "lang": "en",
+      "desk_hint": ["cadre509"],
+      "cell_hint": ["election"],
+      "why_new": "Materially more detailed than, and in one respect in tension with, the Caribbean National Weekly item staged above: gives DEBLOKE's actual legal argument -- that Haiti's electoral decree bars only candidates sanctioned by the UN Security Council, and Martelly is sanctioned by Canada/US/EU but not the UN, so the coalition argues he remains legally eligible regardless of the police-certificate/residency grounds reported elsewhere. States the appeal route is the Bureau du Contentieux Électoral National (BCEN), with hearings 4-7 January 2027 and challenges to CEP decisions open only until 28.12.2026 (per Haitian Times) -- this appeal-window dating conflicts with the 2-3.01.2027 'BCED' hearing dates already staged from a 27.12 Juno7 article on 2026-12-30, a discrepancy the desk should reconcile against a primary CEP/BCEN document. Also new: comedian Daniel Fils-Aimé ('Tonton Bicha') reported missing from the North department's 44 approved Senate candidates while running under DEBLOKE; a 25.12 CEP press note stating that filing a candidacy file does not itself confer approved status; and an unconfirmed (InfoHaïti-sourced, not CEP-verified) account that other hopefuls besides Martelly were cut over dual nationality, discharge certificates, or resignation letters -- distinct from, and partially overlapping, the reasons already staged from Le Nouvelliste on 2026-12-29."
+    }
+  ]
+}
