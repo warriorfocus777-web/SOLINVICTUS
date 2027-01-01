@@ -1,0 +1,27 @@
+{
+  "date": "2027-01-01",
+  "candidates": [
+    {
+      "title": "Ivorian soldiers arrive in Haiti to combat gang violence",
+      "originator": "UN Support Office in Haiti (UNSOH) / Forces armées de Côte d'Ivoire (Chief of Defence Staff Lassina Doumbia)",
+      "publisher": "Jamaica Observer (AFP wire)",
+      "date": "31.12.2026",
+      "url": "https://www.jamaicaobserver.com/2026/12/31/ivorian-soldiers-arrive-haiti-combat-gang-violence/",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre7", "cadre509"],
+      "cell_hint": ["gsf", "command"],
+      "why_new": "First confirmation that the Ivorian GSF contingent -- whose departure ceremony, flag-handover and unit-level command detail were already staged 2026-12-26/28/29/30 (KOACI pieces, Silué/Doumbia) -- has actually landed in Haiti: UNSOH stated on Thursday 31.12.2026 that 'a first group of more than 300 Ivorian military personnel has arrived.' Quote from Chief of Defence Staff Lassina Doumbia frames the mission as supporting PNH within the GSF, civilian protection included. Page also repeats figures already known/staged elsewhere that the desk should NOT treat as new: UNSOH's prior (Tuesday) statement of 700+ total Ivorian troops eventually involved; UN human rights office toll of 4,595 deaths / 2,050 injuries in armed violence Jan-Oct 2026; ~340,000 people needing urgent assistance and 39,000+ displaced from Carrefour; an OCHA $60M emergency plan for Carrefour. CAVEAT: Ivorian military had not itself confirmed the arrival to AFP as of this article; no base/area of operations inside Haiti given for the arrived group."
+    },
+    {
+      "title": "Ivorian troops head to Haiti to tackle gang violence",
+      "originator": "Forces armées de Côte d'Ivoire / UN Support Office in Haiti (UNSOH) / GSF spokesperson Igor Rugwiza",
+      "publisher": "The Standard (Hong Kong), AFP wire",
+      "date": "approx. 31.12.2026 (page gives no explicit publish-date line -- only a relative '7 hours ago' label at fetch time and an embedded AFP photo caption dated 31.12.2026; likely an earlier wire cut of the same AFP dispatch as the Jamaica Observer item staged above)",
+      "url": "https://www.thestandard.com.hk/world/article/352803/Ivorian-troops-head-to-Haiti-to-tackle-gang-violence",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre7"],
+      "cell_hint": ["gsf", "command"],
+      "why_new": "Companion wire cut to the Jamaica Observer arrival piece staged above (same AFP dispatch, overlapping 700-troop/casualty figures), but carries named attributions the other piece omits: GSF spokesperson Igor Rugwiza, quoted saying the first Ivorian troops 'should arrive in Haiti that week'; Ivorian army communications officer Lalla Sy, quoted saying the deployment 'will happen gradually'; and a flag-presentation ceremony in Abidjan held 'the previous week.' Useful for the command/spokesperson-attribution cell even though the 300+ -personnel arrival is now confirmed by the companion piece. CAVEAT: appears to be the pre-arrival version of the story (troops 'should arrive,' not yet confirmed landed), so treat as background/attribution source rather than the arrival confirmation itself; exact publish date unconfirmed."
+    }
+  ]
+}
