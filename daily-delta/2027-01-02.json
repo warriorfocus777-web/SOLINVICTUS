@@ -1,0 +1,49 @@
+{
+  "date": "2027-01-02",
+  "candidates": [
+    {
+      "title": "Ivory Coast Troops Land in Gang-Hit Haiti",
+      "originator": "UN Support Office in Haiti (UNSOH) / Forces armées de Côte d'Ivoire (Col. Koupé Silué, Gen. Lassina Doumbia) / GSF spokesperson Igor Rugwiza",
+      "publisher": "The Rio Times",
+      "date": "01.01.2027",
+      "url": "https://www.riotimesonline.com/ivory-coast-troops-land-haiti-gang-suppression-force/",
+      "lang": "en",
+      "desk_hint": ["cadre7", "cadre509"],
+      "cell_hint": ["command", "end_state"],
+      "why_new": "Goes beyond the Ivorian-arrival confirmation already staged 2026-12-31/2027-01-01 (Jamaica Observer/The Standard) with material not in those pieces: states the GSF's current UN mandate runs out 31.03.2027 (last extended in September for six months) -- a hard end-state date for the cell; gives a current total GSF strength of 'more than 3,000 soldiers' against the UN-authorized 5,550, per spokesperson Igor Rugwiza; and gives an explicit area-of-responsibility/command split not previously staged -- GSF operates in northern Port-au-Prince and the north of the country, while south of the capital (Carrefour) is handled by PNH, FAdH, foreign private contractors and Salvadoran troops, with the article stating plainly that the ~2,500 Salvadorans are 'not part of the Gang Suppression Force.' Also frames GSF as replacing 'an understaffed mission led by Kenya.' CAVEAT: AI-assisted newsroom byline (article states it 'was produced by our AI newsroom'); no base/AOR assignment given for the Ivorian contingent specifically; GSF strength and AOR-split figures not yet corroborated by a second outlet."
+    },
+    {
+      "title": "Haiti's Electoral Council Gives Martelly No Explanation. Now His Coalition Wants the Paperwork",
+      "originator": "Michel Martelly / DEBLOKE coalition / Conseil Électoral Provisoire (CEP)",
+      "publisher": "Latin Times",
+      "date": "28.12.2026",
+      "url": "https://www.latintimes.com/michel-martelly-challenges-haiti-2027-election-exclusion-603589",
+      "lang": "en",
+      "desk_hint": ["cadre509"],
+      "cell_hint": ["election"],
+      "why_new": "Expanded, later write-up of the same 27-28.12.2026 CEP-exclusion story already staged (Caribbean National Weekly/Rio Times, 2026-12-31), but adds concrete dates and detail not in those items: National Electoral Dispute Office (BCEN) appeals window 04-07.01.2027, final candidate list due 18.01.2027, election day 18.07.2027 with possible runoff 04.10.2027 -- a full forward calendar not previously staged. Also adds reported (press-sourced, not CEP-confirmed) exclusion grounds for other candidates: Claude Joseph (missing public-funds-use certificate/asset declaration), Dominique Dupuy (alleged Canadian nationality/missing discharge certificate), Jean Ernest Muscadin (late-filed resignation); Senate candidate Jean Gardy Forges arrested days before Christmas after threatening armed violence if Muscadin were disqualified; armed groups have kept 89 voter-registration centers closed; and a France statement at an October UNSC meeting putting 2026 killings at 5,700 and displacement at 1.5 million. CAVEAT: exclusion-reason reporting attributed to Channels Television/InfoHaïti and flagged by the outlet itself as unconfirmed; BCEN appeal-window dates here (04-07.01) still conflict with the 'BCED' 02-03.01.2027 dates already flagged as unreconciled in the 2026-12-31 staging batch -- desk should resolve against a primary CEP/BCEN document."
+    },
+    {
+      "title": "73 billion gourdes to strengthen security in 2027",
+      "originator": "Prime Minister Alix Didier Fils-Aimé / Haitian government (223rd Independence Day address, National Palace)",
+      "publisher": "Le Nouvelliste",
+      "date": "01.01.2027",
+      "url": "https://lenouvelliste.com/en/article/275431/73-billion-gourdes-to-strengthen-security-in-2027",
+      "lang": "en",
+      "desk_hint": ["cadre22", "cadre509"],
+      "cell_hint": ["funding", null],
+      "why_new": "First mention found of a specific FY2027 security-funding figure (73 billion gourdes) from the PM's 01.01.2027 independence-day speech at the National Palace; PM said gangs 'will no longer have sleep in their eyes' in 2027, pledged Carrefour will be freed from gangs, and said security forces are 'on high alert' and 'have received the orders.' CAVEAT: article is paywalled after the lede -- the 73bn figure appears only in the headline, with no confirmation yet of what it funds (PNH/FAdH/GSF-support split), which body/document sets it, or the funding source; desk should treat the figure as unconfirmed pending the full text or a primary budget document."
+    },
+    {
+      "title": "Elections: Prime Minister Fils-Aimé Bans Government Members from Supporting Candidates",
+      "originator": "Prime Minister Alix Didier Fils-Aimé / Haitian government (223rd Independence Day address) / Conseil Électoral Provisoire (CEP)",
+      "publisher": "Le Nouvelliste",
+      "date": "01.01.2027",
+      "url": "https://lenouvelliste.com/en/article/275432/elections-prime-minister-fils-aime-bans-government-members-from-supporting-candidates",
+      "lang": "en",
+      "desk_hint": ["cadre509"],
+      "cell_hint": ["political_authority", "election"],
+      "why_new": "Same 01.01.2027 independence-day speech as the companion item staged above: PM announced a ban on government members supporting candidates (first mention of such a measure found), and stated the FY2026-2027 national budget 'allocated 8.6 billion [gourdes] to electoral activities' and that the CEP is 'deploying its structures, assessing polling centers, and preparing its staff' -- a new operational-readiness figure/quote for the election cell. CAVEAT: paywalled after the lede -- scope of the ban (which officials, whether it's a decree, enforcement mechanism, exact signing date) is not visible in the available text and is unconfirmed."
+    }
+  ]
+}
